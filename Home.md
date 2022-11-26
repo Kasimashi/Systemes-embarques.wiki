@@ -1,14 +1,38 @@
 # Systèmes-embarqués
 
 Ce dépôt regroupe des outils / documentation / tutoriel et codes qui peuvent être utiles pour un système embarqué.
-Je propose dans ce dépot d'expliquer les systèmes embarqués simplement et plus en détail grâce à mes connaissances et à divers tutoriel disponible sur le web.
-: vous pouvez suivre cette chaine Youtube qui vous permettra aussi d'évoluer rapidement : https://www.youtube.com/channel/UCY0sQ9hpSR6yZobt1qOv6DA/videos
+Je propose dans ce dépot d'expliquer les systèmes embarqués simplement et plus en détail grâce à mes connaissances et à divers sources cités en références.
 
 ## Introduction aux systèmes embarqués :
 
 Un système embarqué est un ensemble électronique et/ou informatique intégré comme composant d'un environnement plus important.
+
+C'est un système **électronique** et **informatique**, souvent **temps réel**, spécialisé dans une tâche ou plusieurs tâches bien précise.
+
+Un système embarqué englobe la combinaison **logicielle et matérielle** avec des capacités fixes ou plus souvent programmables.
+
+Les composants hardwares pouvant être utilisés dans un système embarqués sont :
+- Des processeurs RISC (Reduced Intruction-Set computer) comme **ARM, PIC** etc ...
+- Des DSP (Digital Signal Processing) : un processeur optimisé pour effectuer des traitements numériques de signals,  comme du filtrage, extraction de signaux etc, avec une grosse capacité de calcul ...
+- Des FPGA (Field-Programmable Gate Array): ce sont des circuits logiques programmables ils permettent une modélisation matérielle et reconfigurable. 
+- Des périphériques de communication, afficheurs et interfaces
+
+Des composants softwares :
+- Système d'exploitation embarqué en général temps réel pour des applications multi-tâches.
+- Des logicielles spécifiques, compilateurs et interpréteurs pour pouvoir programmer ces processeurs.
+
+
 Un système embarqué se définit surtout par les contraintes auxquelles il est soumis.
-En général ce système est un microcontrôleur basé sur une technologie temps réel.
+
+Il doit :
+- Fonctionner en temps réel pour des raisons de fiabilité et de rentabilité : grâce à des interruptions matérielles, des deadlines, des systèmes multi-rate (Traitement à différences fréquences).
+- Utiliser des ressources généralements limitées : Encombrement réduit, taille mémoire limitée, consommation restreinte (alimentation sous batterie) 
+- Dans un environnement sévère : Température, vibrations, intéférences radio fréquences, radiations, eau, feu, etc ...
+
+
+
+## Get Started with Embedded System
+
 Le microcontrôleur de référence pour l'embarqué sur une architecture ARM, on retrouve ainsi comme référence le processeur basé sur STM32 de chez STM Electronic.
 Celui-ci est représentatif des architectures modernes et est présent dans de nombreux systèmes industriels existants.
 Cela inclut les téléphones, les routeurs et sans oublier les appareils IoT qui semblent exploser dans les ventes ces jours-ci. 
@@ -693,32 +717,6 @@ On distingue plusieurs méthodes de fonctionnement dans un microcontroleur :
 	- MultiThrading, MultiProcessing
 	- Multiple complex task : networking, filesystem, graphical interface etc ...
 	
-## Introduction à l'RTOS
-
-### Introduction
-Les systèmes temps réel ont pour but de répondre suivant les exigences de l'application:
-
-Dans les RTOS les plus populaires on trouve en 2022 :
-- Deos (DDC-I)
-- embOS (SEGGER)
-- FreeRTOS (Amazon)
-- Integrity (Green Hills Software)
-- Keil RTX (ARM)
-- LynxOS (Lynx Software Technologies)
-- MQX (Philips NXP / Freescale)
-- Nucleus (Mentor Graphics)
-- Neutrino (BlackBerry)
-- PikeOS (Sysgo)
-- SafeRTOS (Wittenstein)
-- ThreadX (Microsoft Express Logic)
-- µC/OS (Micrium)
-- VxWorks (Wind River)
-- Zephyr (Linux Foundation)
-
-### Les sémaphores
-
-
-
 ## Le démarrage (Startup) d'un programme embarqué :
 
 Le point d'entrée d'un programme est classiquement basé à l'addresse 0x00000000. Ou sur l'addresse qui correspond à la mémoire ROM du processeur (varie suivant le processeur).
