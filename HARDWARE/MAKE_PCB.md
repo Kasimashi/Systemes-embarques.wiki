@@ -1,5 +1,3 @@
-# Hardware
-
 Dans cette partie, nous allons apprendre à simuler, créer nos propres cartes d'électronique.
 Avec nos schemas electriques (schematics) et schemas de conception Printed Circuit Board (PCB).
 
