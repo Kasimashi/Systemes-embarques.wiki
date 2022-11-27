@@ -1,3 +1,131 @@
+	
+## Le démarrage (Startup) d'un programme embarqué :
+
+Le point d'entrée d'un programme est classiquement basé à l'addresse 0x00000000. Ou sur l'addresse qui correspond à la mémoire ROM du processeur (varie suivant le processeur).
+
+![startup_seq](https://www.digikey.fr/-/media/Images/Article%20Library/TechZone%20Articles/2020/June/IoT%20Security%20Fundamentals%20Part%203%20Ensuring%20Secure%20Boot%20and%20Firmware%20Update/article-2020june-iot-security-fundamentals-part-3-fig2.jpg?la=en&ts=713be6fb-ec8a-43ad-8c1a-3a7ed2661016)
+
+
+
+## Processus de démarrage
+
+Suivant le type de processeur et la complexité du matériel, le temps de boot du noyau dure de
+deux à cinq secondes environ.
+Le démarrage du processus init, les tâches administratives (montage systèmes de fichiers,
+configuration paramètres de /proc (sous linux) , etc.) prennent une à deux secondes supplémentaires.
+Le lancement de tous les services (réseau, authentification, environnement graphique, etc.)
+peut demander une dizaine de secondes.
+
+![alt text](boot.png)
+
+Plus précisément :
+
+Que faut-il pour démarrer Linux sur un périphérique embarqué tel que Beaglebone Black ?
+- Chargeur de démarrage ROM (RBL)
+C'est une petite mémoire qui s'exécute sur le SOC. Le tout premier morceau de code à exécuter sur le SOC lorsque vous alimentez la carte . Ceci est écrit par le vendeur (il ne peut donc pas être modifié ) et il est stocké dans la section ROM du SOC. Le travail du chargeur de démarrage ROM est de charger et d'exécuter le chargeur de démarrage de 2ème étape qui est le SPL/MLO.
+Il est en lecture seule et encapsulé par le fournisseur de matériel
+- Secondary Program Loader (Memory LOader)
+Son travail consiste à charger et à exécuter le chargeur de démarrage 3ème étape tel que U-boot .
+il peut être modifié et écrit. Des personnalisations peuvent être réalisées à partir de ce point même, bien que le niveau de l'utilisateur (connaissance élevée du langage C + connaissance intime du support matériel est indispensable) ne soit pas favorable et que la zone d'accès (ce qui peut être fait à ce stade) soit limitée.
+- U-boot
+Le travail du 3ème chargeur de démarrage étape consiste à charger et exécuter le noyau Linux .
+
+Qu'est-ce que uEnv.txt ?
+U-boot essaie toujours de lire le fichier uEnv.txt à partir de la source de démarrage, et si uEnv.txt n'est pas trouvé , alors U-boot utilise les valeurs par défaut pour les variables d'environnement .
+
+Comment écrire uEnv.txt à partir de zéro
+Utilisez la commande de boot
+
+![boot](https://miro.medium.com/max/1000/1*7u-rz5XxromeSN5jai8LQQ.png)
+
+Pour faire court : la commande de démarrage exécute toutes les commandes qui sont représentées par la variable d'environnement bootcmd (selon qu'elle a été définie)
+En modifiant la valeur de la variable d'environnement 'bootcmd', vous pouvez modifier le mode de démarrage.
+
+## Bootloader ou bootstrap
+Un chargeur d'amorçage (ou bootloader) est un logiciel permettant de lancer un ou plusieurs systèmes d'exploitation (multiboot), 
+c'est-à-dire qu'il permet d'utiliser plusieurs systèmes, à des moments différents, sur la même machine. En ce qui nous concerne: un petit programme qui charge un grand
+programme et qui lui donne le contrôle.
+
+Sous Windows ou Linux le plus répendu est "GNU GRUB"
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/81/Grub_logo_large.png" height="250">
+
+<img src="https://i2.wp.com/itsfoss.com/wp-content/uploads/2019/12/grub_screen.png?fit=800%2C450&ssl=1" height="250">
+
+### Sur une plateforme embarqué.
+
+Sur une plateforme embarqué on utilise plutôt un de ces bootloaders :
+- U-Boot (https://github.com/u-boot/u-boot)
+- RedBoot
+- Micro Monitor
+
+#### U-Boot
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/U-Boot_Logo.svg/langfr-440px-U-Boot_Logo.svg.png" height="250">
+
+Ce programme réside dans une zone spéciale de la mémoire flash et fournit un moyen pour :
+- Effectuer les tests d’initialisation du matériel
+- Charger une image du noyau et l’exécuter
+
+Description
+U-Boot (Universal Boot Loader) est le "BIOS" présent sur nos cartes.
+
+Si aucun système d'exploitation n'est requis pour votre application, U-Boot peut être utilisé comme base de développement.
+
+U-Boot est open source (GPL), sans royalties et bénéficie d'une communauté de développeurs importante et extrêmement active.
+
+Les tâches principales d'U-Boot
+Initialisation du matériel et plus particulièrement du contrôleur mémoire
+Passage des paramètres de démarrage au noyau Linux
+Lancement du noyau Linux
+U-Boot permet aussi de :
+Lire et écrire dans différentes zones mémoire
+Charger des images binaires dans la RAM par cable série, Ethernet ou USB
+Copier des images binaires de la RAM vers la FLASH
+Programmer le FPGA
+
+Pour compiler U-Boot ceci dépend de la plateform pour lequel il est destiné à savoir quelle est le processeur qui tourne derrière ? :
+- Pour Beaglebone Black il faut lui donner le bonne config processeur : https://beagleboard.org/project/U-Boot+%28V1%29/
+
+Utilisation de U-Boot : 
+Cf : https://medium.com/geekculture/how-to-set-general-purpose-input-output-gpio-during-the-execution-of-u-boot-on-beaglebone-black-acd886307d49
+
+## Boot
+
+Le choix du mode de boot est défini par l'hardware par ordre de priorité ainsi par exemple dans le beaglebone black par exemple on boot suivant la séquence :
+
+![boot_mode](Boot_mode.png)
+
+### Depuis l'UART :
+
+En utilisant X-Modem et en uploadant dans l'ordre : le SPL, le U-Boot puis avec uboot via la commande Loady le Noyau.
+Cf :
+https://www.youtube.com/watch?v=3y1LMNPoaJI
+
+# OS et code BareMetal
+## BareMetal
+
+La programmation BareMetal consiste à écrire du code pour faire tourner directement le hardware (ou via des library) sans aucunes autre abstraction comme un système d'exploitation.
+Au minimum la programmation BareMetal doit avoir un minibootloader pour initialiser le processeur, les horloges, la mémoire (etc ...) et saute au programme principal.
+
+
+## Linux embarqué
+
+![alt text](baremetal_linux_embarque.png)
+
+Sur un système à micro-contrôleur, le code métier(BareMetal Code) est le seul maître à bord, il accède à volonté aux périphériques, à la mémoire, etc. 
+Au contraire, dans un système à micro-processeur, le code métier n'est qu'une petite partie de l'ensemble du logiciel. Il est soumis à l'ordonnancement et au sous-système de gestion mémoire du noyau. Il s'appuie sur des bibliothèques et des utilitaires externes.
+
+
+
+
+
+
+
+
+
+
+
+
 # Introduction à U-Boot
 
 Les bootloader sont généralement à plusieurs étages (stages). Il y a généralement deux ou trois bootloader avant de rentrer dans le noyau du système.

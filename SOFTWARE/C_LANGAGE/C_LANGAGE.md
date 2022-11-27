@@ -2,6 +2,13 @@
 
 # Language C
 
+On se demande pourquoi le language est particulièrement adapté à l'embarqué? La réponse est que le besoin de l'embarqué est de se retrouver très proche de la machine.
+Le language le plus proche de la machine est le langage assembleur, cependant écrire un programme en assembleur est pénible et long à faire. Le langage C permet de rajouter une couche, afin de programmer plus rapidement mais en restant proche du hardware.
+Ce dernier est réutilisable facilement et très bien strusturé pour nos applications.
+Mais parfois le language C ne suffit pas il faut revenir au language assembleur.
+Il peut être intéressant de mixer des fichiers écrits en langage C avec des fichiers écrits en langage d’assemblage.
+Un tel exemple est disponible dans la section STM32, Assembleur et C.
+
 ## Les mots clées 
 
 - `volatile`
