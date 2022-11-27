@@ -23,10 +23,7 @@ Il est bon de faire la différence entre un RTOS (Real-Time Operating System) et
 ![RTOS-vs-GPOS.jpg](RTOS-vs-GPOS.jpg)
 
 
-## Les noyaux général purpose (GPOS)
-
-Pour : **General Purpose Operating System.**
-
+## General Purpose Operating System
 
 Ce dernier est caractérisé par : 
 - L'utilisation d'une interface graphique pour faciliter la communication avec les utilisateurs.
@@ -37,9 +34,7 @@ Ce dernier est caractérisé par :
 Exemple : Windows, Linux, MacOS
 
 
-## Les noyaux temps réels (RTOS)
-
-Pour : **Real Time Operating System**.
+## Real Time Operating System
 
 Adaptés aux systèmes embarqués c'est à dire à des systèmes qui sont :
 - A empreinte mémoire faible permerttant une implémentation dans un microcontroleur.
@@ -106,11 +101,11 @@ Les contraintes de temps : déclenchement de l'airbag d'une voiture, synchronisa
 
 Ils peuvent être classés en plusieurs catégories :
 
-### Classes des RTOS
+## Classes des RTOS
 
 La plupart des systèmes temps réels sont hybrides et doivent en plus recpecter des contraintes de coût, d'espace, de consommation d'énergie et de matériel.
 
-#### Hard real time
+### Hard real time
 
 Temps réel strict/dur/critique (hard real time).
 Un retard dans l'obtention du résultat (non respect d'une contrainte temporelle) le rend inutile et entraine des conséquences dramatiques :
@@ -121,22 +116,22 @@ Un retard dans l'obtention du résultat (non respect d'une contrainte temporelle
 
 Exemple : Détection de missile, pilote automatique des avions, régulateur de vitesse pour l'automobile.
 
-#### Soft real time
+### Soft real time
 
 Temp réel souple/mou.
 Un retard dans l'obtention du résultat (non respect d'une contrainte temporelle) peut le rendre inutile sans entrainer de conséquences dramatiques.
 
 Exemple : Distributeur de billets, téléphones portables, jeux vidéos.
 
-### Types de RTOS
+## Types de RTOS
 
 On distingue deux types de noyaux RTOS, les noyaux préemptifs, et les noyaux non préemptif ou collaboratif.
 
 ![Noyaux_preemptif_collaboratif](Noyaux_preemptif_collaboratif.png)
 
-### Les algorithmes d'ordonnancement
+## Les algorithmes d'ordonnancement
 
-**Les temps partagées **
+### Round Robin
 
 L'algorithme **Round Robin** : est un algorithme rotatif dont le principe est le suivant. 
 Il mémorise dans une FIFO la liste des processus prêts , à chaques tâches on va allouer un quantum de temps d'execution (10-100ms).
@@ -153,10 +148,7 @@ Pour le round robin le choix du quantum est primordiale .
 Pour un réglage correct compter un quantum égale à 5 fois le temps de commutation de contexte.
 
 
-
-
-
-### Les tâches
+## Les tâches
 
 On distingue tout d'abord deux types d'architecture:
  
@@ -237,7 +229,6 @@ Exemple Fonctions de blocages pour FreeRTOS :
 
 - Les obtentions de sémaphores : 
 
-
 ### Les processus
 
 Un processus est un ensemble de tâches, qui possède un espace mémoire d'addressage en 3 parties :
@@ -276,6 +267,18 @@ autre, ni même par elle-même tant qu'il n'est pas explicitement Rendu (Give).
 Une tâche cherchant à prendre un sémaphore binaire déjà pris se verra bloquée
 (blocked) jusqu'à ce que la ressource soit relâchée. 
 
+Prenons un exemple de scénario : 
+![image](https://user-images.githubusercontent.com/62567511/204156213-3aa2b1ba-0de6-4c17-ae6d-64634dcdf423.png)
+
+Le scénario précédent reflète par exemple une application où 3 tâches de
+même priorité cherchent simultanément à envoyer des données via un UART.
+La ressource partagée est alors l'UART qui est protégé par un sémaphore
+binaire.
+Durant ce laps de temps nous nous trouvons dans une section critique qui
+peut cependant être préemptée par le noyau.
+Les différentes tâches utiliseront donc l'UART à tour de rôle (exclusion
+mutuelle)
+
 #### Les sémaphores mutex
 Mutex signifie MUTual EXclusion (ou exclusion mutuelle), il s'agit du
 concept très rapidement présenté durant le scénario présenté ci-dessus.
@@ -287,6 +290,9 @@ Pour FreeRTOS, le principe de fonctionnement de ces deux outils est
 exactement le même à ceci près que le Mutex effectue un héritage de priorité. 
 
 Illustrons le concept d'héritage de priorité :
+
+![image](https://user-images.githubusercontent.com/62567511/204156292-c1449e4d-a180-4f51-9f24-dd3d7c79accf.png)
+
 
 Héritage de priorité : La tâche Task Low2 vient de prendre une ressource
 (Mutex) et elle ne la rendra qu'une fois avoir fini ce pourquoi elle l'a pris.
@@ -313,6 +319,9 @@ d'un sémaphore binaire sauf que la ressource protégée peut maintenant être
 prise (Take) à plusieurs reprises.
 Elle peut être prise soit par la même tâche, soit par une nouvelle.
 Exemple de sémaphore à 4 jetons :
+
+![image](https://user-images.githubusercontent.com/62567511/204156303-2ff1bfde-06e6-4f79-ba18-42efa823d194.png)
+
 
 ### Les Queues (File de message).
 
@@ -350,6 +359,10 @@ messages est vide.
 Les données sont alors prioritaires et placées en tête de
 la queue de message
 Dans l'exemple ci-dessous le noyau travaille en mode coopératif. 
+
+Ce scénario présente une application avec deux écrivains et un lecteur :
+![image](https://user-images.githubusercontent.com/62567511/204156188-ef842c59-3e13-4299-aa96-5a70d89ebb5e.png)
+
 
 Certaines fonctions pour la gestion de queue de messages et de
 sémaphores utilisent un Timeout ou temps mort.
