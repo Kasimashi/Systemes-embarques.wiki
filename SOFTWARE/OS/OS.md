@@ -105,9 +105,8 @@ Ils peuvent être classés en plusieurs catégories :
 
 La plupart des systèmes temps réels sont hybrides et doivent en plus recpecter des contraintes de coût, d'espace, de consommation d'énergie et de matériel.
 
-### Hard real time
+### Hard real time (Temps réel strict/dur/critique)
 
-Temps réel strict/dur/critique (hard real time).
 Un retard dans l'obtention du résultat (non respect d'une contrainte temporelle) le rend inutile et entraine des conséquences dramatiques :
 
 - Sur le fonctionnement du système
@@ -116,9 +115,8 @@ Un retard dans l'obtention du résultat (non respect d'une contrainte temporelle
 
 Exemple : Détection de missile, pilote automatique des avions, régulateur de vitesse pour l'automobile.
 
-### Soft real time
+### Soft real time (Temp réel souple/mou)
 
-Temp réel souple/mou.
 Un retard dans l'obtention du résultat (non respect d'une contrainte temporelle) peut le rendre inutile sans entrainer de conséquences dramatiques.
 
 Exemple : Distributeur de billets, téléphones portables, jeux vidéos.
@@ -146,7 +144,6 @@ Pour le round robin le choix du quantum est primordiale .
 ![Round_Robin](https://upload.wikimedia.org/wikipedia/commons/7/76/Round_Robin_Schedule_Example.jpg)
 
 Pour un réglage correct compter un quantum égale à 5 fois le temps de commutation de contexte.
-
 
 ## Les tâches
 
