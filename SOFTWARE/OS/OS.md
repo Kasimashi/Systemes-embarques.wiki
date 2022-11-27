@@ -128,6 +128,34 @@ Un retard dans l'obtention du résultat (non respect d'une contrainte temporelle
 
 Exemple : Distributeur de billets, téléphones portables, jeux vidéos.
 
+### Types de RTOS
+
+On distingue deux types de noyaux RTOS, les noyaux préemptifs, et les noyaux non préemptif ou collaboratif.
+
+![Noyaux_preemptif_collaboratif](Noyaux_preemptif_collaboratif.png)
+
+### Les algorithmes d'ordonnancement
+
+**Les temps partagées **
+
+L'algorithme **Round Robin** : est un algorithme rotatif dont le principe est le suivant. 
+Il mémorise dans une FIFO la liste des processus prêts , à chaques tâches on va allouer un quantum de temps d'execution (10-100ms).
+Après écoulement du temps, la tâche est préempté par la tâche suivante qui s'execute.
+Si la tâche se bloque ou se termine avant la fin de son quantum, le processeur est immédiatement alloué à la tâche suivante dans la file d'attente.
+L'avantage certain d'un round robin est qu'un processus long ne peut pas retarder excessivement l'execution d'une autre execution.
+On offre ainsi l'illusion de l'exécution simultannées des tâches (pseudo-parallélisme).
+Pour le round robin le choix du quantum est primordiale .
+- Si le quantum est trop grand : on augmente le temps de réponse d'une tâche.
+- Si le quantum est trop court : on perdra du temps dans la commutation de contexte.
+
+![Round_Robin](https://upload.wikimedia.org/wikipedia/commons/7/76/Round_Robin_Schedule_Example.jpg)
+
+Pour un réglage correct compter un quantum égale à 5 fois le temps de commutation de contexte.
+
+
+
+
+
 ### Les tâches
 
 On distingue tout d'abord deux types d'architecture:
@@ -189,6 +217,27 @@ Dans un RTOS le noyau va utiliser une zone mémoire RAM de taille configurable n
 
 ![OS_Memory_Utilization](OS_Memory_Utilization.png)
 
+#### Tasks States
+
+Une tâche peut avoir différents états à savoir :
+- Suspendu
+- Prête
+- Running
+- Blocked
+
+![Tasks_states](Tasks_states.png)
+
+Certaines caractéristiques sont communes à de nombreux RTOS. 
+L'une de ces similitudes est la fonction de blocage et de non blocage des appels.
+
+Exemple Fonctions de blocages pour FreeRTOS :
+- Cas particuler des fils d'attentes :
+`XQueueSend()` ou `xQueueSendToBack()` : envoi d'une donnée vers une queue de messages à la suite des éléments déjà présents. Cette fonction n'est bloquante que si la queue de messages est pleine.
+`XQueueReceive()` : Récupère la donnée en tête d'une queue de message : l'élément lu est retiré de la file d'attente. Le second élément passe alors en tête de file. Cette fonction n'est bloquante que si la queue de messages est vide.
+
+- Les obtentions de sémaphores : 
+
+
 ### Les processus
 
 Un processus est un ensemble de tâches, qui possède un espace mémoire d'addressage en 3 parties :
@@ -196,10 +245,122 @@ Un processus est un ensemble de tâches, qui possède un espace mémoire d'addre
 - Le Data Segment
 - Le Text Segment ou Code
 
+### Changement de contexte
+
+Ce context switch fournit :
+
+- Une sauvegarde des registres internes
+- Le choix de la tâche suivante à exécuter
+- Le contexte de la nouvelle tâche
+
+Les sauvegardes des contextes se font par des PUSH (pousser dans la PILE) ou
+des PULL (lire de la PILE)
 
 
 
 ### Les sémaphores
+Un Sémaphore est un outil utilisé pour la protection de ressources
+partagées (variables, périphériques, espaces mémoires ...)
+Le principe de fonctionnement des sémaphores est très proche de celui
+des queues de messages
+Sous FreeRTOS il n'y a aucun fichier source propre aux sémaphores.
+Les API pour la gestion des sémaphores ne sont que des macros appelant des
+fonctions propres aux queues de messages (queue.c).
+
+#### Les sémaphores binaires
+Un sémaphore binaire peut être vu comme une variable booléenne
+associée à une file d'attente préservant l'ordre d'arrivée des tâches (cf. queues de
+messages).
+Un sémaphore binaire Pris (Take) par une tâche ne peut plus l'être par une
+autre, ni même par elle-même tant qu'il n'est pas explicitement Rendu (Give).
+Une tâche cherchant à prendre un sémaphore binaire déjà pris se verra bloquée
+(blocked) jusqu'à ce que la ressource soit relâchée. 
+
+#### Les sémaphores mutex
+Mutex signifie MUTual EXclusion (ou exclusion mutuelle), il s'agit du
+concept très rapidement présenté durant le scénario présenté ci-dessus.
+Une exclusion mutuelle traduit la notion de protection de ressources
+partagées.
+Sous FreeRTOS, elle peut notamment être réalisée à partir d'un
+sémaphore binaire (inversion de priorité) ou d'un mutex (héritage de priorité).
+Pour FreeRTOS, le principe de fonctionnement de ces deux outils est
+exactement le même à ceci près que le Mutex effectue un héritage de priorité. 
+
+Illustrons le concept d'héritage de priorité :
+
+Héritage de priorité : La tâche Task Low2 vient de prendre une ressource
+(Mutex) et elle ne la rendra qu'une fois avoir fini ce pourquoi elle l'a pris.
+Cependant la tâche Task Low1 est également prête (état ready),
+l'ordonnanceur applique donc le round-robin et partage le temps CPU entre les
+deux tâches de même priorité.
+Imaginons maintenant que la tâche Task High (de priorité supérieure)
+cherche également à prendre la ressource (Mutex).
+Ceci est impossible, le MUTEX ayant déjà été pris et elle se fait donc
+bloquer, c'est ce que l'on appelle l'inversion de priorité.
+Une tâche de haute priorité se fait bloquer par une tâche de plus basse
+priorité, le système de priorité choisi par le développeur est inversé.
+Cependant avec l'héritage de priorité, la tâche Task Low2 hérite
+temporairement de la priorité de Task High et pourra donc potentiellement finir
+de s'exécuter plus rapidement que sans héritage (plus de round-robin avec la
+tâche de même priorité)
+De façon général, dans un système temps réel une tâche ne doit jamais
+(ou le moins possible !) rester bloquée par une tâche de moindre priorité.
+
+#### Le sémaphore à compteur
+
+Le principe de fonctionnement d'un sémaphore à compteur est identique à celui
+d'un sémaphore binaire sauf que la ressource protégée peut maintenant être
+prise (Take) à plusieurs reprises.
+Elle peut être prise soit par la même tâche, soit par une nouvelle.
+Exemple de sémaphore à 4 jetons :
+
+### Les Queues (File de message).
+
+Une queue de messages (messages queue ou queue) ou boîte aux lettres (mailbox) est un outil logiciel asynchrone permettant des communications voir des synchronisations entre tâches. 
+Une queue comporte deux files d'attentes : une stockant l'ordre d'arrivée des messages et une seconde stockant l'ordre d'arrivée des tâches. 
+Une queue de messages contient un nombre fini d'éléments dont la taille est configurable. 
+Elle est régie par le principe de fonctionnement d'une FIFO (First In First Out). 
+Le premier entré dans la file sera le premier à en sortir.
+Généralement la mémoire pour une queue de messages est allouée sur la heap.
+Une queue de message peut avoir plusieurs écrivains et plusieurs lecteurs.
+Cependant généralement elles sont utilisés avec des écrivains multiples et un seul lecteur.
+
+Les écrivains sont les tâches pouvant écrire dans une queue de messages.
+Les lecteurs sont donc celles susceptibles de la lire.
+Un élément lu est retiré de la file d'attente.
+Si un lecteur cherche à lire une queue de messages vide, il se fait bloquer
+jusqu'à l'arrivée d'un nouveau message.
+Pour des tâches de même priorité, ce sera la première bloquée qui sera la
+première réveillée (FIFO).
+FreeRTOS étant un exécutif temps réel, si une tâche de plus haute priorité se fait
+bloquer, elle passe en tête de file. 
+
+Les deux principales fonctions proposées par FreeRTOS sont :
+- `xQueueSend()` ou `xQueueSendToBack()` : envoi d'une donnée
+vers une queue de messages à la suite des éléments déjà présents.
+Cette fonction n'est bloquante que si la queue de
+messages est pleine.
+- `XQueueReceive()` : Récupère la donnée en tête d'une queue de
+messages.
+L'élément lu est retiré de la file d'attente.
+Le second élément passe alors en tête de file.
+Cette fonction n'est bloquante que si la queue de
+messages est vide.
+- `xQueueSendToFront()` écrit une donnée en tête de file d'attente.
+Les données sont alors prioritaires et placées en tête de
+la queue de message
+Dans l'exemple ci-dessous le noyau travaille en mode coopératif. 
+
+Certaines fonctions pour la gestion de queue de messages et de
+sémaphores utilisent un Timeout ou temps mort.
+Lorsqu'une tâche est bloquée après l'appel de l'une de ces fonctions, celleci se réveillera (passage à l'état prêt) automatiquement après un laps de temps
+nommé Timeout, même si l'événement attendu n'est pas arrivé.
+L'utilisation du Timeout permet de garantir la robustesse d'un code en
+forçant par exemple le réveil d'une tâche en attente d'un événement devant être
+envoyé par une tâche boguée. 
+
+Si nous ne souhaitons pas utiliser cette fonctionnalité (Timeout infini), il suffit
+de passer en paramètre la macro `portMAX_DELAY`.
 
 ### Le Tick OS
 
