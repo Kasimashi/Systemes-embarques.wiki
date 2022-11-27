@@ -93,7 +93,7 @@ Le système temps réel nécéssite d'avoir :
 - Une exactitude logique : les sorties doivent être correcte dans leurs valeurs. Exemple : Correction d'une trajectoire pour le guidage d'un missile.
 - Une exactitude temporelle : les sorties doivent être correcte en termes de temps d'arrivées (Avant des échéances bien définies). Exemple : Transmission d'un signal téléphonique : délais de bout en bout : 250ms.
 
-**Dans un RTOS : un résultat juste hors délais est considéré comme un résultat faux **
+**Dans un RTOS : un résultat juste hors délais est considéré comme un résultat faux**
 
 Des exemple de contraintes concrètes :
 
