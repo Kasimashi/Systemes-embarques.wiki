@@ -3,7 +3,7 @@
 Dans cette partie, nous allons apprendre à simuler, créer nos propres cartes d'électronique.
 Avec nos schemas electriques (schematics) et schemas de conception Printed Circuit Board (PCB).
 
-# Construire sa carte électronique
+# Construire sa carte électronique avec Altium Designer
 Dans cette partie nous allons apprendre à créer Schematic & PCB.
 Pour cela il existe de nombreux logiciels de CAO pour le faire (EAGLE, Cadence, KiCAD, ECAD ...) personnellement j'ai choisi Altium Designer qui offre une interface complète et assez simple au final à prendre en main pour créer ses propres cartes électroniques.
 
