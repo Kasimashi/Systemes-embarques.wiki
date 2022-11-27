@@ -63,6 +63,7 @@ Dans les RTOS les plus populaires on trouve en 2022 :
 - VxWorks (Wind River)
 - Zephyr (Linux Foundation)
 - Mbed OS (Mbed)
+
 Plus d'informations : https://en.wikipedia.org/wiki/Comparison_of_real-time_operating_systems
 
 Un système temps réel est un système en boucle fermée : 
