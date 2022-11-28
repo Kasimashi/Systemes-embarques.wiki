@@ -373,6 +373,31 @@ envoyé par une tâche boguée.
 Si nous ne souhaitons pas utiliser cette fonctionnalité (Timeout infini), il suffit
 de passer en paramètre la macro `portMAX_DELAY`.
 
+## MailBox (Boîte aux lettres)
+Emplacement de stockage simple pour partager une seule variable
+Peut être considérée comme une file d'attente à élément unique/
+
+C'est un mécanisme fournit par l'OS pour la communication inter-tâche, pratique pour envoyer des données d'une tâche vers une autre.
+Elle donne sous forme d'un pointeur la variable à transmettre pour deux raisons : N'importe quelle quantité de donnée peut être envoyé.
+Et n'importe quel type de donnée également.
+
+## Partition 
+
+C'est très courant dans une application d'avoir besoin de mémoire dynamique, pour appeler de la mémoire dynamique il est courant d'utiliser la fonction `malloc` : cependant il y a deux problèmes quand un malloc échoue : 
+- Que ce passe t-il si la fonction malloc échoue ? (Pas assez de mémoire)
+- Le timing de malloc ? On a aucune idée de combien de temps cela prend.
+
+Imaginons une heap qui est juste un bloc de 10Ko, on appelle la fonction malloc en demandant 3Ko de mémoire, il reste donc 7Ko.
+Maintenant allouons encore 4Ko de mémoire donc il reste 3Ko.
+Maintenant on libère les 3 premiers 3Ko de mémoire, il reste donc 6 Ko de mémoire libre.
+Et là si on demande 4ko de mémoire comme la mémoire demandée n'est pas contiguë, on échoue.
+Il est impossible de passer outre. 
+
+Le partitionnement est une solution à ce problème. 
+Quand on partitionne une zone mémoire on fixe un morceau de taille fixe de la mémoire.
+Typiquement si on a plusieurs partition avec des chunks de tailles différentes 
+
+
 ### Le Tick OS
 
 Presque chaques RTOS est équipé d'une source de temps, généralement donnée par un timer hardware qui interrompt le CPU à une certaine fréquence (appelée le tick rate).
