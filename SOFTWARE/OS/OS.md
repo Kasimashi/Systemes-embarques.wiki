@@ -145,7 +145,9 @@ Pour le round robin le choix du quantum est primordiale .
 
 Pour un réglage correct compter un quantum égale à 5 fois le temps de commutation de contexte.
 
-## Les tâches
+## Les Kernels Objects
+
+### Les tâches
 
 On distingue tout d'abord deux types d'architecture:
  
@@ -373,7 +375,7 @@ envoyé par une tâche boguée.
 Si nous ne souhaitons pas utiliser cette fonctionnalité (Timeout infini), il suffit
 de passer en paramètre la macro `portMAX_DELAY`.
 
-## MailBox (Boîte aux lettres)
+### MailBox (Boîte aux lettres)
 Emplacement de stockage simple pour partager une seule variable
 Peut être considérée comme une file d'attente à élément unique.
 
