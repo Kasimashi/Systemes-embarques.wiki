@@ -223,8 +223,9 @@ Exemple Fonctions de blocages pour FreeRTOS :
 - Cas particuler des fils d'attentes :
 `XQueueSend()` ou `xQueueSendToBack()` : envoi d'une donnée vers une queue de messages à la suite des éléments déjà présents. Cette fonction n'est bloquante que si la queue de messages est pleine.
 `XQueueReceive()` : Récupère la donnée en tête d'une queue de message : l'élément lu est retiré de la file d'attente. Le second élément passe alors en tête de file. Cette fonction n'est bloquante que si la queue de messages est vide.
-
 - Les obtentions de sémaphores : 
+
+`taskYIELD()` est utilisé pour demander un changement de contexte vers une autre tâche. Cependant, s'il n'y a pas d'autres tâches à une priorité supérieure ou égale à la tâche qui appelle taskYIELD(), le planificateur RTOS sélectionnera simplement la tâche qui a appelé taskYIELD() pour s'exécuter à nouveau.
 
 ### Les processus
 
