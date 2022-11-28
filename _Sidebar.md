@@ -14,6 +14,7 @@
 **SOFTWARE**
 
 * [Les registres](REGISTERS)
+* [Les opérations atomiques](ATOMICS)
 * [Bootloader : U-Boot](U-BOOT)
 * [Le langage C](C_LANGAGE)
 * [L'endianness](ENDIANNESS)
@@ -35,6 +36,7 @@
 - [L'I2C](I2C)
 - [L'USB](USB)
 - [Le bluetooth](BLUETOOH)
+
 
 * [OS - RTOS/GPOS](OS)
 * [MiddleWare](MIDDLEWARE)
