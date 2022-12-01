@@ -145,7 +145,9 @@ Pour le round robin le choix du quantum est primordiale .
 
 Pour un réglage correct compter un quantum égale à 5 fois le temps de commutation de contexte.
 
-## Les tâches
+## Les Kernels Objects
+
+### Les tâches
 
 On distingue tout d'abord deux types d'architecture:
  
@@ -223,8 +225,9 @@ Exemple Fonctions de blocages pour FreeRTOS :
 - Cas particuler des fils d'attentes :
 `XQueueSend()` ou `xQueueSendToBack()` : envoi d'une donnée vers une queue de messages à la suite des éléments déjà présents. Cette fonction n'est bloquante que si la queue de messages est pleine.
 `XQueueReceive()` : Récupère la donnée en tête d'une queue de message : l'élément lu est retiré de la file d'attente. Le second élément passe alors en tête de file. Cette fonction n'est bloquante que si la queue de messages est vide.
-
 - Les obtentions de sémaphores : 
+
+`taskYIELD()` est utilisé pour demander un changement de contexte vers une autre tâche. Cependant, s'il n'y a pas d'autres tâches à une priorité supérieure ou égale à la tâche qui appelle taskYIELD(), le planificateur RTOS sélectionnera simplement la tâche qui a appelé taskYIELD() pour s'exécuter à nouveau.
 
 ### Les processus
 
@@ -363,7 +366,7 @@ Ce scénario présente une application avec deux écrivains et un lecteur :
 
 Certaines fonctions pour la gestion de queue de messages et de
 sémaphores utilisent un Timeout ou temps mort.
-Lorsqu'une tâche est bloquée après l'appel de l'une de ces fonctions, celleci se réveillera (passage à l'état prêt) automatiquement après un laps de temps
+Lorsqu'une tâche est bloquée après l'appel de l'une de ces fonctions, celle ci se réveillera (passage à l'état prêt) automatiquement après un laps de temps
 nommé Timeout, même si l'événement attendu n'est pas arrivé.
 L'utilisation du Timeout permet de garantir la robustesse d'un code en
 forçant par exemple le réveil d'une tâche en attente d'un événement devant être
@@ -371,6 +374,43 @@ envoyé par une tâche boguée.
 
 Si nous ne souhaitons pas utiliser cette fonctionnalité (Timeout infini), il suffit
 de passer en paramètre la macro `portMAX_DELAY`.
+
+### MailBox (Boîte aux lettres)
+Emplacement de stockage simple pour partager une seule variable
+Peut être considérée comme une file d'attente à élément unique.
+
+C'est un mécanisme fournit par l'OS pour la communication inter-tâche, pratique pour envoyer des données d'une tâche vers une autre.
+Elle donne sous forme d'un pointeur la variable à transmettre pour deux raisons : N'importe quelle quantité de donnée peut être envoyé.
+Et n'importe quel type de donnée également.
+
+### Les Pipes
+C'est un autre moyen pour la communication inter-proccess.
+Ce qui ne faut surtout pas faire une nouvelle fois et d'utiliser une mémoire partagée dans un contexte multi-threading.
+
+C'est une communication interprocess plus compliquée à comprendre, c'est environs identique à une queue.
+Mais à la place de traiter un mot de donnée, il va traiter des chaîne d'octets de données prédéfini.
+
+### Partition 
+
+C'est très courant dans une application d'avoir besoin de mémoire dynamique, pour appeler de la mémoire dynamique il est courant d'utiliser la fonction `malloc` : cependant il y a deux problèmes quand un malloc échoue : 
+- Que ce passe t-il si la fonction malloc échoue ? (Pas assez de mémoire)
+- Le timing de malloc ? On a aucune idée de combien de temps cela prend.
+
+Imaginons une heap qui est juste un bloc de 10Ko, on appelle la fonction malloc en demandant 3Ko de mémoire, il reste donc 7Ko.
+Maintenant allouons encore 4Ko de mémoire donc il reste 3Ko.
+Maintenant on libère les 3 premiers 3Ko de mémoire, il reste donc 6 Ko de mémoire libre.
+Et là si on demande 4ko de mémoire comme la mémoire demandée n'est pas contiguë, on échoue.
+Il est impossible de passer outre. 
+
+Le partitionnement est une solution à ce problème. 
+Quand on partitionne une zone mémoire on fixe un morceau de taille fixe de la mémoire.
+Typiquement si on a plusieurs partition avec des chunks de tailles différentes 
+
+
+
+
+
+
 
 ### Le Tick OS
 
