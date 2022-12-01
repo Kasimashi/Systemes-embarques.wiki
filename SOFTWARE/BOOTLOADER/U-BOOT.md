@@ -16,7 +16,7 @@ configuration paramètres de /proc (sous linux) , etc.) prennent une à deux sec
 Le lancement de tous les services (réseau, authentification, environnement graphique, etc.)
 peut demander une dizaine de secondes.
 
-![alt text](boot.png)
+![alt text](SOFTWARE\BOOTLOADER\boot.png)
 
 Plus précisément :
 
@@ -93,7 +93,7 @@ Cf : https://medium.com/geekculture/how-to-set-general-purpose-input-output-gpio
 
 Le choix du mode de boot est défini par l'hardware par ordre de priorité ainsi par exemple dans le beaglebone black par exemple on boot suivant la séquence :
 
-![boot_mode](Boot_mode.png)
+![boot_mode](SOFTWARE\BOOTLOADER\Boot_mode.png)
 
 ### Depuis l'UART :
 
@@ -110,7 +110,7 @@ Au minimum la programmation BareMetal doit avoir un minibootloader pour initiali
 
 ## Linux embarqué
 
-![alt text](baremetal_linux_embarque.png)
+![alt text](SOFTWARE\BOOTLOADER\baremetal_linux_embarque.png)
 
 Sur un système à micro-contrôleur, le code métier(BareMetal Code) est le seul maître à bord, il accède à volonté aux périphériques, à la mémoire, etc. 
 Au contraire, dans un système à micro-processeur, le code métier n'est qu'une petite partie de l'ensemble du logiciel. Il est soumis à l'ordonnancement et au sous-système de gestion mémoire du noyau. Il s'appuie sur des bibliothèques et des utilitaires externes.
