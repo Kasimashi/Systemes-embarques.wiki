@@ -2,24 +2,26 @@
 
 ## Les registres d'un processeur ARM :
 
+Les registres R0-R12 sont des registres qui sont utilisés pour des opérations sur les données, on distingue deux groupes (R0-R7) et (R8-12) qui sont appelés respectivement _low register_ et _high register_.
+
 | Registre| Dénomination          | Description |
 | :--------------- |:---------------:| -----:|
-| R0 | Accumulateur          | Utilisé pour les opérations arithmétiques et le stockage de la valeur de retour des appels systèmes. |
-| R1|   Base            |  Utilisé comme pointeur de donnée (située dans DS en mode segmenté, segment par défaut) ou sert de base au calcul d'une adresse. |
-| R2 | Compteur             |   Utilisé comme compteur par certaines intructions, permettant de répéter une série d'instructions un nombre de fois prédéterminé. |
-| R3   | Données          |    Utilisé pour les opérations arithmétiques et les opérations d'entrée/sortie. |
-| R4   | Instruction Pointer          |    |
-| R5| Destination Index          |     |
-| R6   | Source Index          |  Pointeur source   |
-| R7 | Code Segment          |     |
-| R8 | Stack Segment          |     |
-| R9   | Stack Pointer          |  Pointeur de pile   |
-| R10 | Frame Base Pointer          |   Pointeur de base, utilisé dans le calcul d'adresse mémoire  |
-| R11   | Data Segment          |     |
-| R12 | Data Segment          |     |
-| R12 | Data Segment          |     |
-| R12 | Data Segment          |     |
-| R12 | Data Segment          |     |
+| R0 | General Purpose Register          | Utilisé les opérations sur les données |
+| R1|   General Purpose Register            |  Utilisé les opérations sur les données |
+| R2 | General Purpose Register|   Utilisé les opérations sur les données |
+| R3   | General Purpose Register|    Utilisé les opérations sur les données |
+| R4   | General Purpose Register          |  Utilisé les opérations sur les données  |
+| R5| General Purpose Register          |  Utilisé les opérations sur les données   |
+| R6   | General Purpose Register          |  Utilisé les opérations sur les données   |
+| R7 | General Purpose Register          |   Utilisé les opérations sur les données  |
+| R8 | General Purpose Register          |  Utilisé les opérations sur les données   |
+| R9   | General Purpose Register          |  Utilisé les opérations sur les données   |
+| R10 | General Purpose Register          |   Utilisé les opérations sur les données  |
+| R11   | General Purpose Register          |  Utilisé les opérations sur les données   |
+| R12 | General Purpose Register          |  Utilisé les opérations sur les données   |
+| R13 (SP)|  Stack Pointer          |  Il contient l'adresse mémoire du haut de la stack (pile)    |
+| R14 (LR) | Link Register          |  Il contient l'adresse mémoire de la prochaine instruction à exécuter à la fin de l'appel de la subroutine   |
+| R15 (PC) | Program Counter          |   Il contient l'adresse mémoire de la prochaine exécution que le processeur va charger ensuite  |
 
 
 ## Les registres d'un processeur Intel 32 bits :
