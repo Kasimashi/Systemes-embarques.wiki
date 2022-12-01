@@ -9,18 +9,18 @@ Pour faire cela, le processeur utilise le timer hardware pour générer des inte
 Quand le timer SysTick est utilisé au niveau du système, le processeur peut parfois protéger le SysTick d'être modifié par software dans le mode "unprivileged mode".
 
 Il y a 4 registres 32 bits pour configurer le system timer. Leurs addresse mémoires données ci dessous sont toujours les mêmes pour les processeurs ARM Cortex-M mais le nom de ces registres varient suivant le manufactureur.
-![SysTick_Timer_register](SysTickTimer_register.png)
+![SysTick_Timer_register](SOFTWARE/TIMERS/SYSTICK/SysTickTimer_register.png)
 
 Détaillons ces registres dans les chapitres suivants :
 
 ### SysTick CTRL Register
 
-![SysTickTimer_CTRL_register](SysTickTimer_CTRL_register.png)
+![SysTickTimer_CTRL_register](SOFTWARE/TIMERS/SYSTICK/SysTickTimer_CTRL_register.png)
 
 - La CLKSource permet de prendre la fréquence de AHB divisé par 8 ou bien la valeur du processor clock.
 La sélection de la clock (MSI,HSI,PLLCLK,HSE) est faites par le registre RCC_CFGR via un multiplexeur.
 Dans l'exemple ci dessous on utilise directement le processor Clock.
-![SysTickTimer_CTRL_register_Clock_Source](SysTickTimer_CTRL_register_Clock_Source.png)
+![SysTickTimer_CTRL_register_Clock_Source](SOFTWARE/TIMERS/SYSTICK/SysTickTimer_CTRL_register_Clock_Source.png)
 - TICKINT : Permet d'activer les interruptions sur le SysTick.
 0 : Permet de déactiver l'interruption lorsqu'on atteint la valeur 0.
 1 : Permet d'activer l'interruption quand on atteint la valeur 0.
@@ -42,7 +42,7 @@ Le registre LOAD permet de stocker la valeur à laquelle le SysTick va se remett
 Si l'interruption SysTick a besoin d'être appelée tout les N clock pulses, le software doit configurer ce registre à la valeur N-1.
 Ce register supporte une valeur sur 24 bits.
 Par exemple si l'application a besoin de générer une SysTick interrupt tout les 100 clocks pulse, le SysTick Clock LOAD doit être setté à 99.
-![SysTickTimer_CTRL_register](SysTickTimer_LOAD_register_Clock_Source.png)
+![SysTickTimer_CTRL_register](SOFTWARE/TIMERS/SYSTICK/SysTickTimer_LOAD_register_Clock_Source.png)
 
 ### SysTick VAL Register
 Quand le SyTick est activé, le compteur 24 bits est copié dans le registre SysTick_VAL.
@@ -51,7 +51,7 @@ Cependant la valeur de ce registre est arbitraire lorsqu'on effectue un reset.
 Le processeur décrémente automatiquement le registre à chaques pulse envoyé par le timer.
 Ecrire une valeur sur ce registre remet ce registre à 0. (Redémarre le TIMER à la valeur SysTick_LOAD) au prochain pulse.
 Lire une valeur sur ce registre permet d'afficher la valeur courante du SysTick.
-![SysTickTimer_CTRL_register](SysTickTimer_VAL_register_Clock_Source.png)
+![SysTickTimer_CTRL_register](SOFTWARE/TIMERS/SYSTICK/SysTickTimer_VAL_register_Clock_Source.png)
 
 ### SysTick CALIB Register
 Permet de calibrer le SysTick : c'est un registre en lecteur seul qui nous permet de voir la calibration de notre systick.
@@ -67,7 +67,7 @@ Exemple de calcul d'un interval system timer :
 Imaginons qu'on ai un SysTick_LOAD à 6. Si la clock du processeur est à 1MHz et que le Systick counter prend cette fréquence en horloge. Nous pouvons calculer la période d'interruption comme cela :
 `SysTick Interrupt period = ( 1 + SysTick_LOAD) * (1/ SysTick Counter Clock Frequency) = ( 1 + 6 ) * (1/1MHz) = 7us`
 
-![SysTickTimer_CTRL_register](SysTickTimer_CALIB_register_Clock_Source.png)
+![SysTickTimer_CTRL_register](SOFTWARE/TIMERS/SYSTICK/SysTickTimer_CALIB_register_Clock_Source.png)
 
 Maintenant que nous connaissons tout les registres voyons comment programmer cela :
 On pourrait par exemple activer les interruptions SysTick en faisant :

@@ -8,7 +8,7 @@ La liaison SPI est simple et consomme peut d'énergie, elle supporte aussi un ha
 Le déavantage d'une liaison SPI est qu'une telle liaison ne peux pas supporter plusieurs maitres, et les esclaves ne peuvent pas instancier une communication ou controler la vitesse de transmission des données.
 Le master inititie et controle toute les communications.
 
-![SPI_Block_diagram](SPI_Block_diagram.png)
+![SPI_Block_diagram](SOFTWARE/SERIAL_COMMUNICATION/SPI_Block_diagram.png)
 
 Une liaison SPI se constitue de 4 fils :
 - Un master in slave out data line (MISO)
@@ -37,7 +37,7 @@ Les données SPI doivent êtres échangés à la même vitesse.
 - Quand un périphérique écrit un bit vers la data line sur un front montant ou descendant. L'autre périphérique lui lit la donnée sur le front opposé sur la même période d'horloge.
 - La taille des données transférés est habituellement un bytes (8 bits) ou un halfword(16 bits).
 
-![SPI_Shift_bit](SPI_Shift_bit.png)
+![SPI_Shift_bit](SOFTWARE/SERIAL_COMMUNICATION/SPI_Shift_bit.png)
 
 Les communications depuis le maitre vers l'esclage et la communication entre l'esclave et le master sont toujours dans un contexte concurentielle.
 Dans chaques canaux (MISO ou MOSI), chaques périphériques envoi une donnée en même temps qu'il en reçoit une.
@@ -53,7 +53,7 @@ Dans l'exemple ci dessous on lit la valeur du canal MOSI sur le front descendant
 
 0b10100101 = 0xA5 = 165
 
-![SPI_Communication](SPI_Communication.png)
+![SPI_Communication](SOFTWARE/SERIAL_COMMUNICATION/SPI_Communication.png)
 
 ### SPI : Configuration de l'horloge
 
@@ -78,7 +78,7 @@ Quand CPHA est à 1, La deuxième transmission d'horloge est le premier front de
 
 La combinaison de CPOL et CPHA sélectionne le front d'horloge pour la transmission et la capture de données. La capture du premier bit est retardée d'un demi-cycle en mode 0 et 2.
 
-![SPI_Polarity](SPI_Polarity.jpg)
+![SPI_Polarity](SOFTWARE/SERIAL_COMMUNICATION/SPI_Polarity.jpg)
 
 ### SPI : Example with SMT32
 

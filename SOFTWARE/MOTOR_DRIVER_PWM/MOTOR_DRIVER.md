@@ -17,7 +17,7 @@ Les moteurs pas à pas peuvent être de deux types : bipolaire et unipolaire
 
 - Un moteur pas à pas bipolaire a besoin d'une source externe d'énergie qui possède les bonnes polarités, comme un pont en H. La source d'énergie peut inverser le sens du courant et la polarité électromagnetic pour l'enroulement de chaques bobines.
 
-![Moteur_pas_pas_bipolaire](Moteur_pas_pas_bipolaire.gif)
+![Moteur_pas_pas_bipolaire](SOFTWARE/MOTOR_DRIVER_PWM/Moteur_pas_pas_bipolaire.gif)
 
 - Un moteur pas à pas unipolaire a besoin qu'une source externe d'énergie, et le sens electrique du courant ne s'inverse pas dans l'enroulement des bobines. Le moteur unipolaire utilise la moitié de sa bobine d'enroulement pour générer le champ électromagnétique tandis que le moteur bipolaire utilise une bobine d'enroulement complète.
 Par conséquent, un moteur pas à pas bipolaire a généralement une capacité de couple plus élevée qu'un moteur unipolaire de même poids. Cependant, un moteur pas à pas unipolaire a un circuit de commande plus simple.
@@ -40,16 +40,16 @@ Lorsque l'arbre tourne d'un pas complet, l'angle qu'il effectue est appelé angl
 Avec `step per revolution = P * T`
 
 Ici P correspond au nombre de phases sur le stator et T le nombre de poles magnétique permanent sur le rotor.
-![Motor_rotor_stator](Motor_rotor_stator.png)
+![Motor_rotor_stator](SOFTWARE/MOTOR_DRIVER_PWM/Motor_rotor_stator.png)
 
 Par exemple sur la figure ci dessous, il y a 8 paires de poles sur le rotor ;
 ![Motor_rotor_poles](Motor_rotor_poles.png)
-![stepper-motor-optimized](stepper-motor-optimized.gif)
+![stepper-motor-optimized](SOFTWARE/MOTOR_DRIVER_PWM/stepper-motor-optimized.gif)
 
 En règle général, un moteur pas à pas possède 2 ou 3 phases le nombre de pas est de l'ordre de 48,72,144,180 ou 200 qui correspond donc à des résolutions différentes.
 
 Le moteur que nous allons utiliser a 4 phases sur son stator, et possède 16 paires de poles.
-![28BY-J48_rotor](28BY-J48_rotor.png)
+![28BY-J48_rotor](SOFTWARE/MOTOR_DRIVER_PWM/28BY-J48_rotor.png)
 
 Donc l'angle de pas peut être calculé ainsi :
 
@@ -60,7 +60,7 @@ Le nombre de taux d'impulsions contrôle la position et la vitesse de l'arbre du
 
 Vue éclaté du moteur que nous allons utiliser 
 
-![28BY-J48_view](28BY-J48_view.png)
+![28BY-J48_view](SOFTWARE/MOTOR_DRIVER_PWM/28BY-J48_view.png)
 
 Pour plus d'information sur le moteur 28BY-J48 et son démontage se référer à ce lien : https://cookierobotics.com/042/
 
@@ -72,7 +72,7 @@ Dans la suite nous distinguerons 4 modes de step différents :
 - Le Half Step Drive
 - Le Microstepping
 
-![Motor_stepping_mode](Motor_stepping_mode.png)
+![Motor_stepping_mode](SOFTWARE/MOTOR_DRIVER_PWM/Motor_stepping_mode.png)
 
 
 #### Wave Stepping
@@ -82,7 +82,7 @@ La figure suivante montre la séquence de contrôle de quatre commutateurs de bo
 Pour chaque interrupteur, si son signal de commande est élevé, l'interrupteur est activé et le courant électrique circule dans la bobine d'enroulement correspondante. 
 Par exemple lorsque le signal de SW1(A) est haut, la bobine A correspondante est excitée. Le logiciel active ces commutateurs alternativement dans cette séquence de contrôle.
 
-![Motor_wave_stepping](Motor_wave_stepping.png)
+![Motor_wave_stepping](SOFTWARE/MOTOR_DRIVER_PWM/Motor_wave_stepping.png)
 
 Pour simplifier la compréhension, imaginons que notre rotor ai seulement deux paires de poles (en réalité ce n'est pas le cas).
 Comme dans l'illustration ci dessus le rotor tourne de 90° à chaques impulsions dans les bobines.
@@ -95,7 +95,7 @@ Pendant que la méthode wave stepping alimente une seul bobine à chaques fois, 
 - Pour faire tourner l'arbre dans le sens horaire les bobines doivent être alimenté dans la séquence AB(-), AB, A(-)B et A(-)B(-).
 - Pour tourner dans le sens antihoraire c'est l'inverse
 
-![Motor_full_step](Motor_full_step.png)
+![Motor_full_step](SOFTWARE/MOTOR_DRIVER_PWM/Motor_full_step.png)
 
 Le Wave Stepping et le Full Stepping font tourner l'arbre d'un angle de pas à chaque fois et ont le même nombre de pas en un tour. 
 Cependant, le Full Stepping produit un couple plus élevé que le Wave Stepping car deux enroulements de bobine poussent ou tirent l'arbre simultanément.
@@ -174,7 +174,7 @@ T = -k i_{a} \sin(\theta) + k i_{b} \cos(\theta) = -kI_{m} \cos(\theta)\sin(\the
 
 Les microprocesseurs utilisent des ondes sinusoïdales et cosinus discrètes pour piloter les deux enroulements.
 
-![Motor_micro_stepping](Motor_micro_stepping.png)
+![Motor_micro_stepping](SOFTWARE/MOTOR_DRIVER_PWM/Motor_micro_stepping.png)
 
 Supposons que l'autoreload register du timer (ARR) est 1000, le software devrait mettre le capture register (CCR) à la séquence suivante pour un step 1/4 :
 
@@ -192,7 +192,7 @@ Pour un step 1/8 le CCR devrait être :
 uint16_t CCR_MicroStepping[] = {0,195,383, 557, 707, 832, 924, 981, 1000};
 ```
 
-![Motor_micro_stepping_circle](Motor_micro_stepping_circle.png)
+![Motor_micro_stepping_circle](SOFTWARE/MOTOR_DRIVER_PWM/Motor_micro_stepping_circle.png)
 
 ### Driving a Stepper Motor
 
@@ -206,7 +206,7 @@ Le software devrait aussi configurer les broches GPIOs en mode push-pull.
 Une autre raison importante de ne pas brancher les GPIOs sur le moteur directement est que le moteur pourrait renvoyer sa force electromotrice dans le circuit quand ce dernier ralenti ou acclère.
 Ceci génère une tension qui renvoi du courant qui est rebalancé dans la carte et qui pourrait endommager le microprocesseur.
 
-![28BY-J48_wiring](28BY-J48_wiring.png)
+![28BY-J48_wiring](SOFTWARE/MOTOR_DRIVER_PWM/28BY-J48_wiring.png)
 
 Dans le schéma nous pouvons utiliser aussi un driver 8 channel Darlington pour controler le moteur. (ULN2003 : https://www.st.com/resource/en/datasheet/uln2001.pdf)
 L'ULN est un réseau de transistors Darlington haute tension et courant élevé, qui se compose de huit paires Darlington NPN. Chaque paire Darlington peut collecter des courants jusqu'à 500mA. La broche de sortie peut supporter au moins 50 V à l'état éteint.
@@ -215,4 +215,4 @@ Des diodes de suppression sont incluses pour la commande de charge inductive. Le
 Pour chaque paire de darlington, si une tension positive élevée est appliquée à la broche d'entrée, la sortie correspondante est mise à la terre et elle peut tirer le courant électrique jusqu'à 500 mA.
 Si la broche d'entrée a une alimentation basse tension, la broche de sortie correspondante ne peut pas drainer de courant, une broche d'entrée ne prend qu'environ 1 mA de courant.
 
-![Motor_ULN2003](Motor_ULN2003.png)
+![Motor_ULN2003](SOFTWARE/MOTOR_DRIVER_PWM/Motor_ULN2003.png)

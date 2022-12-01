@@ -4,11 +4,11 @@ Le modèle OSI permet une représentation de l'informatique en "lasagne" par cou
 Chacune des couches supérieur utile sa couche inférieur.
 
 
-![Modèle OSI](modele_osi.png)
+![Modèle OSI](SOFTWARE/OSI/modele_osi.png)
 
 On retrouve le modèle OSI dans WireShark , ce dernier nous permet de décortiquer nos trames envoyés sur le réseau et d'y comprendre facilement le contenu
 
-![Wireshark](wireshark_1.png)
+![Wireshark](SOFTWARE/OSI/wireshark_1.png)
 
 
 ## La couche application

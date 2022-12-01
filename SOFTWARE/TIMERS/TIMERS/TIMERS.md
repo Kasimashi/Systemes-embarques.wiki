@@ -50,7 +50,7 @@ Une valeur importante de Prescaler  permet de réduire la résolution du timer, 
 Plusieurs horloges peuvent controler les timers : ces horloges inclus des mécanismes internes que sont le processeur, l'external crytal oscillators et certain signaux internes comme la sortie d'un autre timer.
 Les horloges externes sont préférés aux horloges internes car les horloges externes sont plus précises.
 
-![Timer_block_diagram](Timer_block_diagram.png)
+![Timer_block_diagram](SOFTWARE/TIMER/TIMER/Timer_block_diagram.png)
 
 #### Setting Output Mode
 Quand la valeur du timer counter (CNT) est égale au compare value register (CCR), le canal de sortie (OCREF) est programmable. La sortie peut avoir différences valeurs, cela dépend de la sortie du compare mode (OCM)
@@ -103,7 +103,7 @@ L'update interrupt flag (UIF) est setté en cas d'overflow ou d'underflow, et le
 
 Une interruption DMA peux aussi être généré pour charger la valeur stocké dans la mémoire dans les registres ARR et CRR automatiquement. (Se référer au chapitre DMA).
 
-![Timer_Output_compare.jpg](Timer_Output_compare.jpg)
+![Timer_Output_compare.jpg](SOFTWARE/TIMER/TIMER/Timer_Output_compare.jpg)
 
 #### Example of Toggling LED with Output Compare
 Dans cette section nous allons utiliser le mode output compare mode pour faire le clignotement d'une LED. Attaché au PIN PB13.
@@ -111,7 +111,7 @@ Dans cette section nous allons utiliser le mode output compare mode pour faire l
 Chaques broches GPIO peux faires plusieurs fonctionalités hardware. Les fonctions différes entre les cartes et les manufactureurs, mais aussi entre les broches elle même. Dû à la complexité de la carte et au cout de fabrication,
 c'est impossible qu'une broche supporte toutes les fonctions. Dans le cas de notre broche nous pouvons trouver les alternatives fonctions. Dont  le TIM2_CH1 qui va nous permettre de faire un toggle de la led.
 
-![Alternate_function](Alternate_function.png)
+![Alternate_function](SOFTWARE/TIMER/TIMER/Alternate_function.png)
 
 Supposons que la clock du système soit à 80 MHz, et que cette dernière soit notre clock système qui pilote le TIMER 2.
 Le calcul suivant nous permet donc de calculer le prescaler qui va nous permettre de déscendre le timer à 2 KHz :

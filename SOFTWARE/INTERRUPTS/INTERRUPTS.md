@@ -38,7 +38,7 @@ Ces interruptions commence à patir de 0 et sont définis aussi par le manufactu
 Ce changement de numérotation permet de différencier interruption système d'interruption non système.
 On retrouve les numéros des interruptions dans le Reference Manual.
 
-![Interrupt_Table](interrupt_table.png)
+![Interrupt_Table](SOFTWARE/GPIO/interrupt_table.png)
 
 Quand une interruption est appelée le numéro d'interruption est stocké dans le program status register(PSR), le numéro d'interuption n'est pas stocké en utilisant le complément à 2 pour les nombres négatifs, on utilise à la place un offset de 15 pour revenir sur des nombres positifs.
 
@@ -152,7 +152,7 @@ Quand le processeur traite une interruption, ce dernier gère automatique la sta
 - Interrupt UnStacking : Quand l'interruption est terminée, la phase de unstack se fait automatiquement, cette dernier remet les valeurs des 8 registres dans l'état initial.
 Cela permet de retrouver l'environnement tel qu'il était avant l'ISR. En même temps le processeur nettoie les bits qu'ils avait activé dans le NVIC status register.
 
-![Stack_Unstack](Stack_Unstack_ISR.jpg)
+![Stack_Unstack](SOFTWARE/GPIO/Stack_Unstack_ISR.jpg)
 
 Comme le PC a été sauvegardé dans la stack, le processeur est capable de revenir dans son état initial.
 L'ISR termine par l'instruction `BX LR`. Notez que LR dans une routine d'interruption a une signification différente de LR dans une sous-routine normale.
@@ -250,7 +250,7 @@ Quand les processeurs Cortex-M utilise 8 bits pour stocker la valeur de priorit�
 Pour un cortex-M différent on peut avoir d'autres valeurs.
 Si je prend l'exemple du processeur STM32F401RE on a 16 niveau de priorité (8 bits):
 
-![Interrupt priority register](interrupt_priority_register.png)
+![Interrupt priority register](SOFTWARE/GPIO/interrupt_priority_register.png)
 
 ## Global Interrupt Enable and Disable
 En plus de la configuration du NVIC pour configurer individuellement les interruptions, le processeur cortex-M nous permet d'activer ou de déactiver des groupes d'interruption en changeant les registres d'état des interruptions du processeur (CPS)
@@ -283,11 +283,11 @@ Par exemple : Le processeur map le GPIO PA0 vers EXTI0, PA1 vers EXTI1, PA2 vers
 De plus, il n'y a qu'une seule interruption externe sur toutes les broches avec le même numéro sur tous les ports GPIO.
 Par exemple, si la broche PA3 déclenche une interruption. Nous pouvons pas utiliser les broches PB3, PC3, PD3 ou PE3 comme source externe d'interruption.
 
-![External_Interrupt_event_line_mapping](External_Interrupt_event_line_mapping.png)
+![External_Interrupt_event_line_mapping](SOFTWARE/GPIO/External_Interrupt_event_line_mapping.png)
 
 Dans la figure ci dessus on voit que si on appui par exemple sur un boutton relié à la pin PA3, le voltage de PA3 passe à l'état haut. Le Software devrait donc configurer la broche PA3 en pull down en interne et donc avoir un PA3 en basse tension quand le boutton n'est pas appuyé.
 
-![Debounce_button](Debounce_button.png)
+![Debounce_button](SOFTWARE/GPIO/Debounce_button.png)
 
 Par exemple sur le schéma ci dessus (NUCLEO-F401RE) on retrouve le bouton avec un système de debounce qui permet d'éviter l'effet "rebond", avec en interne dans le processeur une résistance de pull-down configuré en software.
 

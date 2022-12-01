@@ -28,14 +28,14 @@ Par conséquent, 1 broche correspond à 1 bit.
 ### GPIO Intput mode : Pull Up and Pull Down
 
 
-![Pull-Up-Pull-Down](Pull-up-and-Pull-down-Resistor.png)
+![Pull-Up-Pull-Down](SOFTWARE/GPIO/Pull-up-and-Pull-down-Resistor.png)
 
 ### GPIO Input : Schmitt Trigger
 
 Habituellement chaques entrée d'un GPIO contiennent un trigger de Schmitt. Ce dernier utilise un comparateur pour convertir un signal soit bruité pour obtenir une sortie plus clean.
 
 Le trigger de Schmitt utilise deux valeurs de seuil et évite ainsi les effets indésirables d'un simple comparateur.
-![Schmitt](Schmitt-Trigger.png)
+![Schmitt](SOFTWARE/GPIO/Schmitt-Trigger.png)
 
 ### GPIO Open-Drain Output
 

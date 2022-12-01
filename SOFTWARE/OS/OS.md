@@ -11,7 +11,7 @@ Le système d'exploitation est composé lui même d'un élément central appelé
 - La manipulation d'un système de fichier (filesystem)
 - Gestion de l'accès aux ressources matérielles (Drivers).
 
-![OS](OS.jpg)
+![OS](SOFTWARE/OS/OS.jpg)
 
 Sans rentrer dans le fonctionnement interne de l'OS: il y a plusieurs point d'entrés pour un développeur pour interargir avec l'OS.
 - l'API de programmation d'application : permet d'interférer avec l'OS pour la conception d'applications.
@@ -20,7 +20,7 @@ Sans rentrer dans le fonctionnement interne de l'OS: il y a plusieurs point d'en
 
 Il est bon de faire la différence entre un RTOS (Real-Time Operating System) et un GPOS (General Purpose Operating System).
 
-![RTOS-vs-GPOS.jpg](RTOS-vs-GPOS.jpg)
+![RTOS-vs-GPOS.jpg](SOFTWARE/OS/RTOS-vs-GPOS.jpg)
 
 
 ## General Purpose Operating System
@@ -125,7 +125,7 @@ Exemple : Distributeur de billets, téléphones portables, jeux vidéos.
 
 On distingue deux types de noyaux RTOS, les noyaux préemptifs, et les noyaux non préemptif ou collaboratif.
 
-![Noyaux_preemptif_collaboratif](Noyaux_preemptif_collaboratif.png)
+![Noyaux_preemptif_collaboratif](SOFTWARE/OS/Noyaux_preemptif_collaboratif.png)
 
 ## Les algorithmes d'ordonnancement
 
@@ -206,7 +206,7 @@ struct os_tcb {
 
 Dans un RTOS le noyau va utiliser une zone mémoire RAM de taille configurable nommée "Heap" qui contient la pile et le TCB correspondant à chaque tâches gérée par le noyau.
 
-![OS_Memory_Utilization](OS_Memory_Utilization.png)
+![OS_Memory_Utilization](SOFTWARE/OS/OS_Memory_Utilization.png)
 
 #### Tasks States
 
@@ -216,7 +216,7 @@ Une tâche peut avoir différents états à savoir :
 - Running
 - Blocked
 
-![Tasks_states](Tasks_states.png)
+![Tasks_states](SOFTWARE/OS/Tasks_states.png)
 
 Certaines caractéristiques sont communes à de nombreux RTOS. 
 L'une de ces similitudes est la fonction de blocage et de non blocage des appels.
@@ -515,12 +515,12 @@ Dans cet exemple, une tâche de priorité plus élevée et des ISR s'exécutent 
 Les tâches tentent de retarder de 20 ms, mais en raison de leur priorité, elles s'exécutent à des intervalles variables.
 
 Cela provoque une gigue dans l'exécution de la tâche
-![Timer_OS_delay_resolution1](Timer_OS_delay_resolution1.png)
+![Timer_OS_delay_resolution1](SOFTWARE/OS/Timer_OS_delay_resolution1.png)
 
 Si la tâche de haute priorité prolonge son exécution au-delà d'un top d'horloge, la tâche de basse priorité peut même être retardée de deux tops d'horloge et manquer son échéance.
 
 
-![Timer_OS_delay_resolution2](Timer_OS_delay_resolution2.png)
+![Timer_OS_delay_resolution2](SOFTWARE/OS/Timer_OS_delay_resolution2.png)
 
 Ces situations existent avec tous les noyaux temps réel et sont liées à la charge de traitement du processeur et éventuellement à une conception système incorrecte.
 Solution possible :

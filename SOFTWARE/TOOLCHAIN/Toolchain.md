@@ -23,12 +23,12 @@ Ainsi le programme est écris sur une machine Intel,AMD,etc ... et l'architectur
 Un des cross-compilateurs les plus utilisé pour arm est : `arm-none-eabi`
 Qui présente les différents compilateurs habituel tel que `gcc g++ as` etc ...
 
-![arm-none-eabi](arm-none-eabi.png)
+![arm-none-eabi](SOFTWARE/TOOLCHAIN/arm-none-eabi.png)
 
 La compilation est le processus qui se déroule en plusieurs phases pour créer les fichiers nécéssaire à l'execution du programme par la machine.
 Elle permet de traduire un programme C en langage machine (binaire) que pourras executer cette dernière.
 
-![gif_compil](gif-assembly-to-machine-code.gif)
+![gif_compil](SOFTWARE/TOOLCHAIN/gif-assembly-to-machine-code.gif)
 
 Elle se déroule en plusieurs phases :
 
@@ -57,7 +57,7 @@ Il permet aussi d'indiquer au programme ou se trouve le point d'entrée. (Souven
 
 Le language de programmation d'un fichier de Linker est "GNU Linker Command Language".
 
-![memory_management](memory_management.png)
+![memory_management](SOFTWARE/TOOLCHAIN/memory_management.png)
 
 Par exemple avec le compilateur chez TI ce fichier porte souvent l'extension .cmd, sous GCC il porte l'extension .ld, sous IAR on le retrouve sous l'extension .icf
 
@@ -97,7 +97,7 @@ Typiquement un fichier de Link a une commande "MEMORY".
 
 Les zones mémoires sont décrite dans ce fichier par exemple pour le processeur AM335X de chez TI: ces zones dépendent du memory map du microcontoleur choisi.
 Par exemple pour le processeur AM335X on trouve dans la doc : https://www.ti.com/lit/ug/spruh73q/spruh73q.pdf
-![Memory_map_AM335X](memory_map_am335x.png)
+![Memory_map_AM335X](SOFTWARE/TOOLCHAIN/memory_map_am335x.png)
 ```
 MEMORY
 {

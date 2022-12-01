@@ -9,4 +9,4 @@ Chaque processus dispose d'une configuration personnelle de la MMU. Cette derni�
 Un processus ne voit que les pages de mémoire physique qui lui ont été attribué par le noyau ; 
 les pages des autres processus ne sont projetées à aucun emplacement de sa mémoire virtuelle.
 
-![alt text](mmu.png)
+![alt text](SOFTWARE/MMU/mmu.png)

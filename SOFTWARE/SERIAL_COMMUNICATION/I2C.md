@@ -5,7 +5,7 @@ Il permet de faire communiquer deux périphériques en utilisant deux fils : un 
 Les deux fils permet de réduire le nombre de broches physique, le rend bon marché et simple à interfacer.
 Les données d'un tel bus peuvent être transmisse dans les 100Kbits/s dans le mode standard, 400Kbits/s pour le mode rapide, et plus de 3.4 Mbits/s pour le mode très rapide.
 
-![I2C_wiring](I2C_wiring.png)
+![I2C_wiring](SOFTWARE/SERIAL_COMMUNICATION/I2C_wiring.png)
 
 Chaques périphériques, y compris le périphérique maitre possède une unique addresse qui est typiquement sur 7,10, ou 16 bits. Suivant la fonction, chaques devices peut être emmeteur ou recepteur.
 Par exemple une sonde de température numérique peut se comporter en éméteur.
@@ -38,16 +38,16 @@ Faire un compromis entre la vitesse et la puissance dissipé dans la résistance
 En utilisant une résistance plus faible on utilise plus de puissance mais nous sommes capable d'utiliser le bus plus rapidement.
 
 Pour mieux comprendre ce qu'il se passe regardons le front montant de l'horloge SCL par exemple :
-![I2C_Rising_time](I2C_Rising_time.png)
+![I2C_Rising_time](SOFTWARE/SERIAL_COMMUNICATION/I2C_Rising_time.png)
 
 En réalité le front montant n'est pas instantannée. La raison de cela est une capacitance parasite sur le bus I2C. 
 Si le temps de montée et de décente est trop longue le signal I2C ne sera pas capable de transmettre les données.
 
-Plus d'info ici : [I2C_Pull_Up_Resistor](I2C_Pull_Up_Resistor.pdf)
+Plus d'info ici : [I2C_Pull_Up_Resistor](SOFTWARE/SERIAL_COMMUNICATION/I2C_Pull_Up_Resistor.pdf)
 
 ### I2C : Le protocole.
 
-![I2C_Protocol](I2C_Protocol.jpg)
+![I2C_Protocol](SOFTWARE/SERIAL_COMMUNICATION/I2C_Protocol.jpg)
 
 Le protocole I2C comment toujours par un bit de start et termine par un bit de stop.
 
@@ -64,7 +64,7 @@ De ce fait, le transmetteur relache la ligne SDA durant la 9ième période d'hor
 Si le SDA est vers le bas, l'ACK est confirmé.
 Si le SDA est vers le haut, on obtient un NACK.
 
-![I2C_ACK_NACK](I2C_ACK_NACK.png)
+![I2C_ACK_NACK](SOFTWARE/SERIAL_COMMUNICATION/I2C_ACK_NACK.png)
 
 - Quand le maitre envoi une donnée à l'esclave, un NACK de l'esclave signifie que la communication a échoué. Dans ce cas le maitre doit alors envoyer un bit de stop du transfert courant et redémarrer le transfert avec un bit de start.
 - Quand l'esclave envoi une donnée au maitre, un NACK du maitre signifie que le maitre a envoyé un bit de stop pour terminer la communication après que le bytes ai été transféré.
@@ -74,7 +74,7 @@ Si l'esclave est trop occupé pour recevoir un autre octet, il maintient la lign
 En raison de la logique "AND" du fil, le maître ne peut pas piloter SCL haut si l'esclave maintient SCL à bas. 
 Le maître reprend le transfert de données après que l'esclave a libéré SCL.
 
-![I2C_Block_Diagram](I2C_Block_Diagram.png)
+![I2C_Block_Diagram](SOFTWARE/SERIAL_COMMUNICATION/I2C_Block_Diagram.png)
 
 Les processeurs peuvent posséder plusieurs interfaces I2C. 
 Sur l'image ci dessus on retrouve le block diagram d'un STM32.
@@ -109,7 +109,7 @@ Il faut donc 9 cycle pour envoyer 1 octet.
 Il se peut que le maitre génére un bit de start sans bit de stop avant. Cela permet au master de communiquer avec un autre slave ou avec le même esclave sans relacher le bus.
 Par example, un maitre peut envoyer une commande à un slave puis immédiatement recevoir une donnée de l'esclave.
 
-![I2C_Frame](I2C_Frame.png)
+![I2C_Frame](SOFTWARE/SERIAL_COMMUNICATION/I2C_Frame.png)
 
 Dans le cas d'un slave qui a une addresse sur 10 bits la trame change légèrement.
 - Après avoir envoyé le start bytes, le premier octet envoyé par le master correspond à une suite de 5 bits constants (0b11110) + les deux bits MSB de l'addresse de l'esclave. Ensuite il envoi un bit  ($R/\overline{\rmW}$).
