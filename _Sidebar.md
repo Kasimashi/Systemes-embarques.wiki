@@ -14,6 +14,7 @@
 **SOFTWARE**
 
 * [Les registres](REGISTERS)
+* [L'assembleur ARM](ASSEMBLER)
 * [Les opérations atomiques](ATOMICS)
 * [Bootloader : U-Boot](U-BOOT)
 * [Le langage C](C_LANGAGE)

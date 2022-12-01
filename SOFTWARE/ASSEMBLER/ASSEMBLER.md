@@ -1,0 +1,64 @@
+# Le Language Assembleur
+
+## Assembly directive 
+
+| | Instruction          |
+| :--------------- |:---------------:|
+| AREA | Créer un nouveau block de donnée ou de code          |
+| ENTRY |    Permet de déclarer un point d'entrée pour le programme       |
+| ALIGN |     Aligne les donnée ou le code à un 'memory boundary'      |
+| DCB (Define Constant Byte) |      Alloue un ou plusieurs bytes (8 bits) de données     |
+| DCW (Define Constant Half-word) |      Alloue un ou plusieurs halfword (16 bits) de données     |
+| DCD (Define Constant Word) |      Alloue un ou plusieurs word (32 bits) de données     |
+| DCQ (Define Constant Double Word) |      Alloue un ou plusieurs double word (64 bits) de données     |
+| DCFS |     Alloue un ou plusieurs single precision (32 bits) floating point numbers      |
+| DCFB |      Alloue un ou plusieurs double precision (64 bits) floating point numbers     |
+| SPACE  (Define 0 bytes)|     Alloue un espace mémoire remplis de 0      |
+| FILL (Define initialized bytes) |       Alloue un block de mémoire remplis avec une valeur donnée    |
+| EQU |      Donne un nom de symbole à une constante numérique     |
+| RN |     Donne un nom de symbole à un registre      |
+| EXPORT |    Déclare un symbole et le rend visible par les autres fichiers sources       |
+| IMPORT |    Récupère un symbole déclaré dans un autre fichier source       |
+| INCLUDE/GET |    Inclus un fichier source externe du fichier courant       |
+| PROC |     Déclare un début de procédure ou de fonction      |
+| ENDP |     Déclare la fin d'une procédure ou d'une fonction      |
+| END |     Déclare la fin d'un fichier source      |
+
+Exemple :
+```
+	AREA myData, DATA, READWRITE
+hello	DCB "HelloWorld!",0 ; Allocation d'une chaine de caractère avec un caractère de fin de ligne
+dollar DCB 2,10,0,200 ; Allocation d'entier allant de -128 à 255.
+score DCD 2,3.5
+miles DCW 100,200,50
+p	SPACE 255
+f	FILL	20,0xFF,1 ; Allocation de 20 bytes setté à 0xFF
+binary	DCB 2_01010101 ; Allocation d'un byte en binaire
+octal	DCB 8_73 ;Allocation d'un byte en octal
+char	DCB 'A' ;Allocation d'un byte en ASCII
+
+```
+
+
+
+## Branch Instruction
+
+Les instructions qui permettent de faire des sauts dans le code : 
+
+| | Instruction          | Description | Flag testé |
+| :--------------- |:---------------:| -----:| -----:|
+| Unconditional Branch | **B** label          |Branch to label | none |
+| Conditional Branch | **BEQ** label          |Branch if EQual | Z=1 |
+| Conditional Branch | **BNE** label          |Branch if Not Equal | Z=0 |
+| Conditional Branch | **BCS/BHS** label          |Branch unsigned Higher or Same | C=1 |
+| Conditional Branch | **BCC/BLO** label          |Branch if unsigned LOwer | C=0 |
+| Conditional Branch | **BMI** label          |Branch if MInus (Negative) | N=1 |
+| Conditional Branch | **BPL** label          |Branch if PLus (Positive or zero) | N=0 |
+| Conditional Branch | **BVS** label          |Branch if oVerflow Set| V=1 |
+| Conditional Branch | **BVC** label          |Branch if oVerflow Clear | V=0 |
+| Conditional Branch | **BHI** label          |Branch if unsinged HIgher | C = 1 & Z = 0 |
+| Conditional Branch | **BLS** label          |Branch if unsigned Lover or Same | C = 0 & Z = 1 |
+| Conditional Branch | **BGE** label          |Branch if Greater or Equal | N = V |
+| Conditional Branch | **BLT** label          |Branch if signed Less Than | N != V |
+| Conditional Branch | **BGT** label          |Branch if signed Greater Than | Z = 0 & N = V |
+| Conditional Branch | **BLE** label          |Branch is signed Less than or Equal | Z = 1 & N != V |
