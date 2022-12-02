@@ -34,6 +34,7 @@ Cela inclut les téléphones, les routeurs et sans oublier les appareils IoT qui
 Cela dit, le processeur ARM est devenu l'un des cœurs de processeur les plus répandus au monde.
 
 ![STM32](https://user.oc-static.com/upload/2017/08/16/15028731737617_NUCLEO-F103RB.jpeg)
+
 Un tel processeur est disponible pour un peu plus d’une dizaine d’euro sur une carte de développement.
 Cette carte dispose d’une connectique compatible avec les composants Arduino, ce qui vous permettra de poursuivre sa prise en main en investissant dans quelques composants supplémentaires. 
 Pour l’utiliser, il suffit d’un simple câble USB  et une chaîne de développement adaptée.
