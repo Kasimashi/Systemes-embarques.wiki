@@ -26,6 +26,16 @@ Par exemple on peut utiliser une macro `HWREG` pour lire en mémoire sur 32 bits
 #define HWREG(x) (*((volatile unsigned int *)(x))) //Accès à la valeur de l'addresse 'x';
 ```
 
+### Les directives PRAGMA
+
+```
+#pragma optimization_level 0 //Permet sur IAR d'enlever l'optimisation pour un fichier
+```
+
+Elles sont utilisés pour modifier le comportement du compilateur (par exemple, en termes d'optimisation du code généré, ou de génération des infos de débogage)
+Ensuite, l'utilisation des pragmas est propre à chaque compilo, alors c'est la doc de ton compilo qu'il faut aller voir pour avoir la liste des pragmas supportés et leur signification.
+
+
 ## Les mots clées 
 
 - `volatile`
@@ -33,11 +43,6 @@ Mot-clé qui est un qualificatif indiquant au compilateur que la valeur du varia
 
 - `mutable`
 Désigne une variable membre qui peut être modifiée par une fonction const.
-
-### Les directives PRAGMA
-
-Elles sont utilisés pour modifier le comportement du compilateur (par exemple, en termes d'optimisation du code généré, ou de génération des infos de débogage)
-Ensuite, l'utilisation des pragmas est propre à chaque compilo, alors c'est la doc de ton compilo qu'il faut aller voir pour avoir la liste des pragmas supportés et leur signification.
 
 
 ## Les pointeurs
