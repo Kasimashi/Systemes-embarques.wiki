@@ -9,10 +9,36 @@ Mais parfois le language C ne suffit pas il faut revenir au language assembleur.
 Il peut être intéressant de mixer des fichiers écrits en langage C avec des fichiers écrits en langage d’assemblage.
 Un tel exemple est disponible dans la section STM32, Assembleur et C.
 
+## Les directives de preprocessing
+
+### Les DEFINES
+En langage de programmation C, la directive #define permet les définitions de macros dans le code. Ces définitions de macros permettent de déclarer des valeurs constantes pour
+utiliser tout au long du code Les définitions de macros ne sont pas des variables et ne peuvent pas être modifiées par le programme comme variables. 
+Il est utilisé lors de la création de constantes qui représentent des nombres, des chaînes ou expressions et sont remplacés lors de la phases de compilation par le préprocesseur.
+
+```
+#define CNAME (expression) (called Macros)
+```
+
+Par exemple on peut utiliser une macro `HWREG` pour lire en mémoire sur 32 bits (unsigned int) :
+
+```
+#define HWREG(x) (*((volatile unsigned int *)(x))) //Accès à la valeur de l'addresse 'x';
+```
+
 ## Les mots clées 
 
 - `volatile`
 Mot-clé qui est un qualificatif indiquant au compilateur que la valeur du variable peut changer à tout moment sans qu'aucune action ne soit entreprise par le code. Ceci peut être le cas pour une varibale globale modifiée par une ISR, une variable globale qui est accessible par du multi-tâche., ou encore les périphériques qui sont mappé directement sur la mémoire.
+
+- `mutable`
+Désigne une variable membre qui peut être modifiée par une fonction const.
+
+### Les directives PRAGMA
+
+Elles sont utilisés pour modifier le comportement du compilateur (par exemple, en termes d'optimisation du code généré, ou de génération des infos de débogage)
+Ensuite, l'utilisation des pragmas est propre à chaque compilo, alors c'est la doc de ton compilo qu'il faut aller voir pour avoir la liste des pragmas supportés et leur signification.
+
 
 ## Les pointeurs
 
@@ -75,22 +101,6 @@ a = a << 1;
 Décallage à droite de 1 de la variable a : (division par 2)
 ```
 a = a >> 1;
-```
-
-## DEFINES
-En langage de programmation C, la directive #define permet les définitions de macros dans le code. Ces définitions de macros permettent de déclarer des valeurs constantes pour
-utiliser tout au long du code Les définitions de macros ne sont pas des variables et ne peuvent pas être modifiées par le programme comme variables. 
-Il est utilisé lors de la création de constantes qui représentent des nombres, des chaînes ou expressions et sont remplacés lors de la phases de compilation par le préprocesseur.
-
-```
-#define CNAME (expression) (called Macros)
-```
-
-## Accès en mémoire :
-
-Exemple d'une macro pour accéder en mémoire sur 32 bits (unsigned int)
-```
-#define HWREG(x) (*((volatile unsigned int *)(x))) //Accès à la valeur de l'addresse 'x';
 ```
 
 ## Masquages des bits :
