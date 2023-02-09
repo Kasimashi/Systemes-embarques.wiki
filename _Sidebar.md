@@ -31,15 +31,12 @@
 * [Direct Memory Access](DMA)
 * [Le controle moteur](MOTOR_DRIVER)
 * [PWM](PWM)
-
 * [Les communcations séries](SERIAL_INTRO)
 - [L'UART](UART)
 - [Le SPI](SPI)
 - [L'I2C](I2C)
 - [L'USB](USB)
 - [Le bluetooth](BLUETOOH)
-
-
 * [OS - RTOS/GPOS](OS)
 * [MiddleWare](MIDDLEWARE)
 * [Le modèle OSI](OSI)
