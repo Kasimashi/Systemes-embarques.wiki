@@ -48,8 +48,8 @@
 
 **La cybersécurité**
 
-* [Elliptic curve](Elliptic_curve)
-* [Elliptic curve Diffie–Hellman(ECDH) / Echange de clefs](Elliptic_curve_Diffie–Hellman)
+* [Elliptic curve / Créations des clefs](Elliptic_curve)
+* [Elliptic curve Diffie–Hellman(ECDH) / Echange des clefs](Elliptic_curve_Diffie–Hellman)
 
 **Les protocoles**
 
