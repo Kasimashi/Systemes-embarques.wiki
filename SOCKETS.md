@@ -127,32 +127,24 @@ Pour écrire ces informations dans la structure d’adresse, il faudra utiliser 
 
 ⚠️ L'ordre des octets du réseau est en fait big-endian. Il est donc plus prudent d'appeler des fonctions qui respectent cet ordre pour coder des informations dans les en-têtes des protocoles réseaux.
 
+On rappelle qu’une communication TCP est bidirectionnelle full duplex et orientée flux d’octets. 
+Il faut donc des fonctions pour écrire (envoyer) et lire (recevoir) des octets dans la socket. 
+Les fonctions d’échanges de données sur une socket TCP sont :
+- read() et write() qui permettent la réception et l’envoi d’octets sur un descripteur de socket
+- recv() et send() qui permettent la réception et l’envoi d’octets sur un descripteur de socket avec un paramètre flags
 
-```
-	int descripteurSocket;
-	descripteurSocket=socket(PF_INET,SOCK_STREAM,0);
-	if(descripteurSocket<0) { 
-		perror("socket");//Affichelemessaged’erreur 
-		exit(-1);//Onsortenindiquantuncodeerreur 
-	} 
+⚠️ Les appels recv() et send() sont spéciques aux sockets en mode connecté. La seule différence avec read() et write() est la présence de flags (cf. `man 2 send`).
 
-	struct sockaddr_in pointDeRencontreDistant; 
-	socklen_t longueurAdresse; 
-	// Obtient la longueur en octets de la structure 
-	sockaddr_in longueurAdresse = sizeof(pointDeRencontreDistant);
-	 // Initialise à 0 la structure sockaddr_in 
-	memset(&pointDeRencontreDistant, 0x00, longueurAdresse); 
-	// Renseigne la structure sockaddr_in avec les informations du serveur distant
+Évidemment, un serveur TCP a lui aussi besoin de créer une socket SOCK_STREAM dans le domaine PF_INET. Mis à part cela, le code source d’un serveur TCP basique est très différent d’un client TCP dans le principe. On rappelle qu’un serveur TCP attend des demandes de connexion en provenance de processus client. Le processus client doit connaître au moment de la connexion le numéro de port d’écoute du serveur. Pour mettre en oeuvre cela, le serveur va utiliser l’appel système bind() qui va lui permettre de lier sa socket d’écoute à une interface et à un numéro de port local à sa machine . Il suffit donc d’initialiser une structure sockaddr_in avec les informations locales du serveur (adresse IPv4 et numéro de port).
 
-	pointDeRencontreDistant.sin_family = PF_INET;
-	 // On choisit le numéro de port d’écoute du serveur 
-	pointDeRencontreDistant.sin_port = htons(IPPORT_USERRESERVED); // = 5000
-	 // On choisit l’adresse IPv4 du serveur 
-	inet_aton("192.168.52.2", &pointDeRencontreDistant.sin_addr); // à modifier selon ses besoins
+⚠️ Normalement il faudrait indiquer l'adresse IPv4 de l'interface locale du serveur qui acceptera les demandes de connexions. Il est ici possible de préciser avec INADDR_ANY que toutes les interfaces locales du serveur accepteront les demandes de connexion des clients.
 
-	//ferme la ressource avant de quitter 
-	close(descripteurSocket);
-	return 0; 
-}
-```
+Maintenant que le serveur a créé et attaché une socket d’écoute, il doit la placer en attente passive, c’est-à-dire capable d’accepter les demandes de connexion des processus clients. Pour cela, on va utiliser l’appel système listen() :
 
+⚠️ Si la file est pleine, le serveur sera dans une situation de DOS (Deny Of Service) car il ne peut plus traiter les nouvelles demandes de connexion.
+
+Cette étape est cruciale pour le serveur. Il lui faut maintenant accepter les demandes de connexion en provenance des processus client. Pour cela, il va utiliser l’appel système accept().
+
+⚠️ Explication : imaginons qu'un client se connecte à notre socket d'écoute. L'appel accept() va retourner une nouvelle socket connectée au client qui servira de socket de dialogue. La socket d'écoute reste inchangée et peut donc servir à accepter des nouvelles connexions.
+
+Le principe est simple mais un problème apparaît pour le serveur : comment dialoguer avec le client connecté et continuer à attendre des nouvelles connexions? Il y a plusieurs solutions à ce problème notamment la programmation multi-tâche car ici le serveur a besoin de paralléliser plusieurs traitements.
