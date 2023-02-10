@@ -148,3 +148,33 @@ Cette étape est cruciale pour le serveur. Il lui faut maintenant accepter les d
 ⚠️ Explication : imaginons qu'un client se connecte à notre socket d'écoute. L'appel accept() va retourner une nouvelle socket connectée au client qui servira de socket de dialogue. La socket d'écoute reste inchangée et peut donc servir à accepter des nouvelles connexions.
 
 Le principe est simple mais un problème apparaît pour le serveur : comment dialoguer avec le client connecté et continuer à attendre des nouvelles connexions? Il y a plusieurs solutions à ce problème notamment la programmation multi-tâche car ici le serveur a besoin de paralléliser plusieurs traitements.
+
+## Programmation socket UDP (Linux)
+
+![Socket UDP](https://www.cs.dartmouth.edu/~campbell/cs60/UDPsockets.jpg)
+
+Pour créer une socket on utilisera l'appel système `socket()`. (Se référencer au man de socket)
+
+Le prototype de la fonction est la suivante `int socket(int domain, int type, int protocol);`
+
+- On souhaite créer une socket dans le **domaine** IPV4 il faudra donc utiliser `AF_INET`
+- On souhaite créer une socket TCP il faudra donc utiliser une socket du **type** : `SOCK_DGRAM`
+- On souhaite créer une socket TCP il faudra donc utiliser une socket avec le **protocol** : `IPPROTO_UDP`
+
+Maintenant que nous avons créé une socket UDP, le client pourrait déjà communiquer avec un serveur UDP car nous utilisons un mode non-connecté.
+
+![Un échange en UDP](https://user-images.githubusercontent.com/62567511/218193871-af6e0fbb-22b2-4963-8271-6a2c93087749.png)
+
+On va tout d’abord attacher cette socket à une interface et à un numéro de port local de sa machine en utilisant utiliser l’appel système bind(). Cela revient à créer un point de rencontre local pour le client.
+Les fonctions d’échanges de données sur une socket UDP sont recvfrom() et sendto() qui permettent la réception et l’envoi d’octets sur un descripteur de socket en mode non-connecté.
+
+⚠️ Les appels recvfrom() et sendto() sont spécifiques aux sockets en mode non-connecte. ls utiliseront en argument une structure sockaddr_in pour PF_INET.
+
+Le code source d’un serveur UDP basique est très similaire à celui d’un client UDP. Évidemment, un serveur UDP a lui aussi besoin de créer une socket SOCK_DGRAM dans le domaine PF_INET. Puis, il doit utiliser l’appel système bind() pour lier sa socket d’écoute à une interface et à un numéro de port local à sa machine car le processus client doit connaître et fournir au moment de l’échange ces informations.
+Il suffit donc d’initialiser une structure sockaddr_in avec les informations locales du serveur (adresse IPv4 et numéro de port).
+ 
+
+⚠️ Il est ici possible de préciser avec INADDR_ANY que toutes les interfaces locales du serveur accepteront les échanges des clients.
+
+
+
