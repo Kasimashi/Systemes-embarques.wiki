@@ -6,7 +6,8 @@ Pour cela on utilisera un système de certificats. Les certificats peuvent être
 
 ## Les certificats X509.v3
 
-Généralement encodé en base64 (réversible et décodable) il contient les éléments suivants :
+Généralement encodé en base64 (réversible et décodable) ils contiennent les éléments suivants :
+
 ![image](https://user-images.githubusercontent.com/62567511/218231337-6d365593-84a0-49df-a78d-a95471fb3d50.png)
 
 
