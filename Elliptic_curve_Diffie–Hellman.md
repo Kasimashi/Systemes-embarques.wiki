@@ -19,8 +19,9 @@ Alice va faire de même avec sa clef public ( $Q_A$ ) et sa clef privée ( $d_A$
 
 $Q_A = d_A \times G$
 
-Ils vont échanger ensuite leurs clef publiques. Alice va ensuite utiliser la clef public de Bob et sa clef privée pour calculer:
-La clef partagée d'Alice : 
+Ils vont échanger ensuite leurs clef publiques. 
+Alice va ensuite utiliser la clef public de Bob et sa clef privée pour calculer:
+La clef partagée : 
 
 $SharekeyAlice=d_A \times Q_B$
 
