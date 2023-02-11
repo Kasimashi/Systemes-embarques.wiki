@@ -41,4 +41,10 @@ Les clefs partagées sont donc identiques
 
 L'image suivante illustre le processus : 
 
+
+![image](https://user-images.githubusercontent.com/62567511/218227394-97730dc3-bcfc-4845-9d01-0ca887718964.png)
+
+## Example
+
 ![image](https://user-images.githubusercontent.com/62567511/218224853-22f2d582-bcf8-425e-b6e9-0de4f87e1ac5.png)
+
