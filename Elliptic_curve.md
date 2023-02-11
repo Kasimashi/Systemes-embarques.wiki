@@ -70,7 +70,7 @@ Soient les paramètres (A, B, P, G, n) tels que :
 
 - La courbe C définie par : $y^2 = x^3 + Ax + B (mod P)$
 - G un point de la courbe
-- n le nombre entier tel que n * G = 0
+- n le nombre entier tel que n * G = 0 (Correspond au nombre de groupes elliptiques: dans l'exemple ci dessus 28)
 
 Pour générer une clé privée, il suffit de choisir au hasard un nombre s entre 1 et N - 1. Facile, non ? La clé publique, quand à elle, est égale au point $Q = s \times G.$
 
