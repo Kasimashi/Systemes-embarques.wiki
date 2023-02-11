@@ -2,6 +2,9 @@
 
 L'algorithme ECDSA (Elliptic Curve Digital Signature Algorithm) permet de signer des messages ; en lui même, il n'a pas grand intérêt, donc pas la peine d'en faire des tartines.
 
+![image](https://user-images.githubusercontent.com/62567511/218227776-7d0fcd00-f669-43dd-9957-032f97c6de09.png)
+
+
 ## Signature d'un message
 
 Imaginez que vous souhaitiez signer quelque chose, n'importe quelle suite de bits (une phrase, un fichier, on s'en fout). Voici comment on signe ce bazar avec la courbe (A, B, P, G, n) :
