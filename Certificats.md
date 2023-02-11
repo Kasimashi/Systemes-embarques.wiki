@@ -4,3 +4,9 @@ Le problème principal dans les communications sécurisés : c'est que l'on n'a 
 
 Pour cela on utilisera un système de certificats. Les certificats peuvent être assimilés à des cartes d'identité virtuelles. Comme dans la réalité ces cartes d'identité, une fois vérifiées, permettent de s'assurer que la personne que l'on a en face de nous est bien la bonne. Les certificats seront ainsi utilisés pour signer les clés publiques.
 
+## Les certificats X509.v3
+
+Généralement encodé en base64 (réversible et décodable) il contient les éléments suivants :
+![image](https://user-images.githubusercontent.com/62567511/218231337-6d365593-84a0-49df-a78d-a95471fb3d50.png)
+
+
