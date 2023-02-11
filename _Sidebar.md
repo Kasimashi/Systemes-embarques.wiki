@@ -52,6 +52,7 @@
 * [Hashage MD5,SHA1,SHA256,SHA512](Hashage)
 * [Certificat](Certificats)
 * [Elliptic curve / Créations des clefs](Elliptic_curve)
+* [Diffie–Hellman(DH) / Echange des clefs](Diffie–Hellman)
 * [Elliptic curve Diffie–Hellman(ECDH) / Echange des clefs](Elliptic_curve_Diffie–Hellman)
 * [Elliptic curve digital signature Algortithm (ECDSA) / Signature digitale](Elliptic_curve_digital_signature)
 
