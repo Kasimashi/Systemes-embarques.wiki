@@ -5,13 +5,7 @@
 
 C'est une interface de programmation qui est très utilisé pour la communication réseau et qui est intégrée dans le noyau.
 
-Modèle des sockets | Modèle OSI
--- | --
-Application utilisant les sockets | Application,Présentation,Session
-UDP/TCP | Transport
-IP/ARP | Réseau
-Ethernet, X25, ... | Liaison, Physique
-
+![image](https://user-images.githubusercontent.com/62567511/218787783-fb097abe-b543-4b6b-973a-e55a002ea7a9.png)
 
 ### Utilisation
 
