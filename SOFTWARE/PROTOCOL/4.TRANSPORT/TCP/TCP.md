@@ -4,6 +4,9 @@
 
 Bob Kahn, arrivé à l'ARPA depuis 1972, commença à travailler sur les bases d'un nouveau protocole, déjà baptisé TCP (Transmission Control Protocol), permettant d'acheminer des données sur un réseau en les fragmentant en petits paquets. Au printemps 1973, il demanda à Vinton Cerf (alors à Stanford) de l'aider à bâtir le protocole.
 
+![Bob Kahn](https://user-images.githubusercontent.com/62567511/218794997-7810feed-dafe-4b17-865a-10e08dededd2.png)
+
+
 En 1976, le DoD décida de déployer le protocole TCP sur le réseau ARPANET, composé de 111 machines reliées entre elles. En 1978, le protocole TCP fut scindé en deux protocoles : TCP et IP, pour constituer ce qui allait devenir la suite TCP/IP.
 
 # Caractéristiques
