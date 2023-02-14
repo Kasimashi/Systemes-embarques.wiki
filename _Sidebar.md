@@ -45,6 +45,7 @@
 
 * [Socket](SOCKETS)
 * [HTTP Headers](HTTP_HEADER)
+* [Qualité de service (QoS)](Quality_of_service)
 
 **La cybersécurité**
 
