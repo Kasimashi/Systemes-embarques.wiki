@@ -111,6 +111,8 @@ Dans de nombreux cas, il est possible de limiter le nombre d'accusés de récept
 
 On appelle effectivement cette méthode "méthode de la fenêtre glissante" car on définit en quelque sorte une fourchette de séquences n'ayant pas besoin d'accusé de réception, et celle-ci se déplace au fur et à mesure que les accusés de réception sont reçus.
 
+![image](https://user-images.githubusercontent.com/62567511/218795687-35b9255e-d5ab-448f-8371-1bd5a2607576.png)
+
 ![image](https://user-images.githubusercontent.com/62567511/218794127-853cbf6f-eb51-4742-bc16-2b00f231afc4.png)
 
 De plus, la taille de cette fenêtre n'est pas fixe. En effet, le serveur peut inclure dans ses accusés de réception en stockant dans le champ fenêtre la taille de la fenêtre qui lui semble la plus adaptée. Ainsi, lorsque l'accusé de réception indique une demande d'augmentation de la fenêtre, le client va déplacer le bord droit de la fenêtre.
