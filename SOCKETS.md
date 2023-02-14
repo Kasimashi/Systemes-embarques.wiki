@@ -5,6 +5,14 @@
 
 C'est une interface de programmation qui est très utilisé pour la communication réseau et qui est intégrée dans le noyau.
 
+Modèle des sockets | Modèle OSI
+-- | --
+Application utilisant les sockets | Application,Présentation,Session
+UDP/TCP | Transport
+IP/ARP | Réseau
+Ethernet, X25, ... | Liaison, Physique
+
+
 ### Utilisation
 
 Le développeur utilisera donc concrètement une interface pour programmer une application TCP/IP grâce par exemple :
@@ -216,3 +224,13 @@ Le tableau suivant répertorie les options de socket et de socket de couche IP p
 
 
 
+Les sockets se situent juste au-dessus de la couche transport du [modèle OSI](https://web.maths.unsw.edu.au/~lafaye/CCM/internet/tcpip.htm#OSI2) (protocoles [UDP](https://web.maths.unsw.edu.au/~lafaye/CCM/internet/udp.htm) ou [TCP](https://web.maths.unsw.edu.au/~lafaye/CCM/internet/tcp.htm)), elle-même utilisant les services de la couche réseau (protocole [IP](https://web.maths.unsw.edu.au/~lafaye/CCM/internet/protip.htm) / [ARP](https://web.maths.unsw.edu.au/~lafaye/CCM/internet/arp.htm)).
+
+Modèle des sockets	Modèle OSI
+Application utilisant les sockets	Application
+Présentation
+Session
+UDP/TCP	Transport
+IP/ARP	Réseau
+Ethernet, X25, ...	Liaison
+Physique
