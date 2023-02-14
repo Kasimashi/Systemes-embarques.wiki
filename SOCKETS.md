@@ -176,5 +176,43 @@ Il suffit donc d’initialiser une structure sockaddr_in avec les informations l
 
 ⚠️ Il est ici possible de préciser avec INADDR_ANY que toutes les interfaces locales du serveur accepteront les échanges des clients.
 
+## Modifier les options de ses sockets
+
+On peux modifier le comportement des trames du réseau avec les API `getsockopt` et `setsockopt`, les API `fcntl` ou encore `ioctl`
+
+### getsockopt et setsockopt
+
+Intéressons nous d'abord aux API : `getsockopt` et `setsockopt` : 
+
+```
+#include  <sys/socket.h>
+
+int  getsockopt ( int  sockfd ,  int  level ,  int  optname ,  void  * optval ,  socklen_t  * optlen ); 
+int  setsockopt ( int  sockfd ,  int  level ,  int  optname ,  const  void  * optval  socklen_t  optlen );
+
+/* Les deux renvoient : 0 si OK,–1 en cas d'erreur */
+```
+
+Arguments:
+
+- sockfd doit faire référence à un descripteur de socket ouvert.
+- level spécifie le code du système qui interprète l'option : le code socket général ou un code spécifique au protocole (par exemple, IPv4, IPv6, TCP ou SCTP).
+- optval est un pointeur vers une variable à partir de laquelle la nouvelle valeur de l'option est récupérée par setsockopt, ou dans laquelle la valeur actuelle de l'option est stockée par getsockopt. La taille de cette variable est spécifiée par l'argument final optlen , comme valeur pour setsockoptet comme valeur-résultat pour getsockopt.
+
+Le tableau suivant répertorie les options de socket et de socket de couche IP pour getsockoptet setsockopt.
+
+![image](https://user-images.githubusercontent.com/62567511/218704970-49307627-ca4b-4afe-bd8c-b4f0fdc00d9e.png)
+
+
+
+
+
+
+
+
+
+
+
+
 
 
