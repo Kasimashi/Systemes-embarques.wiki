@@ -9,13 +9,3 @@ Chacune des couches supérieur utile sa couche inférieur.
 On retrouve le modèle OSI dans WireShark , ce dernier nous permet de décortiquer nos trames envoyés sur le réseau et d'y comprendre facilement le contenu
 
 ![Wireshark](SOFTWARE/OSI/wireshark_1.png)
-
-
-## La couche application
-
-- Le protocole [Modbus](./PROTOCOL/7.APPLICATION/MODBUS/README.md)
-
-## La couche transport
-
-- Le protocole [TCP](./PROTOCOL/4.TRANSPORT/TCP/README.md)
-- Le protocole [UDP](./PROTOCOL/4.TRANSPORT/UDP/README.md)
