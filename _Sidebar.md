@@ -2,9 +2,11 @@
 
 **GET STARTED**
 
-* [Commencer dans les systèmes embarqués](EMBEDDED_GET_STARTED)
+
 * [L'histoire d'Internet/ARPANET](HISTORY_Internet)
 * [L'histoire d'UNIX](HISTORY)
+* [Les RFC](RFC)
+* [Commencer dans les systèmes embarqués](EMBEDDED_GET_STARTED)
 
 **Le monde Hardware**
 
