@@ -1,6 +1,6 @@
 # RFC (Request for Comments)
 
-En 1969, S. Crocker (alors à l'université de California) met au point le système « Request for Comments » ([RFC](https://web.maths.unsw.edu.au/~lafaye/CCM/internet/rfc.htm)). Il s'agit de documents présentés sous forme de note, permettant aux chercheurs d'échanger leurs travaux.
+En 1969, Steve. Crocker (alors à l'université de California) met au point le système « Request for Comments » ([RFC](https://web.maths.unsw.edu.au/~lafaye/CCM/internet/rfc.htm)). Il s'agit de documents présentés sous forme de note, permettant aux chercheurs d'échanger leurs travaux.
 
 Jon Postel (6 août 1943 - 16 octobre 1998) fut chargé de l'administration de ces documents jusqu'à sa mort.
 
@@ -45,3 +45,5 @@ Les numéros de port | [RFC3232](http://www.ietf.org/rfc/rfc3232.txt)
 Protocole HTTP | [RFC2068](http://www.ietf.org/rfc/rfc2068.txt)
 Protocole LDAPv3 | [RFC2251](http://www.ietf.org/rfc/rfc2251.txt)
 Protocole SMTP | [RFC2821](http://www.ietf.org/rfc/rfc2821.txt)
+
+![image](https://user-images.githubusercontent.com/62567511/218790964-fe96d109-a604-41a5-bcb0-844765b300a9.png)
