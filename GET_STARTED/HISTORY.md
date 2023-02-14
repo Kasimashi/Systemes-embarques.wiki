@@ -1,7 +1,7 @@
 # Un peu d'histoire ...
 
+
 ## Multics, UNICS, UNIX
-Avant de rentrer dans les détails, commençons par comprendre comment on en est arrivé là ?
 
 La naissance d’UNIX est particulièrement liée à l’histoire des Bell Labs, des laboratoires qui verront la naissance du transistor, du laser, d’UNIX, du langage C et C++ ou encore de la fibre optique.
 En 1966, il ressort de la célèbre université de Berkeley, en Californie, avec une maîtrise en électronique et science informatique. 
