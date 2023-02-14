@@ -210,27 +210,3 @@ Arguments:
 Le tableau suivant répertorie les options de socket et de socket de couche IP pour getsockoptet setsockopt.
 
 ![image](https://user-images.githubusercontent.com/62567511/218704970-49307627-ca4b-4afe-bd8c-b4f0fdc00d9e.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Les sockets se situent juste au-dessus de la couche transport du [modèle OSI](https://web.maths.unsw.edu.au/~lafaye/CCM/internet/tcpip.htm#OSI2) (protocoles [UDP](https://web.maths.unsw.edu.au/~lafaye/CCM/internet/udp.htm) ou [TCP](https://web.maths.unsw.edu.au/~lafaye/CCM/internet/tcp.htm)), elle-même utilisant les services de la couche réseau (protocole [IP](https://web.maths.unsw.edu.au/~lafaye/CCM/internet/protip.htm) / [ARP](https://web.maths.unsw.edu.au/~lafaye/CCM/internet/arp.htm)).
-
-Modèle des sockets	Modèle OSI
-Application utilisant les sockets	Application
-Présentation
-Session
-UDP/TCP	Transport
-IP/ARP	Réseau
-Ethernet, X25, ...	Liaison
-Physique
