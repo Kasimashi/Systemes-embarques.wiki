@@ -45,5 +45,3 @@ Les numéros de port | [RFC3232](http://www.ietf.org/rfc/rfc3232.txt)
 Protocole HTTP | [RFC2068](http://www.ietf.org/rfc/rfc2068.txt)
 Protocole LDAPv3 | [RFC2251](http://www.ietf.org/rfc/rfc2251.txt)
 Protocole SMTP | [RFC2821](http://www.ietf.org/rfc/rfc2821.txt)
-
-![image](https://user-images.githubusercontent.com/62567511/218790964-fe96d109-a604-41a5-bcb0-844765b300a9.png)
