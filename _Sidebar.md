@@ -3,7 +3,7 @@
 **GET STARTED**
 
 * [Commencer dans les systèmes embarqués](EMBEDDED_GET_STARTED)
-* [Un peu d'histoire](HISTORY)
+* [L'histoire d'UNIX](HISTORY)
 
 **Le monde Hardware**
 
