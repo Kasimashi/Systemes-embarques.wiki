@@ -3,15 +3,18 @@
 On trouve plusieurs types de fichier sous Linux : on remarque aussi ceci dans l'interface utilisateur avec la coloration dans un terminal.
 Pour connaitre le type de fichier on peux écrire sous linux la commande `file` ou encore `ls -l` qui nous informe de la nature du fichier.
 
-Type de fichier | Commande pour créer le fichier | Situé dans | Le type de fichier utilisant « ls -l » est indiqué en utilisant | Sortie de la commande `file`
+![image](https://user-images.githubusercontent.com/62567511/219060187-08ac9e7c-4065-431b-93f0-7766f3d93f5a.png)
+
+
+Type de fichier | Commande pour créer le fichier | Situé dans | Type de fichier dans la commande `ls` | Sortie de la commande `file`
 -- | -- | -- | -- | --
-Fichier régulier | touch | N’importe quel répertoire/dossier | – | Données d’image PNG, texte ASCII, données d’archive RAR, etc.
-Fichier de répertoire | mkdir | C’est un répertoire | ré | Annuaire
-Les fichiers blocs | fdisk | /dev | b | Bloc spécial
-Fichier de périphériques de caractères | mknod | /dev | c | Caractère spécial
+Fichier régulier | touch | N’importe quel répertoire/dossier | – | PNG, ASCII text, Zip archive data, etc.
+Fichier de répertoire | mkdir | C’est un répertoire | d | directory
+Les fichiers blocs | fdisk | /dev | b | bloc special
+Fichier de périphériques de caractères | mknod | /dev | c | character special
 Fichiers de tuyaux | mkfifo | /dev | p | FIFO
-Fichiers de liens de symboles | ln -s | /dev | je | Lien symbolique vers <linkname>
-Fichiers de socket | appel système socket() | /dev | s | Socket
+Fichiers de liens de symboles | ln -s | /dev | l | symbolic link to <linkname>
+Fichiers de socket | appel système socket() | /dev | s | socket
 
 ## Les fichiers réguliers
 
