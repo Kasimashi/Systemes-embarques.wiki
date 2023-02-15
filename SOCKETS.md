@@ -68,6 +68,224 @@ Pour dialoguer, chaque processus devra préalablement créer une socket de commu
 
 ⚠️ Une socket appartient à une famille. Il existe plusieurs types de sockets. Chaque famille possède son adressage.
 
+
+## Les fonctions des sockets en détail
+
+## L'API socket()
+
+La création d'un socket se fait grâce à la fonction socket() :
+
+`int socket(famille,type,protocole)`
+
+- **famille **représente la famille de protocole utilisé (AF_INET pour TCP/IP utilisant une adresse Internet sur 4 octets : l'adresse IP ainsi qu'un numéro de port afin de pouvoir avoir plusieurs sockets sur une même machine, AF_UNIX pour les communications UNIX en local sur une même machine)
+- **type **indique le type de service (orienté connexion ou non). Dans le cas d'un service orienté connexion (c'est généralement le cas), l'argument type doit prendre la valeur SOCK_STREAM (communication par flot de données). Dans le cas contraire (protocole UDP) le paramètre type doit alors valoir SOCK_DGRAM (utilisation de datagrammes, blocs de données)
+- **protocole **permet de spécifier un protocole permettant de fournir le service désiré. Dans le cas de la suite TCP/IP il n'est pas utile, on le mettra ainsi toujours à 0
+La fonction socket() renvoie un entier qui correspond à un descripteur du socket nouvellement créé et qui sera passé en paramètre aux fonctions suivantes. En cas d'erreur, la fonction socket() retourne -1.
+Voici un exemple d'utilisation de la fonction socket() :
+
+`descripteur = socket(AF_INET,SOCK_STREAM,0);`
+
+## L'API bind()
+
+Après création du socket, il s'agit de le lier à un point de communication défini par une adresse et un port, c'est le rôle de la fonction bind() :
+
+`bind(int descripteur,sockaddr localaddr,int addrlen)`
+
+- descripteur représente le descripteur du socket nouvellement créé
+- localaddr est une structure qui spécifie l'adresse locale à travers laquelle le programme doit communiquer
+Le format de l'adresse est fortement dépendant du protocole utilisé  :
+  - l'interface socket définit une structure standard (sockaddr définie dans <sys/socket.h>) permettant de représenter une adresse :
+```
+struct sockaddr {
+/* longueur effective de l'adresse */
+u_char sa_len;
+
+/* famille de protocole (généralement AF_INET) */
+u_char sa_family;
+
+/* l'adresse complète */
+char sa_data[14];
+
+}
+```
+  - sa_len est un octet (u_char) permettant de définir la longueur utile de l'adresse (la partie réellement utilisée de sa_data)
+  - sa_family représente la famille de protocole (AF_INET pour TCP/IP)
+  - sa_data est une chaîne de 14 caractères (au maximum) contenant l'adresse
+- La structure utilisée avec TCP/IP est une adresse AF_INET (Généralement les structures d'adresses sont redéfinies pour chaque famille d'adresse). Les adresses AF_INET utilisent une structure sockaddr_in définie dans `<netinet/in.h>` :
+
+```
+struct sockaddr_in {
+/* famille de protocole (AF_INET) */
+short sin_family;
+
+/* numéro de port */
+u_short sin_port;
+
+/* adresse internet */
+struct in_addr sin_addr;
+
+char sin_zero[8];	/* initialise à zéro */
+}
+  - sin_family représente le type de famille
+  - sin_port représente le port à contacter
+  - sin_addr représente l'adresse de l'hôte
+  - sin_zero[8] contient uniquement des zéros (étant donné que l'adresse IP et le port occupent 6 octets, les 8 octets restants doivent être à zéro)
+- addrlen indique la taille du champ localaddr. On utilise généralement sizeof(localaddr).
+Voici un exemple d'utilisation de la fonction bind() :
+sockaddr_in localaddr ;
+localaddr.sin_family = AF_INET; /* Protocole internet */
+/* Toutes les adresses IP de la station */
+localaddr.sin_addr.s_addr = htonl(INADDR_ANY);
+
+/* port d'écoute par défaut au-dessus des ports réservés */
+localaddr.sin_port = htons(port);
+if (bind(		  listen_socket,
+				   (struct sockaddr*)&localaddr,
+				   sizeof(localaddr) )  == SOCKET_ERROR) {
+		  // Traitement de l'erreur;
+
+}
+```
+Le numéro fictif `INADDR_ANY` signifie que le socket peut-être associé à n'importe quelle adresse IP de la machine locale (s'il en existe plusieurs). Pour spécifier une adresse IP spécifique à utiliser, il est possible d'utiliser la fonction `inet_addr()` :
+
+`inet_addr("127.0.0.1");`
+
+/* utilisation de l'adresse de boucle locale */
+Le socket peut être relié à un port libre quelconque en utilisant le numéro 0.
+
+### L'API listen()
+
+La fonction listen() permet de mettre un socket en attente de connexion.
+
+⚠️ La fonction listen() ne s'utilise qu'en mode connecté (donc avec le protocole TCP)
+
+`int listen(int socket,int backlog)`
+- socket représente le socket précédemment ouvert
+- backlog représente le nombre maximal de connexions pouvant être mises en attente
+
+La fonction listen() retourne la valeur SOCKET_ERROR en cas de problème, sinon elle retourne 0.
+Voici un exemple d'utilisation de la fonction listen() :
+```
+if (listen(socket,10) == SOCKET_ERROR) {
+// traitement de l'erreur
+}
+```
+
+### L'API connect()
+
+La fonction connect() permet d'établir une connexion avec un serveur :
+
+`int connect(int socket,struct sockaddr * addr,int * addrlen)`
+
+- socket représente le socket précédemment ouvert (le socket à utiliser)
+- addr représente l'adresse de l'hôte à contacter. Pour établir une connexion, le client ne nécessite pas de faire un bind()
+- addrlen représente la taille de l'adresse de l'hôte à contacter
+La fonction connect() retourne 0 si la connexion s'est bien déroulée, sinon -1.
+Voici un exemple d'utilisation de la fonction connect(), qui connecte le socket "s" du client sur le port port de l'hôte portant le nom serveur :
+
+```
+toinfo = gethostbyname(serveur);
+toaddr = (u_long *)toinfo.h_addr_list[0];
+
+/* Protocole internet */
+to.sin_family = AF_INET;
+
+/* Toutes les adresses IP de la station */
+to.sin_addr.s_addr = toaddr;
+
+/* port d'écoute par défaut au-dessus des ports réservés */
+to.sin_port = htonl(port);
+
+if (connect(socket,(struct sockaddr*)to,sizeof(to)) == -1) {
+// Traitement de l'erreur;
+}
+```
+
+### L'API recv()
+
+La fonction recv() permet de lire dans un socket en mode connecté (TCP) :
+
+`int recv(int socket,char * buffer,int len,int flags)`
+- socket représente le socket précédemment ouvert
+- buffer représente un tampon qui recevra les octets en provenance du client
+- len indique le nombre d'octets à lire
+- flags correspond au type de lecture à adopter :
+  - le flag MSG_PEEK indiquera que les données lues ne sont pas retirées de la queue de réception
+  - le flag MSG_OOB indiquera que les données urgentes (Out Of Band) doivent être lues
+  - le flag 0 indique une lecture normale
+  - La fonction recv() renvoie le nombre d'octets lus. De plus cette fonction bloque le processus jusqu'à ce qu'elle reçoive des données.
+Voici un exemple d'utilisation de la fonction recv() :
+
+```
+retour = recv(socket,Buffer,sizeof(Buffer),0 );
+if (retour == SOCKET_ERROR) {
+// traitement de l'erreur
+}
+```
+
+### L'API send()
+
+La fonction send() permet d'écrire dans un socket (envoyer des données) en mode connecté (TCP) :
+
+`int send(int socket,char * buffer,int len,int flags)`
+- socket représente le socket précédemment ouvert
+- buffer représente un tampon contenant les octets à envoyer au client
+- len indique le nombre d'octets à envoyer
+- flags correspond au type d'envoi à adopter :
+  - le flag MSG_DONTROUTE indiquera que les données ne routeront pas
+  - le flag MSG_OOB indiquera que les données urgentes (Out Of Band) doivent être envoyées
+  - le flag 0 indique un envoi normal
+
+La fonction send() renvoie le nombre d'octets effectivement envoyés.
+Voici un exemple d'utilisation de la fonction send() :
+
+```
+retour = send(socket,Buffer,sizeof(Buffer),0 );
+if (retour == SOCKET_ERROR) {
+// traitement de l'erreur
+}
+```
+
+### L'API close() et shutdown()
+
+La fonction close() permet la fermeture d'un socket en permettant au système d'envoyer les données restantes (pour TCP) :
+
+`int close(int socket)`
+La fonction shutdown() permet la fermeture d'un socket dans un des deux sens (pour une connexion full-duplex) :
+`int shutdown(int socket,int how)`
+- Si how est égal à 0, le socket est fermé en réception
+- Si how est égal à 1, le socket est fermé en émission
+- Si how est égal à 2, le socket est fermé dans les deux sens
+
+close() comme shutdown() retournent -1 en cas d'erreur, 0 si la fermeture se déroule bien.
+
+## Modifier les options de ses sockets
+
+On peux modifier le comportement des trames du réseau avec les API `getsockopt` et `setsockopt`, les API `fcntl` ou encore `ioctl`
+
+### getsockopt et setsockopt
+
+Intéressons nous d'abord aux API : `getsockopt` et `setsockopt` : 
+
+```
+#include  <sys/socket.h>
+
+int  getsockopt ( int  sockfd ,  int  level ,  int  optname ,  void  * optval ,  socklen_t  * optlen ); 
+int  setsockopt ( int  sockfd ,  int  level ,  int  optname ,  const  void  * optval  socklen_t  optlen );
+
+/* Les deux renvoient : 0 si OK,–1 en cas d'erreur */
+```
+
+Arguments:
+
+- sockfd doit faire référence à un descripteur de socket ouvert.
+- level spécifie le code du système qui interprète l'option : le code socket général ou un code spécifique au protocole (par exemple, IPv4, IPv6, TCP ou SCTP).
+- optval est un pointeur vers une variable à partir de laquelle la nouvelle valeur de l'option est récupérée par setsockopt, ou dans laquelle la valeur actuelle de l'option est stockée par getsockopt. La taille de cette variable est spécifiée par l'argument final optlen , comme valeur pour setsockoptet comme valeur-résultat pour getsockopt.
+
+Le tableau suivant répertorie les options de socket et de socket de couche IP pour getsockoptet setsockopt.
+
+![image](https://user-images.githubusercontent.com/62567511/218704970-49307627-ca4b-4afe-bd8c-b4f0fdc00d9e.png)
+
 ## Programmation socket TCP (Linux)
 
 L’échange entre un client et un serveur TCP peut être schématisé de la manière suivante:
@@ -177,30 +395,3 @@ Il suffit donc d’initialiser une structure sockaddr_in avec les informations l
  
 
 ⚠️ Il est ici possible de préciser avec INADDR_ANY que toutes les interfaces locales du serveur accepteront les échanges des clients.
-
-## Modifier les options de ses sockets
-
-On peux modifier le comportement des trames du réseau avec les API `getsockopt` et `setsockopt`, les API `fcntl` ou encore `ioctl`
-
-### getsockopt et setsockopt
-
-Intéressons nous d'abord aux API : `getsockopt` et `setsockopt` : 
-
-```
-#include  <sys/socket.h>
-
-int  getsockopt ( int  sockfd ,  int  level ,  int  optname ,  void  * optval ,  socklen_t  * optlen ); 
-int  setsockopt ( int  sockfd ,  int  level ,  int  optname ,  const  void  * optval  socklen_t  optlen );
-
-/* Les deux renvoient : 0 si OK,–1 en cas d'erreur */
-```
-
-Arguments:
-
-- sockfd doit faire référence à un descripteur de socket ouvert.
-- level spécifie le code du système qui interprète l'option : le code socket général ou un code spécifique au protocole (par exemple, IPv4, IPv6, TCP ou SCTP).
-- optval est un pointeur vers une variable à partir de laquelle la nouvelle valeur de l'option est récupérée par setsockopt, ou dans laquelle la valeur actuelle de l'option est stockée par getsockopt. La taille de cette variable est spécifiée par l'argument final optlen , comme valeur pour setsockoptet comme valeur-résultat pour getsockopt.
-
-Le tableau suivant répertorie les options de socket et de socket de couche IP pour getsockoptet setsockopt.
-
-![image](https://user-images.githubusercontent.com/62567511/218704970-49307627-ca4b-4afe-bd8c-b4f0fdc00d9e.png)
