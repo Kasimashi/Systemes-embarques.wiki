@@ -201,6 +201,73 @@ if (connect(socket,(struct sockaddr*)to,sizeof(to)) == -1) {
 }
 ```
 
+### L'API select()
+Cette API est une fonction avancée pour les sockets et n'est pas obligatoire.
+
+L’appel-système select(), comme son homologue poll(), sert à attendre passivement qu’une condition soit réalisée sur un ou plusieurs descripteurs de fichier que l’on peut surveiller simultanément.
+
+La grande force de select() est que l’attente est passive : tant qu’aucune condition n’est réalisée, la tâche appelante est endormie. Elle peut néanmoins indiquer un délai maximal d’attente, un timeout, au-delà de laquelle elle sera automatiquement réveillée.
+
+`int select(int n, fd_set *readfds, fd_set *writefds, fd_set *exceptfds, struct timeval *timeout);`
+
+Le premier paramètre n correspond à la valeur du plus grand descripteur de fichiers de vos ensembles + 1.
+
+Les ensembles
+
+- readfds : les descripteurs seront surveillés pour voir si des données en lecture sont disponibles, un appel à recv par exemple, ne sera donc pas bloquant.
+- writefds : les descripteurs seront surveillés en écriture pour voir s'il y a de l'espace afin d'écrire les données, un appel à write ne sera donc pas bloquant.
+- exceptfds 
+
+Lorsque l'état de l'un des descripteurs change select retourne une valeur > 0, et les ensembles sont modifiés. Il faut par la suite vérifier l'état de chacun des descripteurs des ensembles via des macros présentées plus bas.
+
+Afin de manipuler les ensembles des descripteurs, plusieurs macros sont à notre disposition.
+```
+FD_CLR(int fd, fd_set *set);
+FD_ISSET(int fd, fd_set *set);
+FD_SET(int fd, fd_set *set);
+FD_ZERO(fd_set *set);
+```
+
+- FD_CLR supprime le descripteur fd de l'ensemble set.
+- FD_ISSET vérifie si le descripteur fd est contenu dans l'ensemble set après l'appel à select.
+- FD_SET ajoute le descripteur fd à l'ensemble set.
+- FD_ZERO vide l'ensemble set.
+
+⚠️La fonction select est une fonction bloquante mais rend la main à la fin de son timeout.
+
+Example : 
+```
+SOCKET sock;
+[...];
+fd_set readfs;
+
+while(1)
+{
+   int ret = 0;
+   FD_ZERO(&readfs);
+   FD_SET(sock, &readfs);
+   
+   if((ret = select(sock + 1, &readfs, NULL, NULL, NULL)) < 0)
+   {
+      perror("select()");
+      exit(errno);
+   }
+
+   /* 
+   if(ret == 0)
+   {
+      ici le code si la temporisation (dernier argument) est écoulée (il faut bien évidemment avoir mis quelque chose en dernier argument).
+   }    
+   */
+   
+   if(FD_ISSET(sock, readfs))
+   {
+      /* des données sont disponibles sur le socket */
+      /* traitement des données */
+   }
+}
+```
+
 ### L'API recv()
 
 La fonction recv() permet de lire dans un socket en mode connecté (TCP) :
@@ -222,6 +289,8 @@ if (retour == SOCKET_ERROR) {
 // traitement de l'erreur
 }
 ```
+
+⚠️La fonction recv est une fonction bloquante : votre application sera donc bloquée tant qu'il n'y a rien à lire sur le socket.
 
 ### L'API send()
 
