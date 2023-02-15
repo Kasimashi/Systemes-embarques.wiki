@@ -28,11 +28,13 @@ Le seul travail des fichiers de répertoire est de stocker les autres fichiers r
 
 ### Les fichiers blocs
 
-Les fichiers de blocs agissent comme une interface directe pour bloquer les périphériques, ils sont donc également appelés périphériques de bloc. Un périphérique bloc est tout périphérique qui effectue des opérations d’entrée et de sortie de données en unités de blocs. Ces fichiers sont des fichiers matériels et la plupart d’entre eux sont présents dans /dev. 
+Un périphérique bloc représente un dispositif matériel qui lit ou écrit des données sous forme de blocs de taille fixe. Contrairement aux périphériques caractère, un périphérique bloc fournit un accès direct aux données stockées sur le périphérique. Un lecteur de disque est un exemple de périphérique bloc. Ces fichiers sont des fichiers matériels et la plupart d’entre eux sont présents dans /dev. 
+
+La commande `lsblk` permet d'afficher une liste des périphériques bloc disponibles sur le système.
 
 ### Fichier de périphériques de caractères
 
-Un fichier de caractères est un fichier matériel qui lit/écrit des données caractère par caractère dans un fichier. Ces fichiers fournissent un flux série d’entrées ou de sorties et fournissent un accès direct aux périphériques matériels. Le terminal, les ports série, etc. sont des exemples de ce type de fichier.
+Un périphérique caractère représente un dispositif matériel qui lit ou écrit en série un flux d'octets. Les ports série et parallèle, les lecteurs de cassettes, les terminaux et les cartes son sont des exemples de périphériques caractère.
 
 ### Fichier de tuyaux
 
