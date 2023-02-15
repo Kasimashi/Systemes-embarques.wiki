@@ -7,8 +7,8 @@ Type de fichier | Commande pour créer le fichier | Situé dans | Le type de fic
 -- | -- | -- | -- | --
 Fichier régulier | touch | N’importe quel répertoire/dossier | – | Données d’image PNG, texte ASCII, données d’archive RAR, etc.
 Fichier de répertoire | mkdir | C’est un répertoire | ré | Annuaire
-Bloquer les fichiers | fdisk | /dev | b | Bloc spécial
-Fichiers spéciaux | mknod | /dev | c | Caractère spécial
+Les fichiers blocs | fdisk | /dev | b | Bloc spécial
+Fichier de périphériques de caractères | mknod | /dev | c | Caractère spécial
 Fichiers de tuyaux | mkfifo | /dev | p | FIFO
 Fichiers de liens de symboles | ln -s | /dev | je | Lien symbolique vers <linkname>
 Fichiers de socket | appel système socket() | /dev | s | Socket
@@ -20,3 +20,25 @@ Les fichiers réguliers sont des fichiers ordinaires sur un système qui contien
 ## Les fichiers de répertoire
 
 Le seul travail des fichiers de répertoire est de stocker les autres fichiers réguliers, les fichiers de répertoire et les fichiers spéciaux et leurs informations associées. Ce type de fichier sera indiqué en bleu avec des liens supérieurs ou égaux à 2. Un fichier répertoire contient une entrée pour chaque fichier et sous-répertoire qu’il héberge. Si nous avons 10 fichiers dans un répertoire, nous aurons 10 entrées dans le fichier répertoire. Nous pouvons naviguer entre les répertoires en utilisant la commande cd
+
+## Les fichier spéciaux
+
+### Les fichiers blocs
+
+Les fichiers de blocs agissent comme une interface directe pour bloquer les périphériques, ils sont donc également appelés périphériques de bloc. Un périphérique bloc est tout périphérique qui effectue des opérations d’entrée et de sortie de données en unités de blocs. Ces fichiers sont des fichiers matériels et la plupart d’entre eux sont présents dans /dev. 
+
+### Fichier de périphériques de caractères
+
+Un fichier de caractères est un fichier matériel qui lit/écrit des données caractère par caractère dans un fichier. Ces fichiers fournissent un flux série d’entrées ou de sorties et fournissent un accès direct aux périphériques matériels. Le terminal, les ports série, etc. sont des exemples de ce type de fichier.
+
+### Fichier de tuyaux
+
+L’autre nom de canal est un canal « nommé », parfois appelé FIFO. FIFO signifie « First In, First Out » et fait référence à la propriété selon laquelle l’ordre des octets entrants est le même à la sortie. Le « nom » d’un canal nommé est en fait un nom de fichier dans le système de fichiers. Ce fichier envoie des données d’un processus à un autre afin que le processus récepteur lise les données de la manière premier entré, premier sorti.
+
+### Fichier symboliques
+
+Un fichier de lien de symbole est un type de fichier sous Linux qui pointe vers un autre fichier ou un dossier sur votre appareil. Les fichiers de liens de symboles sont également appelés Symlink et sont similaires aux raccourcis de Windows. 
+
+### Fichier socket
+
+Un socket est un fichier spécial utilisé pour transmettre des informations entre les applications et permet la communication entre deux processus. Nous pouvons créer un fichier socket en utilisant l’appel système socket(). Un fichier de socket se trouve dans /dev du dossier racine ou vous pouvez utiliser la commande find / -type s pour rechercher des fichiers de socket.
