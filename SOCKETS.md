@@ -71,7 +71,7 @@ Pour dialoguer, chaque processus devra préalablement créer une socket de commu
 
 ## Les fonctions des sockets en détail
 
-## L'API socket()
+### L'API socket()
 
 La création d'un socket se fait grâce à la fonction socket() :
 
@@ -85,7 +85,7 @@ Voici un exemple d'utilisation de la fonction socket() :
 
 `descripteur = socket(AF_INET,SOCK_STREAM,0);`
 
-## L'API bind()
+### L'API bind()
 
 Après création du socket, il s'agit de le lier à un point de communication défini par une adresse et un port, c'est le rôle de la fonction bind() :
 
@@ -263,7 +263,7 @@ close() comme shutdown() retournent -1 en cas d'erreur, 0 si la fermeture se dé
 
 On peux modifier le comportement des trames du réseau avec les API `getsockopt` et `setsockopt`, les API `fcntl` ou encore `ioctl`
 
-### getsockopt et setsockopt
+### L'API getsockopt() et setsockopt()
 
 Intéressons nous d'abord aux API : `getsockopt` et `setsockopt` : 
 
