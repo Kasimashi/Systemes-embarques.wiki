@@ -45,6 +45,8 @@
 * [Le modèle OSI](OSI)
 
 **Linux Embarqué**
+
+* [Les types de fichiers](Linux_Filetype)
 * [Le système de fichier Linux](Linux_Filesystem)
 
 **Programmation réseau**
