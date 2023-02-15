@@ -1,6 +1,6 @@
 # Modbus
 
-![Logo](https://www.wago.com/medias/modbus-1280?context=bWFzdGVyfGltYWdlc3wzNTcwMHxpbWFnZS9qcGVnfGltYWdlcy9oZTIvaDkzLzEwNDMxMjc5ODI0OTI2LmpwZ3wwNzk2M2EwOGEyYzc5ZTFhZWUyOWIxNWQzZjk1OTNkZGE4ZDQ4MmU2ZDMxYjQwODA2MjgxMjk4M2U3NzJlZjhi){ width=50% }
+![Logo](https://www.wago.com/medias/modbus-1280?context=bWFzdGVyfGltYWdlc3wzNTcwMHxpbWFnZS9qcGVnfGltYWdlcy9oZTIvaDkzLzEwNDMxMjc5ODI0OTI2LmpwZ3wwNzk2M2EwOGEyYzc5ZTFhZWUyOWIxNWQzZjk1OTNkZGE4ZDQ4MmU2ZDMxYjQwODA2MjgxMjk4M2U3NzJlZjhi)
 
 Crée en 1979 par Modicon (Schneider Electric) utilisé au départ pour les réseaux d'automates programmables industriels.
 Le MODBUS permet de relier un Maître (par ex. un PC) et plusieurs Esclaves (par ex. des systèmes de mesure et de régulation). Il en existe deux versions : une pour l'interface série (RS-232 et RS-485) et une pour ETHERNET.
