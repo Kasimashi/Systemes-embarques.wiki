@@ -91,8 +91,3 @@ Petit à petit son code devient un système d'exploitation. Et déploie sur le s
 Il publie sa première version 0.01 le 17 septembre 1991 qui portera le nom de "Freax" = free + freak + x final des Unix.
 Ceci dans un pavé dans la marre dans la communauté de l'informatique, un "vrai" unix pour les ordinateur personnel. Avec un noyeau libre avec les outils GNU.
 Il publie pour la première fois son code en entier en janvier 1992. Sous license GNU General Public License et encourage de nombreux utilisateurs à migrer vers Linux. C'est à dire une utilisation commercial de Linux.
-
-## La norme POSIX
-
-Portable Operatif System Interface (X pour Unix)
-Implements a set of automated conformance tests.
