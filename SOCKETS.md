@@ -73,6 +73,8 @@ Pour dialoguer, chaque processus devra préalablement créer une socket de commu
 
 ### L'API socket()
 
+Analogie : Décrochez le combiné du téléphone.
+
 La création d'un socket se fait grâce à la fonction socket() :
 
 `int socket(famille,type,protocole)`
@@ -86,6 +88,8 @@ Voici un exemple d'utilisation de la fonction socket() :
 `descripteur = socket(AF_INET,SOCK_STREAM,0);`
 
 ### L'API bind()
+
+Analogie : ne fonctionne pas vraiment avec l'analogie téléphonique, mais cela est utilisé pour indiquer à l'API quel numéro de port votre socket utilisera sur la machine locale
 
 Après création du socket, il s'agit de le lier à un point de communication défini par une adresse et un port, c'est le rôle de la fonction bind() :
 
@@ -155,6 +159,7 @@ Le socket peut être relié à un port libre quelconque en utilisant le numéro 
 
 ### L'API listen()
 
+Analogie : Activer la "sonnerie" de votre téléphone
 La fonction listen() permet de mettre un socket en attente de connexion.
 
 ⚠️ La fonction listen() ne s'utilise qu'en mode connecté (donc avec le protocole TCP)
@@ -171,7 +176,14 @@ if (listen(socket,10) == SOCKET_ERROR) {
 }
 ```
 
+### L'API accept()
+
+Analogie : Répondre au téléphone
+
+
 ### L'API connect()
+
+Analogie : Composer le numéro de téléphone
 
 La fonction connect() permet d'établir une connexion avec un serveur :
 
@@ -202,6 +214,7 @@ if (connect(socket,(struct sockaddr*)to,sizeof(to)) == -1) {
 ```
 
 ### L'API select()
+
 Cette API est une fonction avancée pour les sockets et n'est pas obligatoire.
 
 L’appel-système select(), comme son homologue poll(), sert à attendre passivement qu’une condition soit réalisée sur un ou plusieurs descripteurs de fichier que l’on peut surveiller simultanément.
@@ -270,6 +283,8 @@ while(1)
 
 ### L'API recv()
 
+Analogie : écouter votre combiné téléphonique
+
 La fonction recv() permet de lire dans un socket en mode connecté (TCP) :
 
 `int recv(int socket,char * buffer,int len,int flags)`
@@ -294,6 +309,8 @@ if (retour == SOCKET_ERROR) {
 
 ### L'API send()
 
+Analogie : Parler dans votre combiné téléphonique
+
 La fonction send() permet d'écrire dans un socket (envoyer des données) en mode connecté (TCP) :
 
 `int send(int socket,char * buffer,int len,int flags)`
@@ -316,6 +333,8 @@ if (retour == SOCKET_ERROR) {
 ```
 
 ### L'API close() et shutdown()
+
+Analogie : Raccrocher le téléphone
 
 La fonction close() permet la fermeture d'un socket en permettant au système d'envoyer les données restantes (pour TCP) :
 
