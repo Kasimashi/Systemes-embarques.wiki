@@ -68,7 +68,7 @@ Pour dialoguer, chaque processus devra préalablement créer une socket de commu
 ![image](https://user-images.githubusercontent.com/62567511/218991403-79103601-ace2-42f9-9f12-5b1ad75d6507.png)
 
 
-## En mode non connecté (UDP)
+### En mode non connecté (UDP)
 
 ![image](https://user-images.githubusercontent.com/62567511/218991460-12c3e6e7-f6dc-45d2-8900-e4d0c7494492.png)
 
