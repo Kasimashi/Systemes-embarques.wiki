@@ -13,16 +13,7 @@ Le développeur utilisera donc concrètement une interface pour programmer une a
 - à l’API Socket BSD sous Unix/Linux ou
 - à l’API WinSocket sous Microsoft ©Windows
 
-L'accès aux documentations : 
-Les pages man principales sous Unix/Linux concernant la programmation réseau sont regroupées dans le chapitre 7 :
-- socket(7) : interface de programmation des sockets
-- packet(7) : interface par paquet au niveau périphérique
-- raw(7) : sockets brutes (raw) IPv4 sous Linux
-- ip(7) : implémentation Linux du protocole IPv4
-- udp(7) : protocole UDP pour IPv4
-- tcp(7) : protocole TCP
-
-⚠️ Pour accéder aux documentations associés cela se fera donc par la commande : `man 7 socket`
+⚠️ Pour accéder aux documentations associés cela se fera donc par la commande : `man 7 socket` (Chapitre 7 socket)
 Pour Microsoft ©Windows, on pourra utiliser le service en ligne MSDN :
 - Windows Socket 2 : [msdn.microsoft.com/en-us/library/ms741394(VS.85).aspx](msdn.microsoft.com/en-us/library/ms741394(VS.85).aspx)
 - Les fonctions Socket : [msdn.microsoft.com/en-us/library/ms741394(VS.85).aspx](msdn.microsoft.com/en-us/library/ms741394(VS.85).aspx)
@@ -70,12 +61,24 @@ Pour dialoguer, chaque processus devra préalablement créer une socket de commu
 
 ⚠️ Une socket appartient à une famille. Il existe plusieurs types de sockets. Chaque famille possède son adressage.
 
+## Modèle Client-Serveur
+
+### En mode connecté (TCP)
+
+![image](https://user-images.githubusercontent.com/62567511/218991403-79103601-ace2-42f9-9f12-5b1ad75d6507.png)
+
+
+## En mode non connecté (UDP)
+
+![image](https://user-images.githubusercontent.com/62567511/218991460-12c3e6e7-f6dc-45d2-8900-e4d0c7494492.png)
+
+
 
 ## Les fonctions des sockets en détail
 
 ### L'API socket()
 
-Analogie : Décrochez le combiné du téléphone.
+Analogie : Décrocher le combiné du téléphone.
 
 La création d'un socket se fait grâce à la fonction socket() :
 
