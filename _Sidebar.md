@@ -47,6 +47,7 @@
 **Programmation réseau**
 
 * [Socket](SOCKETS)
+* [Les descripteurs de fichiers](FILE_DESCRIPTOR)
 * [HTTP Headers](HTTP_HEADER)
 * [Qualité de service (QoS)](Quality_of_service)
 
