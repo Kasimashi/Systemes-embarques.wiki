@@ -23,7 +23,6 @@
 * [Bootloader : U-Boot](U-BOOT)
 * [Le langage C](C_LANGAGE)
 * [L'endianness](ENDIANNESS)
-* [Les registres](REGISTERS)
 * [La table des vecteurs d'interruption](VECTOR_TABLE)
 * [Les interruptions](INTERRUPTS)
 * [Memory Management Unit](MMU)
