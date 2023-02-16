@@ -15,6 +15,8 @@ Le nom « Bluetooth » (littéralement « dent bleue ») se rapporte au nom du r
 
 ![image](https://user-images.githubusercontent.com/62567511/219313133-db8dc9ef-9fb4-4bd6-a1c9-28187e00e1b4.png)
 
+Le logo est inspiré des initiales runiques du roi Harald Blåtand : Hagall (ᚼ) Bjarkan (ᛒ).
+
 ## Caractéristiques
 
 Le Bluetooth permet d'obtenir des débits de l'ordre de 1 Mbps, correspondant à 1600 échanges par seconde en full-duplex, avec une portée d'une dizaine de mètres environ avec un émetteur de classe II et d'un peu moins d'une centaine de mètres avec un émetteur de classe I.
