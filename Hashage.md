@@ -10,12 +10,16 @@ Une fonction de hachage cryptographique est une primitive cryptographique qui tr
 
 Voici les caractéristiques des fonctions de hashages les plus utilisés : 
 
+MD : Message Digest
+SHA : Secure Hash Algorithm
+CRC : Cyclic Redundancy Check
+
 | Fonction  | Depreciated / Collisions  | Longueur du digest (bytes/octet)  | Taille des blocs (octet) |
 |---|---|---|---|
-| MD5  |  Oui |  32 |  128  |
+| MD5  |  Oui |  32 |  64   |
 | MD6  |  Non | 64  |   |
 |  SHA0 | Oui  |  40  |   |
-|  SHA1 | Oui  |  20 (160bits) | 160  |
+|  SHA1 | Oui  |  20 (160bits) | 64 |
 |  SHA224 | Non  | 56  |   |
 |  SHA256 | Non  | 64 (256bits)  |   |
 |  SHA384 | Non  | 96   |   |
