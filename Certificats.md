@@ -4,6 +4,8 @@ Le problème principal dans les communications sécurisés : c'est que l'on n'a 
 
 Pour cela on utilisera un système de certificats. Les certificats peuvent être assimilés à des cartes d'identité virtuelles. Comme dans la réalité ces cartes d'identité, une fois vérifiées, permettent de s'assurer que la personne que l'on a en face de nous est bien la bonne. Les certificats seront ainsi utilisés pour signer les clés publiques.
 
+Ainsi un certificat permet d'associer une clé publique à une entité (une personne, une machine, ...) afin d'en assurer la validité. Le certificat est en quelque sorte la carte d'identité de la clé publique, délivré par un organisme appelé autorité de certification (souvent notée CA pour **Certification Authority**).
+
 Les certificats portent l'extensions **.der** ou **.pem** ou encore **.crt**. 
 On trouve l'extension **.key** pour les clefs privées.
 
@@ -81,10 +83,20 @@ Certificate Signature
 Extensions
 ```
 
-Dans l'exemple ci dessus : on remarque qu'il possède une signature : **cette signature est rajoutée par l'autorité de certification**
+Dans l'exemple ci dessus : on remarque qu'il possède une signature (parfois noté thumbprint): **cette signature est rajoutée par l'autorité de certification**
 
-S est calculée à partir de la clef privée de l'autorité de certification ( $Kpriv_AC$ ) dans l'exemple ci dessus : 
-$S = RSA(SHA1[Contenu])Kpriv_AC$
+S est calculée à partir de la clef privée de l'autorité de certification ( $Kpriv_{AC}$ ) dans l'exemple ci dessus : 
+$S = RSA(SHA1[Contenu])Kpriv_{AC}$
+
+## Vérification du certificat : 
+
+Lorsqu'un utilisateur désire communiquer avec une autre personne, il lui suffit de se procurer le certificat du destinataire. Ce certificat contient le nom du destinataire, ainsi que sa clé publique et est signé par l'autorité de certification. Il est donc possible de vérifier la validité du message en appliquant d'une part la fonction de hachage aux informations contenues dans le certificat, en déchiffrant d'autre part la signature de l'autorité de certification avec la clé publique de cette dernière et en comparant ces deux résultats.
+
+Dans l'exemple ci dessus utiliser la clef publique de l'autorité de certificat revient à obtenir : $SHA1[Contenu]$
+
+![image](https://user-images.githubusercontent.com/62567511/219301112-d8ab0406-7b35-41b3-a30f-fc49751e2125.png)
+
+
 
 ## Révocation du certificat
 
