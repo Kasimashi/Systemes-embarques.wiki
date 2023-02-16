@@ -18,6 +18,7 @@ Quand le système ouvrira d'autres fichiers :
 
 C'est une table que tout les processus peuvent partager entre eux : 
 Cette table contient : 
+- Le mode d'écriture / lecture du fichier
 - La position courante dans le fichier
 - Le nombre de processus qui pointe vers le fichier
 - Un pointeur vers une entrée de la table v-node. (Que nous verrons plus tard)
