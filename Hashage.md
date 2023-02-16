@@ -112,6 +112,11 @@ CRC-32:       f7d18982
 
 ![image](https://user-images.githubusercontent.com/62567511/219511071-31bbcd4c-2573-4113-9879-ab48adb83f38.png)
 
+ ## MAC
+
+Le code d’authentification de messages MAC : (Message Authentication Code) est lui aussi un peu différent des fonctions de hachage. On l’utilise entre autres pour vérifier qu’un message est bien intègre, et n’a pas subi de modifications.
+
+La principale différence avec les fonctions de hachage est l’utilisation d’une clé secrète.
 
 
 
