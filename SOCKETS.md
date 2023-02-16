@@ -231,6 +231,8 @@ Les conditions pour réveiller l'API sont les suivantes :
 
 ⚠️ IMPORTANT : La fonction select est une fonction bloquante mais rend la main à la fin de son timeout.
 
+![image](https://user-images.githubusercontent.com/62567511/219363951-b847bd0f-e836-47b6-982f-34abb37a8982.png)
+
 Quand la fonction select se débloque, le serveur a besoin de vérifier s'il s'agit une nouvelle connexion, ou de données entrantes : Dans le dernier cas le serveur a besoin de trouver quel client a envoyé la donnée.
 
 Pour cela on utilise la structure fd_set qui est un tableau de filedescriptor (fd).
