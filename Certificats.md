@@ -103,6 +103,17 @@ On distingue différents types de certificats selon le niveau de signature :
 - Les certificats auto-signés sont des certificats à usage interne. Signés par un serveur local, ce type de certificat permet de garantir la confidentialité des échanges au sein d'une organisation, par exemple pour le besoin d'un intranet. Il est ainsi possible d'effectuer une authentification des utilisateurs grâce à des certificats auto-signés.
 - Les certificats signés par un organisme de certification sont nécessaires lorsqu'il s'agit d'assurer la sécurité des échanges avec des utilisateurs anonymes, par exemple dans le cas d'un site web sécurisé accessible au grand public. Le certificateur tiers permet d'assurer à l'utilisateur que le certificat appartient bien à l'organisation à laquelle il est déclaré appartenir.
 
+## Certificat digne de confiance
+
+Les certificats sur les machines respectives client et serveur dans des dossiers portant le nom suivants 
+- Own : Dossier de stockage de ses propres certificats
+- Trusted : Certificat extérieur accepté digne de confiance
+- Rejected : Certificat extérieur rejeté
+
+
+![image](https://user-images.githubusercontent.com/62567511/219310752-9009a053-bd74-4691-97e7-6e500d3d33d5.png)
+
+
 
 ## Révocation du certificat
 
