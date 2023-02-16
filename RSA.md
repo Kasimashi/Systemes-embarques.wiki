@@ -10,7 +10,7 @@ Le fonctionnement du cryptosystème RSA est basé sur la difficulté de factoris
 
 Soit deux nombres premiers p et q, et d un entier tel que d soit premier avec $(p-1)*(q-1))$. Le triplet $(p,q,d)$ constitue ainsi la clé privée.
 
-La clé publique est alors le doublet (n,e) créé à l'aide de la clé privée par les transformations suivantes :
+La clé publique est alors le doublet $(n,e)$ créé à l'aide de la clé privée par les transformations suivantes :
 
 $n = p * q$
 
