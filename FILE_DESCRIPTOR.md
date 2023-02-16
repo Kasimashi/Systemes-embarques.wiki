@@ -29,3 +29,7 @@ Egalement :
 - Les permissions
 - La taille du fichier
 - Le type du fichier
+
+## INode Table (Kernel Space)
+
+![image](https://user-images.githubusercontent.com/62567511/219290798-402e0981-1fc6-41aa-9bd2-7467e4e15c44.png)
