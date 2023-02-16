@@ -8,7 +8,7 @@ En 1978, l'algorithme à clé publique de Rivest, Shamir, et Adelman (d'où son 
 
 Le fonctionnement du cryptosystème RSA est basé sur la difficulté de factoriser de grands entiers.
 
-Soit deux nombres premiers p et q, et d un entier tel que d soit premier avec (p-1)*(q-1)). Le triplet (p,q,d) constitue ainsi la clé privée.
+Soit deux nombres premiers p et q, et d un entier tel que d soit premier avec $(p-1)*(q-1))$. Le triplet $(p,q,d)$ constitue ainsi la clé privée.
 
 La clé publique est alors le doublet (n,e) créé à l'aide de la clé privée par les transformations suivantes :
 
@@ -25,11 +25,11 @@ Il est donc nécessaire que M ne soit pas un multiple de p, de q , ou de n. Une 
 
 ## Example
 
-Supposons qu'un utilisateur (nommé Bob) désire envoyer un message M à une personne (nommons-là Alice), il lui suffit de se procurer la clé publique (n,e) de cette dernière puis de calculer le message chiffré c :
+Supposons qu'un utilisateur (nommé Bob) désire envoyer un message M à une personne (nommons-là Alice), il lui suffit de se procurer la clé publique $(n,e)$ de cette dernière puis de calculer le message chiffré c :
 
 $c = M^e mod(n)$
 
-Bob envoie ensuite le message chiffré c à Alice, qui est capable de le déchiffrer à l'aide de sa clé privée (p,q,d) :
+Bob envoie ensuite le message chiffré c à Alice, qui est capable de le déchiffrer à l'aide de sa clé privée $(p,q,d)$ :
 
 $M =  M^{e*d} mod(n) = c^d mod(n)$
 
