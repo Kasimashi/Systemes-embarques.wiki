@@ -220,18 +220,29 @@ if (connect(socket,(struct sockaddr*)to,sizeof(to)) == -1) {
 
 ### L'API select()
 
-Cette API est une fonction avancée pour les sockets et n'est pas obligatoire.
+Cette API est une fonction avancée pour les sockets et n'est pas obligatoire. Elle permet de monitorer l'activité du réseau/processus sur plusieurs descripteurs de fichiers.
 
-L’appel-système select(), comme son homologue poll(), sert à attendre passivement qu’une condition soit réalisée sur un ou plusieurs descripteurs de fichier que l’on peut surveiller simultanément.
+Analogie : Le maître de classe d'école qui garde un oeil sur chacun de ses élèves en même temps.
 
-La grande force de select() est que l’attente est passive : tant qu’aucune condition n’est réalisée, la tâche appelante est endormie. Elle peut néanmoins indiquer un délai maximal d’attente, un timeout, au-delà de laquelle elle sera automatiquement réveillée.
+L’appel-système select(), comme son homologue poll(), sert à attendre passivement qu’une condition soit réalisée sur un ou plusieurs descripteurs de fichier que l’on peut surveiller simultanément : La grande force de select() est que l’attente est passive : tant qu’aucune condition n’est réalisée, la tâche appelante est endormie. Elle peut néanmoins indiquer un délai maximal d’attente, un timeout, au-delà de laquelle elle sera automatiquement réveillée.
+Les conditions pour réveiller l'API sont les suivantes : 
+- Une nouvelle connexion est établis avec un nouveau client
+- Des données d'un client déjà connecté sont reçus
+
+⚠️ IMPORTANT : La fonction select est une fonction bloquante mais rend la main à la fin de son timeout.
+
+Quand la fonction select se débloque, le serveur a besoin de vérifier s'il s'agit une nouvelle connexion, ou de données entrantes : Dans le dernier cas le serveur a besoin de trouver quel client a envoyé la donnée.
+
+Pour cela on utilise la structure fd_set qui est un tableau de filedescriptor (fd).
+Ainsi que les macros ci dessous pour manipuler la structure.
 
 `int select(int n, fd_set *readfds, fd_set *writefds, fd_set *exceptfds, struct timeval *timeout);`
 
 Le premier paramètre n correspond à la valeur du plus grand descripteur de fichiers de vos ensembles + 1.
 
-Les ensembles
+⚠️ L'appel système select a une limitation selon laquelle il ne peut surveiller qu'un nombre de descripteurs de fichiers inférieur à FD_SETSIZE.
 
+Les ensembles :
 - readfds : les descripteurs seront surveillés pour voir si des données en lecture sont disponibles, un appel à recv par exemple, ne sera donc pas bloquant.
 - writefds : les descripteurs seront surveillés en écriture pour voir s'il y a de l'espace afin d'écrire les données, un appel à write ne sera donc pas bloquant.
 - exceptfds 
@@ -250,8 +261,6 @@ FD_ZERO(fd_set *set);
 - FD_ISSET vérifie si le descripteur fd est contenu dans l'ensemble set après l'appel à select.
 - FD_SET ajoute le descripteur fd à l'ensemble set.
 - FD_ZERO vide l'ensemble set.
-
-⚠️La fonction select est une fonction bloquante mais rend la main à la fin de son timeout.
 
 Example : 
 ```
