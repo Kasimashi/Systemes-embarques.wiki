@@ -14,20 +14,6 @@ On retrouve aujourd'hui dans les fonctions de hashage les plus connus :
 - SHA256
 - SHA512
 
-
-## Caractéristiques
-
-Les fonctions de hachage cryptographiques sont employées pour l'authentification, les signatures numériques et les codes d'authentification de messages (HMAC).
-
-Pour être utilisable en cryptographie, une fonction de hachage doit disposer de ces qualités :
-
-- rapide à calculer (parce qu'elles sont fréquemment sollicitées)
-- non réversible (chaque digest peut provenir d'un très grand nombre de messages, et seul le brut force peut générer un message qui conduit à un digest donné)
-- résistant à la falsification (la moindre modification du message aboutit à un digest différent)
-- résistant aux collisions (il devrait être impossible de trouver deux messages différents qui produisent le même digest)
-
-Les fonctions de hachage cryptographiques comme MD5 et SHA-1 sont considérées cassées car des attaques permettant de réduire significativement leur résistance aux collisions ont été trouvées.
-
 Voici les caractéristiques des fonctions de hashages les plus utilisés : 
 
 | Fonction  | Depreciated / Collisions  | Longueur du digest (bytes/octet)  | Taille des blocs (octet) |
@@ -43,6 +29,19 @@ Voici les caractéristiques des fonctions de hashages les plus utilisés :
 |  CRC-8 | Oui    | 1  |   |
 |  CRC-16 | Oui    | 2  |   |
 |  CRC-32 | Oui    | 4  |   |
+
+## Caractéristiques
+
+Les fonctions de hachage cryptographiques sont employées pour l'authentification, les signatures numériques et les codes d'authentification de messages (HMAC).
+
+Pour être utilisable en cryptographie, une fonction de hachage doit disposer de ces qualités :
+
+- rapide à calculer (parce qu'elles sont fréquemment sollicitées)
+- non réversible (chaque digest peut provenir d'un très grand nombre de messages, et seul le brut force peut générer un message qui conduit à un digest donné)
+- résistant à la falsification (la moindre modification du message aboutit à un digest différent)
+- résistant aux collisions (il devrait être impossible de trouver deux messages différents qui produisent le même digest)
+
+Les fonctions de hachage cryptographiques comme MD5 et SHA-1 sont considérées cassées car des attaques permettant de réduire significativement leur résistance aux collisions ont été trouvées.
 
 ## Exemple 
 
