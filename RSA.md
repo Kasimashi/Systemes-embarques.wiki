@@ -18,7 +18,7 @@ $e = 1/d mod((p-1)(q-1))$
 
 Soit M, le message à envoyer. Il faut que le message M soit premier avec la clé n. En effet, le déchiffrement repose sur le théorème d'Euler stipulant que si M et n sont premiers entre eux, alors :
 
-$MPhi(n) = 1 mod(n)$
+$M^{Phi(n)} = 1 mod(n)$
 
 Phi(n) étant l'indicateur d'euler, et valant dans le cas présent $(p-1)*(q-1)$.
 Il est donc nécessaire que M ne soit pas un multiple de p, de q , ou de n. Une solution consiste à découper le message M en morceaux Mi tels que le nombre de chiffres de chaque Mi soit strictement inférieur à celui de p et de q. Cela suppose donc que p et q soient grand, ce qui est le cas en pratique puisque tout le principe de RSA réside dans la difficulté à trouver dans un temps raisonnable p et q connaissant n, ce qui suppose p et q grands.
