@@ -96,6 +96,12 @@ Dans l'exemple ci dessus utiliser la clef publique de l'autorité de certificat 
 
 ![image](https://user-images.githubusercontent.com/62567511/219301112-d8ab0406-7b35-41b3-a30f-fc49751e2125.png)
 
+## Signature de certificats
+
+On distingue différents types de certificats selon le niveau de signature :
+
+- Les certificats auto-signés sont des certificats à usage interne. Signés par un serveur local, ce type de certificat permet de garantir la confidentialité des échanges au sein d'une organisation, par exemple pour le besoin d'un intranet. Il est ainsi possible d'effectuer une authentification des utilisateurs grâce à des certificats auto-signés.
+- Les certificats signés par un organisme de certification sont nécessaires lorsqu'il s'agit d'assurer la sécurité des échanges avec des utilisateurs anonymes, par exemple dans le cas d'un site web sécurisé accessible au grand public. Le certificateur tiers permet d'assurer à l'utilisateur que le certificat appartient bien à l'organisation à laquelle il est déclaré appartenir.
 
 
 ## Révocation du certificat
