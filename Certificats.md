@@ -10,4 +10,24 @@ Généralement encodé en base64 (réversible et décodable) ils contiennent les
 
 ![image](https://user-images.githubusercontent.com/62567511/218231337-6d365593-84a0-49df-a78d-a95471fb3d50.png)
 
+## Révocation du certificat
+
+La révocation consiste à ne plus croire le certificat pour plusieurs raisons : 
+- La date du certificat est expirée
+- La clef privée a été compromise ou perdu
+- Usage illicite
+- Un utilisateur a quitté le poste
+- (...)
+
+Pour vérifier la révocation d'un certificat on utilise un CRL (Certificate Revocation List).
+Cela se fait à partir soit à partir : 
+- d'une URL public et connu par exemple : https://toto.com/CertificateRevoc.crl
+- en téléchargeant la liste des certificats révoqués
+- d'une URL contenue dans le certificat racine
+- d'une URL contenue dans le certificat
+
+
+
+
+
 
