@@ -4,7 +4,7 @@
 
 Le protocole HTTP (HyperText Transfer Protocol) est le protocole le plus utilisé sur Internet depuis 1990. La version 0.9 était uniquement destinée à transférer des données sur Internet (en particulier des pages Web écrites en HTML. La version 1.0 du protocole (la plus utilisée) permet désormais de transférer des messages avec des en-têtes décrivant le contenu du message en utilisant un codage de type [MIME](https://web.maths.unsw.edu.au/~lafaye/CCM/systemes/mime.htm).
 
-Le but du protocole HTTP est de permettre un transfert de fichiers (essentiellement au format HTML) localisés grâce à une chaîne de caractères appelée [URL](https://web.maths.unsw.edu.au/~lafaye/CCM/internet/url.htm) entre un navigateur (le client) et un serveur Web (appelé d'ailleurs httpd sur les machines [UNIX](https://web.maths.unsw.edu.au/~lafaye/CCM/unix/unixintro.htm)).
+Le but du protocole HTTP est de permettre un transfert de fichiers (essentiellement au format HTML) localisés grâce à une chaîne de caractères appelée [URL](https://web.maths.unsw.edu.au/~lafaye/CCM/internet/url.htm) entre un navigateur (le client) et un serveur Web (appelé d'ailleurs httpd sur les machines UNIX).
 
 ## Communication entre navigateur et serveur
 
@@ -13,8 +13,7 @@ La communication entre le navigateur et le serveur se fait en deux temps :
 
 Le navigateur effectue une requête HTTP
 Le serveur traite la requête puis envoie une réponse HTTP
-En réalité la communication s'effectue en plus de temps si on considère le traitement de la requête par le serveur. Etant donné que l'on s'intéresse uniquement au protocole HTTP, le traitement du côté serveur ne sera pas explicité dans le cadre de cet article...
-Si ce sujet vous intéresse, référez-vous à l'article sur [le traitement des CGI](https://web.maths.unsw.edu.au/~lafaye/CCM/cgi/cgicomm.htm).
+En réalité la communication s'effectue en plus de temps si on considère le traitement de la requête par le serveur. Etant donné que l'on s'intéresse uniquement au protocole HTTP, le traitement du côté serveur ne sera pas explicité dans le cadre de cet article... (Cf Traitement des CGI.)
 
 ## Requête HTTP
 
