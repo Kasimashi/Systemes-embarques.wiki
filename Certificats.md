@@ -23,8 +23,12 @@ Pour vérifier la révocation d'un certificat on utilise un CRL (Certificate Rev
 Cela se fait à partir soit à partir : 
 - d'une URL public et connu par exemple : https://toto.com/CertificateRevoc.crl
 - en téléchargeant la liste des certificats révoqués
+- CRL Distribution Points (CDP)
 - d'une URL contenue dans le certificat racine
 - d'une URL contenue dans le certificat
+
+![image](https://user-images.githubusercontent.com/62567511/219292180-e73d1da0-5861-4623-93d0-2719a8224eb9.png)
+
 
 
 
