@@ -29,6 +29,8 @@ Cela se fait à partir soit à partir :
 
 ![image](https://user-images.githubusercontent.com/62567511/219292180-e73d1da0-5861-4623-93d0-2719a8224eb9.png)
 
+Pour ouvrir un fichier crl on peux le faire avec openssl via la commande `openssl crl -inform DER -text -noout -in mycrl.crl`
+
 
 
 
