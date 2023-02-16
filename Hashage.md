@@ -8,12 +8,6 @@ Les fonctions de hachage cryptographique sont largement utilisées dans les prat
 
 Une fonction de hachage cryptographique est une primitive cryptographique qui transforme un message de taille arbitraire en un message de taille fixe, appelé un Digest ou Condensé.
 
-On retrouve aujourd'hui dans les fonctions de hashage les plus connus : 
-- MD5
-- SHA1
-- SHA256
-- SHA512
-
 Voici les caractéristiques des fonctions de hashages les plus utilisés : 
 
 | Fonction  | Depreciated / Collisions  | Longueur du digest (bytes/octet)  | Taille des blocs (octet) |
