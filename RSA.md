@@ -7,23 +7,51 @@ En 1978, l'algorithme à clé publique de Rivest, Shamir, et Adelman (d'où son 
 ## Fonctionnement
 
 Le fonctionnement du cryptosystème RSA est basé sur la difficulté de factoriser de grands entiers.
+Appelons Alice l'émettrice et Bob le récepteur du message.
 
-Soit deux nombres premiers p et q, et d un entier tel que d soit premier avec $(p-1)*(q-1))$. Le triplet $(p,q,d)$ constitue ainsi la clé privée.
+Pour qu'Alice puisse communiquer de façon asymétrique il lui faut créer sa paire de clef pour cela elle choisit: 
+- **deux nombres premiers p et q**
+- **d un entier tel que d soit premier avec** $\phi = (p-1)*(q-1)$. (Indicatrice d'Euler)
+
+Le nombre $d$ constitue ainsi la clé privée.
 
 La clé publique est alors le doublet $(n,e)$ créé à l'aide de la clé privée par les transformations suivantes :
 
-$n = p * q$
+$(n,e) = (pq, \frac{1}{d} mod(\phi))$
 
-$e = 1/d mod((p-1)(q-1))$
+_Rappel :_ 
+- $pgcd(d,\phi(n)) = 1$ _signifie que d et \phi(n) sont premiers entre eux._
+- _Un nombre premier est un nombre que l'_**on peux diviser par 1 ou par lui même**
+- _Pour trouver un nombre premier on peux utiliser le crible de Sundaram, Le crible d'Eratosthène , etc ..._
 
-Soit M, le message à envoyer. Il faut que le message M soit premier avec la clé n. En effet, le déchiffrement repose sur le théorème d'Euler stipulant que si M et n sont premiers entre eux, alors :
+⚠️ Utiliser p et q identique est une très mauvaise idée, car la factorisation devient triviale $n = p^2$ , mais dans ce cas particulier, noter que $\phi$ se calcule $\phi = (p − 1)^2$
 
-$M^{Phi(n)} = 1 mod(n)$
+⚠️ Les clés sont renouvelées régulièrement afin d'éviter tous risques de divulgation de la clé privée. Il est indispensable de ne jamais utiliser plusieurs fois la même valeur de p ou q pour éviter des attaques par recherche de PGCD.
 
-Phi(n) étant l'indicateur d'euler, et valant dans le cas présent $(p-1)*(q-1)$.
-Il est donc nécessaire que M ne soit pas un multiple de p, de q , ou de n. Une solution consiste à découper le message M en morceaux Mi tels que le nombre de chiffres de chaque Mi soit strictement inférieur à celui de p et de q. Cela suppose donc que p et q soient grand, ce qui est le cas en pratique puisque tout le principe de RSA réside dans la difficulté à trouver dans un temps raisonnable p et q connaissant n, ce qui suppose p et q grands.
+Soit M, le message à envoyer. 
+Il faut que le message M soit premier avec la clé n.
+
+
 
 ## Example
+
+- Chiffrement : 
+
+Chiffrer le message "RSA" (encodé 82,83,65 en décimal) avec la clé publique $(n,e) = (1022117,101)$
+Soit $C$ le message chiffré : 
+
+$C = 828365^{101} mod (1022117) = 436837$
+
+Donc le message chiffré est 436837.
+
+- Déchiffrement : 
+
+Déchiffrer le message $C=436837$ avec la clé publique $(n,e) = (1022117,101)$ et la clé privée $d = 767597$
+soit D le message déchiffré :
+
+$D = 436837^{767597} mod (1022117) = 828365$
+
+828365 est le message clair (soit les lettres "RSA")
 
 
 ## Le Certificat RSA
