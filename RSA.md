@@ -25,11 +25,14 @@ Il est donc nécessaire que M ne soit pas un multiple de p, de q , ou de n. Une 
 
 ## Example
 
-Supposons qu'un utilisateur (nommé Bob) désire envoyer un message M à une personne (nommons-là Alice), il lui suffit de se procurer la clé publique $(n,e)$ de cette dernière puis de calculer le message chiffré c :
 
-$c = M^e mod(n)$
+## Le Certificat RSA
 
-Bob envoie ensuite le message chiffré c à Alice, qui est capable de le déchiffrer à l'aide de sa clé privée $(p,q,d)$ :
+Un certificat RSA est un fichier texte contenant les données utiles à un échange cryptographique par RSA. 
 
-$M =  M^{e*d} mod(n) = c^d mod(n)$
+Il existe 2 types de certificat : 
+
+- Le certificat public, qui commence par -----BEGIN PUBLIC KEY----- et qui contient les valeurs des clés publiques N et e . 
+- Le certificat privé, qui commence par -----BEGIN RSA PRIVATE KEY----- et qui contient toutes les valeurs : N , e , d , q et p . 
+Ce fichier est généralement conservé précieusement et ne doit jamais être divulgué.
 
