@@ -32,7 +32,7 @@ Un certificat RSA est un fichier texte contenant les données utiles à un écha
 
 Il existe 2 types de certificat : 
 
-- Le certificat public, qui commence par -----BEGIN PUBLIC KEY----- et qui contient les valeurs des clés publiques N et e . 
-- Le certificat privé, qui commence par -----BEGIN RSA PRIVATE KEY----- et qui contient toutes les valeurs : N , e , d , q et p . 
+- Le certificat public, qui commence par `-----BEGIN PUBLIC KEY-----` et qui contient les valeurs des clés publiques N et e . 
+- Le certificat privé, qui commence par `-----BEGIN RSA PRIVATE KEY-----` et qui contient toutes les valeurs : N , e , d , q et p . 
 Ce fichier est généralement conservé précieusement et ne doit jamais être divulgué.
 
