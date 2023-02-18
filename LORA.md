@@ -1,6 +1,6 @@
 # LoRA
 
-LoRaWAN (Low Range Wide Aera Network - Réseau Étendue Longue Portée) est un protocole de communication radio qui constitue l'architecture du système et qui vous permet d'avoir une transmission de données bas débit mais surtout longue portée pour tous vos objets connectés (exemple : capteur IoT communicant).
+LoRaWAN (**Lo**w **Ra**nge **W**ide **A**era **N**etwork - Réseau Étendue Longue Portée) est un protocole de communication radio qui constitue l'architecture du système et qui vous permet d'avoir une transmission de données bas débit mais surtout longue portée pour tous vos objets connectés (exemple : capteur IoT communicant).
 
 LoRa est le nom donné à la technologie de modulation des ondes radios sur laquelle sont basés les réseaux longue portée et bas débit LoRaWAN. Cette technologie a été créée par des ingénieurs français de la start-up grenobloise Cycleo. L'entreprise, fondée en 2009, a été rachetée en 2012 pour 21 millions de dollars par le spécialiste américain des semi-conducteurs Semtech. Le réseau LoRaWAN est né de cette acquisition. "LoRaWAN est un protocole tandis que LoRa fait référence à la couche physique du réseau".
 
