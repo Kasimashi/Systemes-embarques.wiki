@@ -17,7 +17,7 @@ On distingue habituellement plusieurs catégories de réseaux sans fil, selon le
 
 ![image](https://user-images.githubusercontent.com/62567511/219863084-b1aeaf7c-373c-42de-a0fe-364d1be161dd.png)
 
-## Portée
+## Débit/Portée
 
 ![image](https://user-images.githubusercontent.com/62567511/219863017-1823039c-a723-4412-97ca-6b5dbf42b8ed.png)
 
