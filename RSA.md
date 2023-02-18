@@ -22,7 +22,7 @@ Le nombre $d$ constitue ainsi la clé privée.
 
 La clé publique est alors le doublet $(n,e)$ créé à l'aide de la clé privée par les transformations suivantes :
 
-Attention $d^{-1}$ correspond à l'algorithme d'Euclide étendu !
+⚠️ Attention pour le calcul de e ci dessus $d^{-1}$ correspond à l'algorithme d'Euclide étendu !
 
 $(n,e) = (pq, d^{-1} mod(\phi))$
 
