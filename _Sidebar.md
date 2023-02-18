@@ -56,20 +56,6 @@
 * [HTTP Headers](HTTP_HEADER)
 * [Qualité de service (QoS)](Quality_of_service)
 
-**La cybersécurité**
-
-* [Reverse Proxy](Reverse_Proxy)
-* [Hashage MD5,SHA1,SHA256,SHA512](Hashage)
-* [La signature électronique](Signature)
-* [RSA](RSA)
-* [AES](AES)
-* [DES](DES)
-* [Certificat](Certificats)
-* [Elliptic curve / Créations des clefs](Elliptic_curve)
-* [Diffie–Hellman(DH) / Echange des clefs](Diffie–Hellman)
-* [Elliptic curve Diffie–Hellman(ECDH) / Echange des clefs](Elliptic_curve_Diffie–Hellman)
-* [Elliptic curve digital signature Algortithm (ECDSA) / Signature digitale](Elliptic_curve_digital_signature)
-
 **Les protocoles**
 
 * [TCP](TCP)
@@ -78,8 +64,28 @@
 * [HTTP](HTTP)
 * [MODBUS](MODBUS)
 
+*La cybersécurité*
 
-**MORE**
+**Chiffrement**
+* [RSA](RSA)
+* [AES](AES)
+* [DES](DES)
+
+**Les courbes elliptiques**
+* [Elliptic curve / Créations des clefs](Elliptic_curve)
+* [Elliptic curve Diffie–Hellman(ECDH) / Echange des clefs](Elliptic_curve_Diffie–Hellman)
+* [Elliptic curve digital signature Algortithm (ECDSA) / Signature digitale](Elliptic_curve_digital_signature)
+
+
+**Autre**
+* [Reverse Proxy](Reverse_Proxy)
+* [Hashage MD5,SHA1,SHA256,SHA512](Hashage)
+* [La signature électronique](Signature)
+* [Certificat](Certificats)
+* [Diffie–Hellman(DH) / Echange des clefs](Diffie–Hellman)
+
+
+*MORE*
 
 * [Glossaire](GLOSSAIRE)
 * [Foire aux questions](FAQ)
