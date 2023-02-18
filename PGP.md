@@ -4,6 +4,9 @@ PGP (Pretty Good Privacy) est un cryptosystème (système de chiffrement) invent
 Cependant, étant donné que celui-ci utilisait RSA sans l'accord de ses auteurs, cela lui a valu des procès pendant 3 ans, il est donc vendu environ 150$ depuis 1993.
 Il est très rapide et sûr ce qui le rend quasiment impossible à cryptanalyser.
 
+![image](https://user-images.githubusercontent.com/62567511/219855442-6a5b6a94-116c-43e3-a83f-8ac6d1d366cb.png)
+
+
 ## Fonctionnement
 
 PGP est un système de cryptographie hybride, utilisant une combinaison des fonctionnalités de la cryptographie à clé publique et de la cryptographie symétrique.
