@@ -71,6 +71,7 @@
 * [Substitution](SUBSTITUTION)
 * [ROT13](ROT13)
 * [Transposition](TRANSPOSITION)
+* [Vigenère](VIGENERE)
 * [RSA](RSA)
 * [AES](AES)
 * [DES](DES)
