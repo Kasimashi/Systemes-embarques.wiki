@@ -70,6 +70,7 @@
 * [César](CESAR)
 * [Substitution](SUBSTITUTION)
 * [ROT13](ROT13)
+* [Transposition](TRANSPOSITION)
 * [RSA](RSA)
 * [AES](AES)
 * [DES](DES)
