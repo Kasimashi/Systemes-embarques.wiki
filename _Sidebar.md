@@ -36,7 +36,6 @@
 - [Le SPI](SPI)
 - [L'I2C](I2C)
 - [L'USB](USB)
-- [Le bluetooth](BLUETOOH)
 * [OS - RTOS/GPOS](OS)
 * [MiddleWare](MIDDLEWARE)
 * [Le modèle OSI](OSI)
@@ -60,6 +59,24 @@
 * [ARP](ARP)
 * [HTTP](HTTP)
 * [MODBUS](MODBUS)
+
+*Les réseaux sans fils*
+**WPAN**
+- [Le bluetooth](BLUETOOH)
+- [ZigBee](ZIGBEE)
+- [Infrarouge](INFRAROUGE)
+- [HomeRF](HOMERF)
+
+**WLAN**
+- [Wifi](WIFI)
+
+**WMAN**
+- [WiMAX](WiMAX)
+
+**WWAN**
+- [GSM](GSM)
+- [GPRS](GPRS)
+- [UMTS](UMTS)
 
 *La cybersécurité*
 
