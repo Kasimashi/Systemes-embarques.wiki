@@ -15,5 +15,10 @@ De plus les ondes hertziennes sont difficiles à confiner dans une surface géog
 ## Les catégories de réseaux sans fil
 On distingue habituellement plusieurs catégories de réseaux sans fil, selon le périmètre géographique offrant une connectivité (appelé zone de couverture) :
 
-![image](https://user-images.githubusercontent.com/62567511/219856993-ed96cbad-3ab9-4789-bea7-82027f8bab19.png)
+![image](https://user-images.githubusercontent.com/62567511/219863084-b1aeaf7c-373c-42de-a0fe-364d1be161dd.png)
+
+## Portée
+
+![image](https://user-images.githubusercontent.com/62567511/219863017-1823039c-a723-4412-97ca-6b5dbf42b8ed.png)
+
 
