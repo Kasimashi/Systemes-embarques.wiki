@@ -1,7 +1,4 @@
-*Summary*
-
-**GET STARTED**
-
+*GET STARTED*
 
 * [L'histoire d'Internet/ARPANET](HISTORY_Internet)
 * [L'histoire d'UNIX](HISTORY)
@@ -9,13 +6,13 @@
 * [Les RFC](RFC)
 * [Commencer dans les systèmes embarqués](EMBEDDED_GET_STARTED)
 
-**Le monde Hardware**
+*Le monde Hardware*
 
 * [Fabriquer son PCB](MAKE_PCB)
 * [Les mémoires](MEMORY)
 * [JTAG/SWD](JTAG_SWD)
 
-**La programmation embarquée**
+*La programmation embarquée*
 
 * [Les registres](REGISTERS)
 * [L'assembleur ARM](ASSEMBLER)
