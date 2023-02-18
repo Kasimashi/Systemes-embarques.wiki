@@ -62,6 +62,8 @@
 * [Hashage MD5,SHA1,SHA256,SHA512](Hashage)
 * [La signature électronique](Signature)
 * [RSA](RSA)
+* [AES](AES)
+* [DES](DES)
 * [Certificat](Certificats)
 * [Elliptic curve / Créations des clefs](Elliptic_curve)
 * [Diffie–Hellman(DH) / Echange des clefs](Diffie–Hellman)
