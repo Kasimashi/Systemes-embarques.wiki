@@ -10,7 +10,8 @@
 
 * [Fabriquer son PCB](MAKE_PCB)
 * [Les mémoires](MEMORY)
-* [JTAG/SWD](JTAG_SWD)
+* [JTAG](JTAG)
+* [SWD](SWD)
 
 *La programmation embarquée*
 
