@@ -10,6 +10,8 @@ On distingue deux types de mémoires:
 	- Flash (Nor) (Granularité d'un octet : doit être écris en pages (block d'octets) | Accès très lent en mode écriture | Toujours utilisé dans les microcontroleurs)
 
 Dans un microcontoleur : 
-La mémoire Flash est utilisé pour stocker le programme en mémoire, 
-La mémoire EEPROM pour stocker les paramètres et les valeurs.
-La mémoire SRAM pour la pile (stack).
+- La mémoire Flash est utilisé pour stocker le programme en mémoire.
+- La mémoire EEPROM pour stocker les paramètres et les valeurs.
+- La mémoire SRAM pour la pile (stack).
+
+![image](https://user-images.githubusercontent.com/62567511/219856326-faa25305-dda3-472d-ba40-703576dc4657.png)
