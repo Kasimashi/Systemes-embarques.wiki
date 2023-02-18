@@ -4,6 +4,8 @@ SWD est l'acronyme de Serial Wire Debug, c'est une interface utilisant trois fil
 
 ## La connection JTAG (Joint Test Action Group) ou Boundary Scan: Port d'accès de test
 
+![image](https://user-images.githubusercontent.com/62567511/219867394-0dc4d8d7-7264-40d3-9895-31e2f50c7d43.png)
+
 Le bus JTAG est un bus série synchrone composé des cinq signaux de contrôle suivants :
 
 - TMS, (Test Mode Select) Signal d'activation de la communication JTAG,
