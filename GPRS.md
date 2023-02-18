@@ -10,4 +10,30 @@ Le GPRS permet de nouveaux usages que ne permettait pas la norme GSM, générale
 
 Services point à point (PTP), c'est-à-dire la capacité à se connecter en mode client-serveur à une machine d'un réseau IP,
 Services point à multipoint (PTMP), c'est-à-dire l'aptitude à envoyer un paquet à un groupe de destinataires (Multicast).
-Services de messages courts (SMS),
+Services de messages courts (SMS).
+
+## Architecture du réseau GPRS
+
+L'intégration du GPRS dans une architecture GSM nécessite l'ajonction de nouveaux noeuds réseau appelés GSN(GPRS support nodes) situés sur un réseau fédérateur (backbone) :
+
+- le SGSN (Serving GPRS Support Node, soit en français Noeud de support GPRS de service), routeur permettant de gérer les coordonnées des terminaux de la zone et de réaliser l'interface de transit des paquets avec la passerelle GGSN.
+- le GGSN (Gateway GPRS Support Node, soit en français Noeud de support GPRS passerelle), passerelle s'interfaçant avec les autres réseaux de données (internet). Le GGSN est notamment chargé de fournir une adresse IP aux terminaux mobiles pendant toute la durée de la connexion.
+
+## Qualité de service
+
+Le GPRS intègre la notion de Qualité de Service (noté QoS pour Quality of Service), c'est-à-dire la capacité à adapter le service aux besoins d'une application. Les critères de qualité de service sont les suivants :
+
+- priorité
+- fiabilité (en anglais reliability). GRPS définit 3 classes de fiabilité
+- délai (en anglais delay)
+- débit (en anglais throughput)
+
+Le standard GPRS définit 4 schémas de codages de canal, nommés CS-1, CS-2, CS-3 et CS-4. Chaque schéma définit le niveau de protection des paquets contre les interférences, afin d'être en mesure de dégrader le signal selon la distance des terminaux mobiles avec les stations de base. Plus la protection est grande, plus le débit est faible :
+
+Schéma de codage | Débit | Protection
+-- | -- | --
+CS-1 | 9.05 kbit/s | Normale (signalisation)
+CS-2 | 13.4 kbit/s | Légèrement inférieure
+CS-3 | 15.6 kbit/s | Réduite
+CS-4 | 21.4 kbit/s | Aucune correction d'erreur
+
