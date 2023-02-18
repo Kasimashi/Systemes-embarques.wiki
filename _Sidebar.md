@@ -67,6 +67,8 @@
 - [Le bluetooth](BLUETOOH)
 - [ZigBee](ZIGBEE)
 - [Infrarouge](INFRAROUGE)
+- [RFID](RFID)
+- [NFC](NFC)
 
 ***LPWAN (Low Power)***
 - [LoRaWAN](LORA)
