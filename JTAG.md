@@ -14,9 +14,3 @@ Il est à noter que certaines applications plus modernes sont dotées de signaux
 
 - RTCK, (Returned Test Clock) Signal optionnel permettant de dialoguer sur une fréquence automatiquement corrigée. Plutôt qu'un réglage manuel en Hz
 - NRST, (Neutral Test Reset) Réinitialisation neutre matérielle. Signal commutant tout le matériel sur un statut connu du programmeur afin d'initier une communication plus facilement.
-
-## La connection SWD
-
-SWD est l'acronyme de Serial Wire Debug, c'est une interface utilisant trois fils SWDIO et SWCLK et GND, c'est une alterative à l'utilisation du JTAG.
-
-![image](https://user-images.githubusercontent.com/62567511/219867443-7b770fbd-4cdf-4689-89b3-bb311161a633.png)
