@@ -25,7 +25,7 @@ Regardons quelques scénarios où vous pouvez choisir SWD
 - Votre produit a des contraintes de dimensions, alors le gain de place par la présence de 2 broches supplémentaires en JTAG par rapport au SWD peut être un avantage
 - Votre conception matérielle est trop complexe et vous ne pouvez pas acheminer les 2 signaux supplémentaires vers le microcontrôleur
 
-## Quand choisir JTAG plutôt que SWD
+### Quand choisir JTAG plutôt que SWD
 
 Regardons quelques scénarios où vous pouvez choisir JTAG
 
