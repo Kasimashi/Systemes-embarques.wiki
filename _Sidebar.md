@@ -66,7 +66,6 @@
 - [Le bluetooth](BLUETOOH)
 - [ZigBee](ZIGBEE)
 - [Infrarouge](INFRAROUGE)
-- [HomeRF](HOMERF)
 
 **WLAN**
 - [Wifi](WIFI)
