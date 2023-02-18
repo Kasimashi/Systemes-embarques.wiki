@@ -1,7 +1,7 @@
 # Programmation et debug d'une carte électronique.
 
-## Historiquement
-Avant l'avènement de protocoles tels que SWD et JTAG, le monde du débogage était tout simplement chaotique. Chaque grand fabricant a mis au point sa propre façon exclusive de charger le code sur ses microcontrôleurs et, par conséquent, les seuls qui ont dû souffrir étaient des gens comme nous, les ingénieurs embarqués. Chaque fois qu'un grand fabricant lance un microcontrôleur, nous, les ingénieurs embarqués, devons en savoir plus sur leurs protocoles propriétaires pour charger du code dans nos microcontrôleurs.
+## Histoire
+Avant l'avènement de protocoles tels que SWD et JTAG, le monde du débogage était **tout simplement chaotique**. Chaque grand fabricant a mis au point sa propre façon exclusive de charger le code sur ses microcontrôleurs et, par conséquent, les seuls qui ont dû souffrir étaient des gens comme nous, les ingénieurs embarqués. Chaque fois qu'un grand fabricant lance un microcontrôleur, nous, les ingénieurs embarqués, devons en savoir plus sur leurs protocoles propriétaires pour charger du code dans nos microcontrôleurs.
 
 De plus, les adaptateurs de débogage étaient chers car les fabricants n'ont pas vraiment de concurrence qui fabrique des adaptateurs de débogage correspondant à leurs protocoles car les protocoles étaient propriétaires. Une autre raison pour laquelle ils étaient chers est le manque de volume car ils ne peuvent vendre leurs adaptateurs de débogage qu'aux personnes qui utilisent les microcontrôleurs fabriqués par eux !
 
