@@ -35,9 +35,6 @@ _Rappel :_
 
 ⚠️ Les clés sont renouvelées régulièrement afin d'éviter tous risques de divulgation de la clé privée. Il est indispensable de ne jamais utiliser plusieurs fois la même valeur de p ou q pour éviter des attaques par recherche de PGCD.
 
-## Euclide Etendu
-
-
 ## Example
 
 - Chiffrement : 
