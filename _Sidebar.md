@@ -73,9 +73,11 @@
 * [Transposition](TRANSPOSITION)
 * [Vigenère](VIGENERE)
 * [Enigma](ENIGMA)
-* [RSA](RSA)
-* [AES](AES)
 * [DES](DES)
+* [RSA](RSA)
+* [PGP](PGP)
+* [AES](AES)
+
 
 **Les courbes elliptiques**
 * [Elliptic curve / Créations des clefs](Elliptic_curve)
