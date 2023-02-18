@@ -106,4 +106,16 @@ Les formats de clé RSA sont définis au moins dans les RFC 3447 et RFC 5280. Le
 
 Si vous décodez l'ASN.1 encodé en base 64, vous trouverez un habillage (comme un identifiant d'objet) ainsi qu'une chaîne de bits ASN.1 interne
 
-On retrouve les mêmes résultats.
+On retrouve les mêmes résultats. [Cyberchef](https://gchq.github.io/CyberChef/#recipe=From_Base64('A-Za-z0-9%2B/%3D',true,false)To_Hex('Space',0)Parse_ASN.1_hex_string(0,32)&input=TUlIZU1BMEdDU3FHU0liM0RRRUJBUVVBQTRITUFEQ0J5QUtCd0hmUjR5ditRZnNIWVN2TGxTNkxHVzJjTURsQgozUmxIMVB0ZUQ3Z042blU0S2h5TWxSem5PVVFJN2NnQjA4MmJ0TVdzMXVzUFlmVVNycWtEcysxRURyenp3NDJNCkc2ODNZdkxsSlJmY08yc3ljK1lOSlREcXRWSFc1VjNTTkoySitXS0N3MEE1K2FiMnFBK3NmaFJGaHZQSjdnc0wKdlVqK2JsdDVxd2V5R1ZoZU1PUXZ5K1dYSStWaS9qd3RsVzNpdDI1a0JMWlVvRVNEQmcrSFpLbnh6M01nY0o2WApyb01kalBQd1RIMmY4c09yQ1RJMWpKek5VWXhKOUpRMFFQVHJ4d0lEQVFBQg)
+
+```
+SEQUENCE
+  SEQUENCE
+    ObjectIdentifier rsaEncryption (1 2 840 113549 1 1 1)
+    NULL
+  BITSTRING, encapsulates
+    SEQUENCE
+      INTEGER 77d1e32bfe41fb07612bcb952e8b196d..(total 192bytes)..0932358c9ccd518c49f4943440f4ebc7
+      INTEGER 010001
+```
+
