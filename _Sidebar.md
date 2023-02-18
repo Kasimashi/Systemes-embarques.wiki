@@ -10,6 +10,9 @@
 
 * [Fabriquer son PCB](MAKE_PCB)
 * [Les mémoires](MEMORY)
+
+**Programmation et Debug**
+* [Programmation et Debug](PROGRAMMATION_AND_DEBUG)
 * [JTAG](JTAG)
 * [SWD](SWD)
 
