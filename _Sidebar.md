@@ -66,8 +66,10 @@
 **WPAN**
 - [Le bluetooth](BLUETOOH)
 - [ZigBee](ZIGBEE)
-- [LoRA](LORA)
 - [Infrarouge](INFRAROUGE)
+
+***LPWAN (Low Power)***
+- [LoRaWAN](LORA)
 
 **WLAN**
 - [Wifi](WIFI)
