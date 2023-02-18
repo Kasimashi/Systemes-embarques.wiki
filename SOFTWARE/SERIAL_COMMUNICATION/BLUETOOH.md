@@ -21,6 +21,9 @@ Le logo est inspiré des initiales runiques du roi Harald Blåtand : Hagall (ᚼ
 
 Le Bluetooth permet d'obtenir des débits de l'ordre de 1 Mbps, correspondant à 1600 échanges par seconde en full-duplex, avec une portée d'une dizaine de mètres environ avec un émetteur de classe II et d'un peu moins d'une centaine de mètres avec un émetteur de classe I.
 
+![image](https://user-images.githubusercontent.com/62567511/219866005-f76b5993-41fc-4b96-82a8-d33f8639e381.png)
+
+
 Le standard Bluetooth définit en effet 3 classes d'émetteurs proposant des portées différentes en fonction de leur puissance d'émission :
 
 Classe | Puissance (affaiblissement) | Portée
