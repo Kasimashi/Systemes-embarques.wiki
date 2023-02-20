@@ -49,6 +49,14 @@ char	DCB 'A' ;Allocation d'un byte en ASCII
 | **ADDLO** r3,r2,r1 | Add if Unsigned LOwer          | Add if C = 0 |
 | **ADDMI** r3,r2,r1 | Add if Minus(Negative)          | Add if N = 1 |
 | **ADDPL** r3,r2,r1 | Add if PLus (Positive or Zero)          | Add if N = 0 |
+| **ADDVS** r3,r2,r1 | Add if oVerflow Set          | Add if V = 1 |
+| **ADDVC** r3,r2,r1 | Add if oVerflow Clear          | Add if V = 0 |
+| **ADDHI** r3,r2,r1 | Add if Unsigned HIgher          | Add if C = 1 & Z = 0 |
+| **ADDLS** r3,r2,r1 | Add if Unsigned Lower or Same          | Add if C = 0 & Z = 1 |
+| **ADDGE** r3,r2,r1 | Add if Signed Greater or Equal          | N = V|
+| **ADDLT** r3,r2,r1 | Add if Signed Less than          | N!=V |
+| **ADDGT** r3,r2,r1 | Add if Signed Greater Then          | Add if Z = 0 & N = V |
+| **ADDLE** r3,r2,r1 | Add if Signed Less than or Equal          | Add if Z = 1 or N != V |
 
 ## Branch Instruction
 
