@@ -45,7 +45,7 @@ char	DCB 'A' ;Allocation d'un byte en ASCII
 
 Voici une liste des opérations arithmétiques avec des résultats sur 32 bits.
 
-| Instruction | Condition |
+| Instruction | Informations |
 | :--------------- | -----:|
 | **ADD** {Rd,} Rn, Op2 | Add Rd <- Rn + Op2          |
 | **ADC** {Rd,} Rn, Op2 | Add with carry. Rd <- Rn + Op2 + Carry          |
@@ -59,6 +59,20 @@ Voici une liste des opérations arithmétiques avec des résultats sur 32 bits.
 | **UDIV** {Rd,} Rn, Rm | Unsigned divided Rd <- Rn/Rm          |
 | **SSAT** Rd, #n, Rm{,shift,#s} | Signed saturate          |
 | **USAT** Rd, #n, Rm{,shift,#s} | Unsigned saturate          |
+
+
+## Bitwise Logic Operation
+
+| Instruction | Informations |
+| :--------------- | -----:|
+| **AND** {Rd,} Rn, Op2 | Bitwise logic AND. Rd <- Rn & Op2          |
+| **ORR** {Rd,} Rn, Op2 | Bitwise logic OR Rd <- Rn | Op2          |
+| **EOR** {Rd,} Rn, Op2 | Bitwise logic exclusive OR . Rd <- Rn ^ Op2          |
+| **ORN** {Rd,} Rn, Op2 | Bitwise logic NOT OR. Rd <- Rn & (not Op2)          |
+| **BIC** {Rd,} Rn, Op2 | Bit clear. Rd <- Rn & NOT Op2         |
+| **BFC** Rd, #lsb, #width | Bit field clear. Rd[(width+lsb-1):lsb] <- 0          |
+| **BFI** Rd, Rn, #lsb, #width | Bit field insert. Rd[(width+lsb-1):lsb] <- Rn[width-1):0]          |
+| **MVN** Rd, Op2 | Logically negate all bits Rd <- 0xFFFFFFFF EOR Op2          |
 
 
 ## Conditional Instruction
