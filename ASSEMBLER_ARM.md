@@ -65,8 +65,9 @@ Voici une liste des opérations arithmétiques avec des résultats sur 32 bits.
 | Instruction | Informations | Action |
 | :--------------- |:----------:| -----:|
 | **CMP** Rn, Op2 | Compare | Set NZCV flags on Rn - Op = 0 |
-| **CMP** Rn, Op2 | Compare | Set NZCV flags on Rn - Op = 0 |
-| **CMP** Rn, Op2 | Compare | Set NZCV flags on Rn - Op = 0 |
+| **CMN** Rn, Op2 | Compare Negative | Set NZCV flags on Rn - Op = 0 |
+| **TST** Rn, Op2 | Test | Set NZCV flags on Rn AND Op2 == TRUE |
+| **TEQ** Rn, Op2 | Test Equivalence | Set NZCV flags on Rn EOR Op2 == TRUE |
 
 ## Bitwise Logic Operation
 
