@@ -41,6 +41,14 @@ char	DCB 'A' ;Allocation d'un byte en ASCII
 
 ## Conditional Instruction
 
+Outre l'instruction de comparaison de données (CMP, CMN, TEQ, TST), la plupart des instructions peuvent mettre à jour l'indicateur d'état du programme (N, Z, C et V). si le suffixe S est ajouté.
+
+L'une des principales caractéristiques du langage d'assemblage ARM est qu'une instruction peut être exécutée de manière optionnelle en fonction des indicateurs d'état du programme.
+
+Cette fonctionnalité n'est souvent pas disponible dans d'autres langages d'assemblage.
+
+Nous prenons l'instruction `add` comme exemple pour illustrer l'exécution conditionnelle. Par défaut, l'instruction `add r3, r2,r1` est toujours exécutée quelle que soit la valeur du drapeau d'état du programme. Le drapeau conditionnel, tel que EQ peut être ajouté à ADD pour former une instruction exécutée conditionnellement ADDEQ comme indiqué dans le tableau ci-dessous
+
 | Instruction | Condition | Flag testé |
 | :--------------- |:---------------:| -----:|
 | **ADDEQ** r3,r2,r1 | Add if EQual          | Add if Z = 1 |
