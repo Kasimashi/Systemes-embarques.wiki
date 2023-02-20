@@ -60,6 +60,13 @@ Voici une liste des opérations arithmétiques avec des résultats sur 32 bits.
 | **SSAT** Rd, #n, Rm{,shift,#s} | Signed saturate          |
 | **USAT** Rd, #n, Rm{,shift,#s} | Unsigned saturate          |
 
+## Comparaison
+
+| Instruction | Informations | Action |
+| :--------------- |:----------:| -----:|
+| **CMP** Rn, Op2 | Compare | Set NZCV flags on Rn - Op = 0 |
+| **CMP** Rn, Op2 | Compare | Set NZCV flags on Rn - Op = 0 |
+| **CMP** Rn, Op2 | Compare | Set NZCV flags on Rn - Op = 0 |
 
 ## Bitwise Logic Operation
 
