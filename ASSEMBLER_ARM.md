@@ -74,6 +74,15 @@ Voici une liste des opérations arithmétiques avec des résultats sur 32 bits.
 | **BFI** Rd, Rn, #lsb, #width | Bit field insert. Rd[(width+lsb-1):lsb] <- Rn[width-1):0]          |
 | **MVN** Rd, Op2 | Logically negate all bits Rd <- 0xFFFFFFFF EOR Op2          |
 
+## Data Movement
+
+| Instruction | Informations |
+| :--------------- | -----:|
+| **MOV** Rd, Op2 | Rd <- Op2         |
+| **MVN** Rd, Op2 | Rd <- NOT(Op2)          |
+| **MRS** Rd, spec_reg | Move from special register to general register          |
+| **MSR** spect_reg, Rm | Move from general register to special register          |
+
 
 ## Conditional Instruction
 
