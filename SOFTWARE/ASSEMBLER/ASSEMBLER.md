@@ -39,7 +39,16 @@ char	DCB 'A' ;Allocation d'un byte en ASCII
 
 ```
 
+## Conditional Instruction
 
+| Instruction | Condition | Flag testé |
+| :--------------- |:---------------:| -----:|
+| **ADDEQ** r3,r2,r1 | Add if EQual          | Add if Z = 1 |
+| **ADDNE** r3,r2,r1 | Add if Not EQual          | Add if Z = 0 |
+| **ADDHS** r3,r2,r1 | Add if Unsigned Higher or Same          | Add if C = 1 |
+| **ADDLO** r3,r2,r1 | Add if Unsigned LOwer          | Add if C = 0 |
+| **ADDMI** r3,r2,r1 | Add if Minus(Negative)          | Add if N = 1 |
+| **ADDPL** r3,r2,r1 | Add if PLus (Positive or Zero)          | Add if N = 0 |
 
 ## Branch Instruction
 
