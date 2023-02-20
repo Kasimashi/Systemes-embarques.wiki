@@ -1,4 +1,4 @@
-# Le Language Assembleur
+# Le Language Assembleur (ARM)
 
 ## Assembly directive 
 
@@ -38,6 +38,26 @@ octal	DCB 8_73 ;Allocation d'un byte en octal
 char	DCB 'A' ;Allocation d'un byte en ASCII
 
 ```
+
+## Arithmetic Instructions
+
+Voici une liste des opérations arithmétiques avec des résultats sur 32 bits.
+
+| Instruction | Condition |
+| :--------------- | -----:|
+| **ADD** {Rd,} Rn, Op2 | Add Rd <- Rn + Op2          |
+| **ADC** {Rd,} Rn, Op2 | Add with carry. Rd <- Rn + Op2 + Carry          |
+| **SUB** {Rd,} Rn, Op2 | Substract. Rd <- Rn - Op2          |
+| **SBC** {Rd,} Rn, Op2 | Substract with carry. Rd <- Rn - Op2 + Carry - 1          |
+| **RSB**{Rd,} Rn, Op2 | Reverse substract Rd <- Op2 - Rn          |
+| **MUL** {Rd,} Rn, Rm | Multiply; Rd <- (Rn * Rm) [31:0]          |
+| **MLA** Rd, Rn, Rm, Ra | Multiply with accumulate Rd<- (Ra + (Rn*Rm))[31:0]          |
+| **MLS** Rd, Rn, Rm, Ra | Multiply and substract. Rd <- (Ra - (Rn*Rm))[31:0]         |
+| **SDIV** {Rd,} Rn, Rm | Signed divide Rd<- Rn/Rm          |
+| **UDIV** {Rd,} Rn, Rm | Unsigned divided Rd <- Rn/Rm          |
+| **SSAT** Rd, #n, Rm{,shift,#s} | Signed saturate          |
+| **USAT** Rd, #n, Rm{,shift,#s} | Unsigned saturate          |
+
 
 ## Conditional Instruction
 
