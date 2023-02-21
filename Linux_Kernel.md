@@ -24,6 +24,9 @@ compilation du noyau.
 - sound contient dans le cas du noyau 2.6 les pilotes ALSA (Advanced Linux Sound
 Archicture) désormais intégrés en standard aux sources du noyau.
 
+![image](https://user-images.githubusercontent.com/62567511/220475804-b53cca9d-9bb1-474f-9a61-54cbc81601ab.png)
+
+
 ## Génération d'un nouveau noyau Linux
 
 La génération d’un nouveau noyau passe par les phases suivantes :
