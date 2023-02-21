@@ -1,5 +1,7 @@
 # Le système de fichier /proc
 
+Le système de fichier virtuel /proc permet d’accéder facilement aux paramètres du système et particulièrement à ceux du noyau.
+
 Pour communiquer avec l’espace utilisateur, le noyau Linux utilise un concept emprunté à
 Unix System V : le système de fichier /proc. À la différence des systèmes de fichiers classiques qui sont associés à des périphériques réels, le système de fichier /proc est virtuel. Sa structure de système de fichier en fait une représentation facile pour manipuler des paramètres du noyau Linux. On peut en effet utiliser les commandes standards de manipulation des fichiers classiques, ainsi que la redirection des entrées/sorties très utilisée sous Linux.
 En particulier, la commande lsmod de lecture des modules chargés n’est en fait qu’un raccourci pour la visualisation du fichier virtuel /proc/modules :
