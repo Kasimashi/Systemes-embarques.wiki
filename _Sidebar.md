@@ -49,6 +49,7 @@
 * [Les types de fichiers](Linux_Filetype)
 * [Les modules](Linux_Module)
 * [Le système de fichier Linux](Linux_Filesystem)
+  * [/boot](Linux_boot)
   * [/proc](Linux_proc)
   * [/dev](Linux_dev)
   * [/tmp](Linux_tmp)
