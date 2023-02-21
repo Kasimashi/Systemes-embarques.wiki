@@ -51,6 +51,7 @@
 * [Le système de fichier Linux](Linux_Filesystem)
   * [/boot](Linux_boot)
   * [/etc](Linux_etc)
+  * [/lib](Linux_lib)
   * [/sbin](Linux_sbin)
   * [/bin](Linux_bin)
   * [/proc](Linux_proc)
