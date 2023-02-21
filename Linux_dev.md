@@ -1,4 +1,4 @@
-# dev
+# Le système de fichier /dev
 
 Le répertoire /dev contient les pseudo-fichiers ou devices associés aux pilotes de périphériques. Les pilotes sont en effet accessibles à travers des fichiers spéciaux appelés également nœuds (ou nodes). Ces fichiers sont caractérisés par deux valeurs numériques :
 
