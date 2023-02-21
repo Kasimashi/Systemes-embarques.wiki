@@ -51,6 +51,10 @@
 * [Le système de fichier Linux](Linux_Filesystem)
   * [/proc](Linux_proc)
   * [/dev](Linux_dev)
+  * [/tmp](Linux_tmp)
+  * [/usr](Linux_usr)
+  * [/mnt](Linux_mnt)
+  * [/var](Linux_var)
 
 **Programmation réseau**
 
