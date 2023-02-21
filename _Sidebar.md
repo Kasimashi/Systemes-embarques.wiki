@@ -47,6 +47,7 @@
 **Linux Embarqué**
 
 * [Les types de fichiers](Linux_Filetype)
+* [Les modules](Linux_Module)
 * [Le système de fichier Linux](Linux_Filesystem)
 
 **Programmation réseau**
