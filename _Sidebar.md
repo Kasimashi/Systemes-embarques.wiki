@@ -49,6 +49,8 @@
 * [Les types de fichiers](Linux_Filetype)
 * [Les modules](Linux_Module)
 * [Le système de fichier Linux](Linux_Filesystem)
+  * [/proc](Linux_proc)
+  * [/dev](Linux_dev)
 
 **Programmation réseau**
 
