@@ -5,6 +5,11 @@ Pour connaitre le type de fichier on peux écrire sous linux la commande `file` 
 
 ![image](https://user-images.githubusercontent.com/62567511/219060187-08ac9e7c-4065-431b-93f0-7766f3d93f5a.png)
 
+Pour les fichiers caractère et blocs , ces derniers sont associés à un pilote et une instance numéroté ainsi : 
+
+![image](https://user-images.githubusercontent.com/62567511/220380582-3fc136cc-2262-4e73-a715-72b9a0f66aa6.png)
+
+
 
 Type de fichier | Commande pour créer le fichier | Situé dans | Type de fichier dans la commande `ls` | Sortie de la commande `file`
 -- | -- | -- | -- | --
