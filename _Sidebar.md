@@ -59,8 +59,10 @@
   * [/dev](Linux_dev)
   * [/tmp](Linux_tmp)
   * [/usr](Linux_usr)
+  * [/opt](Linux_opt)
   * [/mnt](Linux_mnt)
   * [/var](Linux_var)
+  * [/sys](Linux_sys)
 
 **Programmation réseau**
 
