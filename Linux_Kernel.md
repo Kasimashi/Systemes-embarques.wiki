@@ -2,7 +2,7 @@
 
 Le code source du noyau linux est disponible sur [Github](https://github.com/torvalds/linux)
 
-Nous pouvons donner une brève description des fichiers et sous-répertoires de l’arborescence du noyau. La description de certains sous-répertoires sera approfondie si nécessaire dans la suite de l’ouvrage.
+Nous pouvons donner une brève description des fichiers et sous-répertoires de l’arborescence du noyau. La description de certains sous-répertoires sera approfondie si nécessaire dans la suite.
 - arch contient le code source spécifique des architectures matérielles comme x86, ppc,
 alpha ou m68k.
 - Documentation contient des fichiers de documentation au format.
