@@ -9,6 +9,8 @@ Pour les fichiers caractère et blocs , ces derniers sont associés à un pilote
 
 ![image](https://user-images.githubusercontent.com/62567511/220380582-3fc136cc-2262-4e73-a715-72b9a0f66aa6.png)
 
+Par exemple pour loop7 est associé au pilote 7 et l'instance 7.
+
 
 
 Type de fichier | Commande pour créer le fichier | Situé dans | Type de fichier dans la commande `ls` | Sortie de la commande `file`
@@ -31,6 +33,72 @@ Le seul travail des fichiers de répertoire est de stocker les autres fichiers r
 
 ## Les fichier spéciaux
 
+Les périphériques sont représentés par des fichiers, appelés fichiers spéciaux et situés dans le répertoire /dev. En voici quelques exemples :
+
+3 caractéristiques sont associées à un fichier spécial: 
+
+- un mode
+- un numéro majeur : il sert à connaître le type de périphérique. Sur les exemples ci-dessus, on constate que le numéro majeur 4 est utilisé pour les terminaux, 3 pour les disques durs IDE, 6 pour les imprimantes, 23 pour le pilote de mon lecteur de CD-ROM Mitsumi et 4 pour les ports séries.
+- un numéro mineur : il sert à préciser le périphérique parmi plusieurs du même type. Par exemple, pour les imprimantes (majeur 6), le mineur 0 est associé à lp0 et le mineur 1 à lp1.
+
+La commande `cat /proc/devices` vous donne, pour les modes caractère et bloc, les numéros majeurs actuellement reconnus par les drivers chargés en mémoire.
+
+```
+Character devices:
+  1 mem
+  4 /dev/vc/0
+  4 tty
+  4 ttyS
+  5 /dev/tty
+  5 /dev/console
+  5 /dev/ptmx
+  6 lp 
+  7 vcs
+ 10 misc
+ 13 input
+ 21 sg
+ 29 fb
+ 99 ppdev
+116 alsa
+128 ptm
+136 pts
+153 spi
+180 usb
+189 usb_device
+226 drm
+249 hidraw
+250 bsg
+251 rtc
+252 dax
+253 tpm
+254 gpiochip
+
+Block devices:
+  7 loop
+  8 sd
+  9 md
+ 11 sr
+ 65 sd
+ 66 sd
+ 67 sd
+ 68 sd
+ 69 sd
+ 70 sd
+ 71 sd
+128 sd
+129 sd
+130 sd
+131 sd
+132 sd
+133 sd
+134 sd
+135 sd
+252 pktcdvd
+253 device-mapper
+254 mdp
+259 blkext
+```
+ 
 ### Les fichiers blocs
 
 Un périphérique bloc représente un dispositif matériel qui lit ou écrit des données sous forme de blocs de taille fixe. Contrairement aux périphériques caractère, un périphérique bloc fournit un accès direct aux données stockées sur le périphérique. Un lecteur de disque est un exemple de périphérique bloc. Ces fichiers sont des fichiers matériels et la plupart d’entre eux sont présents dans /dev. 
