@@ -46,6 +46,7 @@
 
 **Linux Embarqué**
 
+* [Le noyau Linux](Linux_Kernel)
 * [Les types de fichiers](Linux_Filetype)
 * [Les modules](Linux_Module)
 * [Le système de fichier Linux](Linux_Filesystem)
