@@ -1,6 +1,6 @@
 # etc
 
-Le répertoire /etc contient la majorité des fichiers et sous-répertoires de configuration du
+Le répertoire /etc (**Editable Text Configuration**) contient la majorité des fichiers et sous-répertoires de configuration du
 système. Ce répertoire ne doit pas contenir de fichiers exécutables. Les sous-répertoires
 sont classés en fonction du type de configuration associé, par exemple :
 
