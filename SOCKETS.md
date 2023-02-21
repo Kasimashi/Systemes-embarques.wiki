@@ -390,6 +390,22 @@ Le tableau suivant répertorie les options de socket et de socket de couche IP p
 
 ![image](https://user-images.githubusercontent.com/62567511/218704970-49307627-ca4b-4afe-bd8c-b4f0fdc00d9e.png)
 
+### L'API ioctl
+
+Abréviation de Input Output Controler : elle permet de modifier le comportement de périphériques comme les périphériques liés au socket
+
+```
+#include <sys/ioctl.h>
+ioctl( int s, int cmd, int *arg )
+```
+
+En général, ioctl renvoie 0 s'il réussit, ou -1 s'il échoue. Certaines requêtes ioctl utilisent la valeur de retour comme paramètre de sortie, et renvoient une valeur positive si elles réussissent (et -1 pour les erreurs).
+
+Les  macros  et  constantes symboliques décrivant les requêtes ioctl() se trouvent dans le fichier <sys/ioctl.h>.
+
+
+
+
 ## Programmation socket TCP (Linux)
 
 L’échange entre un client et un serveur TCP peut être schématisé de la manière suivante:
