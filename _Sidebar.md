@@ -50,6 +50,8 @@
 * [Les modules](Linux_Module)
 * [Le système de fichier Linux](Linux_Filesystem)
   * [/boot](Linux_boot)
+  * [/sbin](Linux_sbin)
+  * [/bin](Linux_bin)
   * [/proc](Linux_proc)
   * [/dev](Linux_dev)
   * [/tmp](Linux_tmp)
