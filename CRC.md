@@ -1,5 +1,24 @@
 # CRC
 
+Le CRC est une méthode de détection des erreurs.
+Il est basé sur la division binaire.
+
+![image](https://user-images.githubusercontent.com/62567511/220855611-92a088cd-aecb-4157-a7a9-bdd4f811e78f.png)
+
+
+## Caractéristiques 
+
+Il est caractérisé par : 
+- Un polynôme générateur
+
+On écrit souvent ce polynôme avec un nombre binaire ou hexa : 
+Le nombre d'octet du polynôme correspond à la puissance du CRC, la valeur qu'il contient correspond aux puissances de $x$ dans ce dernier polynôme
+
+Exemple : Avec comme valeur de polynôme 0xC002 (CRC-16):
+0xC002 = 0b1100 0000 0000 0010 -> $x^{16} + x^{15} + x^2 + 1$
+
+Les polynômes les plus courant sont les suivants : 
+
 Polynomial Name | Polynomial | Use
 -- |:-- | --
 Custom | User defined | General
