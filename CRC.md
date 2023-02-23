@@ -38,7 +38,7 @@ CRC-8-SAE  | $x^8 + x^4 + x^3 + x^2 + 1  $  |  SAE J1850
 CRC-10  | $x^{10} + x^9 + x^5 + x^4 + x + 1 $  |  General
 CRC-12  | $x^{12} + x^{11} + x^3 + x^2 + x +1 $  |  Telecom System
 CRC-15-CAN  | $x^{15} + x^{14} + x^{10} + x^8 + x^7 + x^4 + x^3 +1 $  |  CAN
-CRC-16-CCITT  | $x^{16} + x^{15} + x^2 +1 $  |  XMODEM, X.25, V.41, Bluetooth, PPP, IrDA, CRC-CCITT
+CRC-16-CCITT  | $x^{16} + x^{12} + x^5 +1 $  |  XMODEM, X.25, V.41, Bluetooth, PPP, IrDA, CRC-CCITT
 CRC-16  | $x^{16} + x^{15} + x^2 +1 $  |  USB
 CRC-24-Radix64  | $x^{24} + x^{23} + x^{18} + x^{17} + x^{14} + x^{11} + x^{10} + x^7 + x^6 + x^5 + x^4 +x^3 + x +1 $  |  General
 CRC-32-IEEE802.3  | $x^{32} + x^{26} + x^{23} + x^{22} + x^{16} + x^{12} + x^{11}  + x^{10} + x^8 + x^7 + x^5 + x^4 +x^3 + x^2 x +1 $  |  Ethernet, MPEG2
