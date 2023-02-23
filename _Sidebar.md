@@ -130,6 +130,7 @@
 **Autre**
 * [Reverse Proxy](Reverse_Proxy)
 * [Hashage MD5,SHA1,SHA256,SHA512](Hashage)
+  * [CRC](CRC)
 * [La signature électronique](Signature)
 * [Certificat](Certificats)
 * [Diffie–Hellman(DH) / Echange des clefs](Diffie–Hellman)
