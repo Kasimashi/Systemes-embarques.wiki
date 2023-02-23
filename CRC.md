@@ -5,6 +5,8 @@ Il est basé sur la division binaire.
 
 ![image](https://user-images.githubusercontent.com/62567511/220855611-92a088cd-aecb-4157-a7a9-bdd4f811e78f.png)
 
+![image](https://upload.wikimedia.org/wikipedia/commons/0/02/CRC8-gen.gif)
+
 
 ## Caractéristiques 
 
