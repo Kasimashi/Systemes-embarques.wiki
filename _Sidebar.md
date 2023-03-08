@@ -10,6 +10,7 @@
 
 * [Fabriquer son PCB](MAKE_PCB)
 * [Les mémoires](MEMORY)
+* [Connecteur PCI](PCI_CONNECTOR)
 
 **Programmation et Debug**
 * [Programmation et Debug](PROGRAMMATION_AND_DEBUG)
