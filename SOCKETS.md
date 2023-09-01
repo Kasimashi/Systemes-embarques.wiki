@@ -390,6 +390,46 @@ Le tableau suivant répertorie les options de socket et de socket de couche IP p
 
 ![image](https://user-images.githubusercontent.com/62567511/218704970-49307627-ca4b-4afe-bd8c-b4f0fdc00d9e.png)
 
+
+#### Les options de sockets
+
+##### SO_REUSEADDR
+Si SO_REUSEADDR est activé sur un socket avant de le lier, le socket peut être lié avec succès à moins qu'il n'y ait un conflit avec un autre socket lié exactement à la même combinaison d'adresse source et de port. Maintenant, vous vous demandez peut-être en quoi est-ce différent d’avant ? Le mot-clé est « exactement ». SO_REUSEADDR modifie principalement la façon dont les adresses génériques (« n'importe quelle adresse IP ») sont traitées lors de la recherche de conflits.
+
+Sans SO_REUSEADDR, la liaison socketA puis 0.0.0.0:21la liaison socketB échoueront 192.168.0.1:21(avec l'erreur EADDRINUSE), puisque 0.0.0.0 signifie "n'importe quelle adresse IP locale", donc toutes les adresses IP locales sont considérées comme utilisées par ce socket et cela inclut 192.168.0.1également. Cela SO_REUSEADDR réussira, car 0.0.0.0et ne 192.168.0.1sont pas exactement la même adresse, l'un est un caractère générique pour toutes les adresses locales et l'autre est une adresse locale très spécifique. Notez que l'affirmation ci-dessus est vraie quel que soit l'ordre dans lequel socketA elles socketB sont liées ; sans SO_REUSEADDR elle, elle échouera toujours, avec SO_REUSEADDR elle, elle réussira toujours.
+
+Pour vous donner un meilleur aperçu, faisons ici un tableau et listons toutes les combinaisons possibles :
+```
+SO_REUSEADDR socketA socketB Résultat
+-------------------------------------------------- -------------------
+  ON/OFF 192.168.0.1:21 192.168.0.1:21 Erreur (EADDRINUSE)
+  MARCHE/ARRÊT 192.168.0.1:21 10.0.0.1:21 OK
+  MARCHE/ARRÊT 10.0.0.1:21 192.168.0.1:21 OK
+   DÉSACTIVÉ 0.0.0.0:21 192.168.1.0:21 Erreur (EADDRINUSE)
+   DÉSACTIVÉ 192.168.1.0:21 0.0.0.0:21 Erreur (EADDRINUSE)
+   ACTIVÉ 0.0.0.0:21 192.168.1.0:21 OK
+   ACTIVÉ 192.168.1.0:21 0.0.0.0:21 OK
+  ON/OFF 0.0.0.0:21 0.0.0.0:21 Erreur (EADDRINUSE)
+```
+
+Le tableau ci-dessus suppose qu'il socketA a déjà été lié avec succès à l'adresse donnée pour socketA, puis socketB qu'il est créé, qu'il est SO_REUSEADDR défini ou non, et enfin qu'il est lié à l'adresse donnée pour socketB. Result est le résultat de l'opération de liaison pour socketB. Si la première colonne indique ON/OFF, la valeur de SO_REUSEADDR n'a aucun rapport avec le résultat.
+
+D'accord, SO_REUSEADDR cela a un effet sur les adresses génériques, bon à savoir. Mais ce n’est pas le seul effet qu’elle produit. Il existe un autre effet bien connu qui est également la raison pour laquelle la plupart des gens utilisent SO_REUSEADDR en premier lieu des programmes serveur. Pour l’autre utilisation importante de cette option, nous devons examiner de plus près le fonctionnement du protocole TCP.
+
+Si un socket TCP est fermé, une négociation à trois est normalement effectuée ; la séquence s'appelle [FIN-ACK](https://stackoverflow.com/a/71975993/15809). Le problème ici est que le dernier ACK de cette séquence peut être arrivé de l'autre côté ou ne pas être arrivé et seulement si c'est le cas, l'autre côté considère également le socket comme étant complètement fermé. Pour empêcher la réutilisation d'une combinaison adresse + port, qui peut encore être considérée comme ouverte par un homologue distant, le système ne considérera pas immédiatement un socket comme mort après l'envoi du dernier, mais placera plutôt le ACK socket dans un état communément appelé TIME_WAIT. Il peut rester dans cet état pendant quelques minutes (paramètre dépendant du système). Sur la plupart des systèmes, vous pouvez contourner cet état en activant la attente et en définissant un temps d'attente de zéro1, mais il n'y a aucune garantie que cela soit toujours possible, que le système honorera toujours cette demande, et même si le système l'honore, cela provoque le socket à fermer par une réinitialisation ( [RST](https://accedian.com/wp-content/uploads/2018/09/standard_tcp_rst-1.png)), ce qui n'est pas toujours une bonne idée. Pour en savoir plus sur le temps d'attente, jetez un œil à [ma réponse sur ce sujet](https://stackoverflow.com/a/71975993/15809) .
+
+La question est, comment le système traite-t-il une socket dans l'état TIME_WAIT? Si SO_REUSEADDR n'est pas défini, une socket dans l'état TIME_WAIT est considérée comme toujours liée à l'adresse et au port source et toute tentative de liaison d'une nouvelle socket à la même adresse et au même port échouera jusqu'à ce que la socket soit réellement fermée. Ne vous attendez donc pas à pouvoir relier l’adresse source d’un socket immédiatement après sa fermeture. Dans la plupart des cas, cela échouera. Cependant, si SO_REUSEADDR est défini pour le socket que vous essayez de lier, un autre socket lié à la même adresse et au même port dans l'état TIME_WAIT est simplement ignoré, après tout, il est déjà "à moitié mort", et votre socket peut se lier exactement à la même adresse sans aucun problème. Dans ce cas, le fait que l’autre socket ait exactement la même adresse et le même port ne joue aucun rôle. Notez que lier un socket exactement à la même adresse et au même port qu'un socket en train de mourir TIME_WAIT peut avoir des effets secondaires inattendus et généralement indésirables dans le cas où l'autre socket est toujours "au travail", mais cela dépasse le cadre de cette réponse et heureusement, ces effets secondaires sont plutôt rares en pratique.
+
+Il y a une dernière chose que vous devriez savoir SO_REUSEADDR. Tout ce qui est écrit ci-dessus fonctionnera tant que la socket à laquelle vous souhaitez vous lier a la réutilisation des adresses activée. Il n'est pas nécessaire que l'autre socket, celle qui est déjà liée ou qui est dans un TIME_WAIT état, ait également cet indicateur défini lorsqu'elle a été liée. Le code qui décide si la liaison réussira ou échouera inspecte uniquement l' SO_REUSEADDR indicateur du socket entré dans l' bind()appel, pour toutes les autres sockets inspectées, cet indicateur n'est même pas examiné.
+
+#### SO_REUSEPORT
+
+SO_REUSEPORT c'est ce à quoi la plupart des gens s'attendraient SO_REUSEADDR. Fondamentalement, SO_REUSEPORT cela vous permet de lier un nombre arbitraire de sockets exactement à la même adresse source et au même port, à condition que toutes les sockets liées précédemment aient également été SO_REUSEPORT définies avant d'être liées. Si la première socket liée à une adresse et à un port n'est pas SO_REUSEPORT définie, aucune autre socket ne peut être liée exactement à la même adresse et au même port, que cette autre socket soit définie SO_REUSEPORT ou non, jusqu'à ce que la première socket libère à nouveau sa liaison. Contrairement au cas où SO_REUSEADDR la gestion du code SO_REUSEPORT vérifiera non seulement que le socket actuellement lié est SO_REUSEPORT défini, mais également que le socket avec une adresse et un port en conflit était SO_REUSEPORT défini lorsqu'il a été lié.
+
+SO_REUSEPORT n'implique pas SO_REUSEADDR. Cela signifie que si un socket n'était pas SO_REUSEPORT défini lorsqu'il a été lié et qu'un autre socket a été SO_REUSEPORT défini lorsqu'il est lié exactement à la même adresse et au même port, la liaison échoue, ce qui est attendu, mais elle échoue également si l'autre socket est déjà en train de mourir et est en TIME_WAIT état. Pour pouvoir lier un socket aux mêmes adresses et au même port qu'un autre socket dans TIME_WAIT l'état, il faut soit SO_REUSEADDR qu'il soit défini sur ce socket, soit SO_REUSEPORT qu'il doit avoir été défini sur les deux sockets avant de les lier. Bien sûr, il est permis de définir les deux, SO_REUSEPORT et SO_REUSEADDR, sur un socket.
+
+Il n'y a pas grand chose à dire à SO_REUSEPORT ce sujet, à part qu'il a été ajouté plus tard que SO_REUSEADDR, c'est pourquoi vous ne le trouverez pas dans de nombreuses implémentations de sockets d'autres systèmes, qui ont "forké" le code BSD avant que cette option ne soit ajoutée, et qu'il n'y avait pas moyen de lier deux sockets exactement à la même adresse de socket dans BSD avant cette option.
+
 ### L'API ioctl
 
 Abréviation de Input Output Controler : elle permet de modifier le comportement de périphériques comme les périphériques liés au socket
