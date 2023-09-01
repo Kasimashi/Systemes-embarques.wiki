@@ -2,7 +2,7 @@
 
 Il y a quelques notions de base que vous devez connaître. Une connexion TCP/UDP est identifiée par un tuple de cinq valeurs :
 
-{<protocol>, <src addr>, <src port>, <dest addr>, <dest port>}
+`{<protocol>, <src addr>, <src port>, <dest addr>, <dest port>}`
 
 Toute combinaison unique de ces valeurs identifie une connexion. Par conséquent, deux connexions ne peuvent pas avoir les mêmes cinq valeurs, sinon le système ne serait plus en mesure de distinguer ces connexions.
 
