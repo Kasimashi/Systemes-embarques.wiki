@@ -1,4 +1,11 @@
 # L’interface socket
+
+Il y a quelques notions de base que vous devez connaître. Une connexion TCP/UDP est identifiée par un tuple de cinq valeurs :
+
+{<protocol>, <src addr>, <src port>, <dest addr>, <dest port>}
+
+Toute combinaison unique de ces valeurs identifie une connexion. Par conséquent, deux connexions ne peuvent pas avoir les mêmes cinq valeurs, sinon le système ne serait plus en mesure de distinguer ces connexions.
+
 ## Définition
 
 « La notion de socket a été introduite dans les distributions de Berkeley (un fameux système de type UNIX, dont beaucoup de distributions actuelles utilisent des morceaux de code), c’est la raison pour laquelle on parle parfois de sockets BSD (Berkeley Software Distribution). Il s’agit d’un modèle permettant la communication inter processus (IPC- Inter Process Communication) afin de permettre à divers processus de communiquer aussi bien sur une même machine qu’à travers un réseau TCP/IP. »
