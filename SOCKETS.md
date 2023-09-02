@@ -437,6 +437,34 @@ SO_REUSEPORT n'implique pas SO_REUSEADDR. Cela signifie que si un socket n'étai
 
 Il n'y a pas grand chose à dire à SO_REUSEPORT ce sujet, à part qu'il a été ajouté plus tard que SO_REUSEADDR, c'est pourquoi vous ne le trouverez pas dans de nombreuses implémentations de sockets d'autres systèmes, qui ont "forké" le code BSD avant que cette option ne soit ajoutée, et qu'il n'y avait pas moyen de lier deux sockets exactement à la même adresse de socket dans BSD avant cette option.
 
+##### SO_LINGER
+Une autre option de socket couramment appliquée est l’option SO_LINGER. Cette option diffère de l'option SO_REUSEADDR dans la mesure où la structure de données utilisée n'est pas un simple type de données int. Le but de l'option SO_LINGER est de contrôler la façon dont le socket est arrêté lorsque la fonction close(2) est appelée. Cette option s'applique uniquement aux protocoles orientés connexion tels que TCP.
+
+Le comportement par défaut du noyau est de permettre à la fonction close(2) de revenir immédiatement à l'appelant. Toutes les données TCP/IP non envoyées seront transmises et livrées si possible, mais aucune garantie n'est donnée. Étant donné que l'appel close(2) renvoie immédiatement le contrôle à l'appelant, l'application n'a aucun moyen de savoir si le dernier bit de données a réellement été transmis.
+
+L'option SO_LINGER peut être activée sur le socket, pour que l'application se bloque lors de l'appel close(2) jusqu'à ce que toutes les données finales soient transmises à l'extrémité distante. De plus, cela garantit le
+l'appelant que les deux extrémités ont reconnu un arrêt normal du socket. A défaut, le délai d'attente de l'option indiqué se produit et une erreur est renvoyée à l'application appelante.
+
+Les modes de fonctionnement de SO_LINGER sont contrôlés par la structure linger :
+```
+struct  linger
+{
+    int l_onoff;        /* option on/off */
+    int l_linger;       /* linger time */
+};
+```
+
+Le membre l_onoff agit comme une valeur booléenne, où une valeur différente de zéro indique VRAI et zéro indique FAUX. Les trois variantes de cette option sont précisées comme suit :
+- La définition de l_onoff sur FALSE entraîne l'ignorance du membre l_linger et le comportement de fermeture par défaut (2) implicite. Autrement dit, l'appel close(2) reviendra immédiatement à l'appelant et toutes les données en attente seront transmises si possible. 
+- La définition de l_onoff sur TRUE rend la valeur du membre l_linger significative. Lorsque l_linger est différent de zéro, cela représente le temps en secondes pendant lequel le délai d'attente doit être appliqué au moment de close(2) (l'appel close(2) "s'attardera"). Si les données en attente et la fermeture réussie se produisent avant l'expiration du délai, un retour réussi a lieu. Sinon, un retour d'erreur se produit et errno est défini sur la valeur de EWOULDBLOCK. 
+- Définir l_onoff sur TRUE et définir l_linger sur zéro entraîne l'abandon de la connexion et toutes les données en attente sont immédiatement supprimées à la fermeture (2).
+
+Vous avez probablement intérêt à écrire vos applications de manière à ce que l'option SO_LINGER soit activée et qu'un délai d'attente raisonnable soit fourni. Ensuite, la valeur de retour de close(2) peut être testée pour voir si la connexion a été mutuellement fermée avec succès. Si une erreur est renvoyée, cela indique à votre application qu'il est probable que l'application distante n'a pas pu recevoir toutes les données que vous avez envoyées. Alternativement, cela peut simplement signifier que des problèmes sont survenus lorsque la connexion a été fermée (après que les données ont été reçues avec succès par l'homologue).
+
+Vous devez cependant être conscient que s'attarder sur certaines conceptions de serveurs créera de nouveaux problèmes. Lorsque l'option SO_LINGER est configurée pour s'attarder lors de close(2), cela empêchera les autres clients d'être servis pendant que l'exécution de votre serveur s'attarde dans l'appel de fonction close(2). Ce problème existe si vous servez plusieurs clients au sein d'un même processus (généralement un serveur qui utilise select(2) ou poll(2)). Utiliser le comportement par défaut pourrait être plus approprié car il permettra à close(2) de revenir immédiatement. Toutes les données écrites en attente seront toujours fournies par le noyau, s'il en est capable.
+
+Enfin, l'utilisation du comportement d'abandon (mode numéro 3 répertorié précédemment) est appropriée si l'application ou le serveur sait que la connexion doit être interrompue. Cela peut être appliqué lorsque le serveur a déterminé qu'une personne sans privilège d'accès tente d'accéder. Le client dans cette situation ne mérite aucun soin particulier et donc un minimum de frais généraux est dépensé pour éliminer le coupable.
+
 ### L'API ioctl
 
 Abréviation de Input Output Controler : elle permet de modifier le comportement de périphériques comme les périphériques liés au socket
