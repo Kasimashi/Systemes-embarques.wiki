@@ -400,6 +400,65 @@ Le tableau suivant répertorie les options de socket et de socket de couche IP p
 
 #### Les options de sockets
 
+level | optname | get | set | Description | Flag | Datatype
+-- | -- | -- | -- | -- | -- | --
+SOL_SOCKET | SO_BROADCAST | x | x | Permit sending of broadcast datagrams | x | int
+  | SO_DEBUG | x | x | Enable debug tracing | x | int
+  | SO_DONTROUTE | x | x | Bypass routing table lookup | x | int
+  | SO_ERROR | x |   | Get pending error and clear |   | int
+  | SO_KEEPALIVE | x | x | Periodically test if connection still alive | x | int
+  | SO_LINGER | x | x | Linger on close if data to send |   | linger{}
+  | SO_OOBINLINE | x | x | Leave received out-of-band data inline | x | int
+  | SO_RCVBUF | x | x | Receive buffer size |   | int
+  | SO_SNDBUF | x | x | Send buffer size |   | int
+  | SO_RCVLOWAT | x | x | Receive buffer low-water mark |   | int
+  | SO_SNDLOWAT | x | x | Send buffer low-water mark |   | int
+  | SO_RCVTIMEO | x | x | Receive timeout |   | timeval{}
+  | SO_SNDTIMEO | x | x | Send timeout |   | timeval{}
+  | SO_REUSEADDR | x | x | Allow local address reuse | x | int
+  | SO_REUSEPORT | x | x | Allow local port reuse | x | int
+  | SO_TYPE | x |   | Get socket type |   | int
+  | SO_USELOOPBACK | x | x | Routing socket gets copy of what it sends | x | int
+IPPROTO_IP | IP_HDRINCL | x | x | IP header included with data | x | int
+  | IP_OPTIONS | x | x | IP header options |   | (see text)
+  | IP_RECVDSTADDR | x | x | Return destination IP address | x | int
+  | IP_RECVIF | x | x | Return destination IP address | x | int
+  | IP_TOS | x | x | Type-of-service and precedence |   | int
+  | IP_TTL | x | x | TTL |   | int
+  | IP_MULTICAST_IF | x | x | Specify outgoing interface |   | in_addr{}
+  | IP_MULTICAST_TTL | x | x | Specify outgoing TTL |   | u_char
+  | IP_MULTICAST_LOOP | x | x | Specify loopback |   | u_char
+  | IP_{ADD,DROP}_MEMBERSHIP |   | x | Join or leave multicast group |   | ip_mreq{}
+  | IP_{BLOCK,UNBLOCK}_SOURCE |   | x | Block or unblock multicast source |   | ip_mreq_source{}
+  | IP_{ADD,DROP}_SOURCE_MEMBERSHIP |   | x | Join or leave source-specific multicast |   | ip_mreq_source{}
+IPPROTO_ICMPV6 | ICMP6_FILTER | x | x | Specify ICMPv6 message types to pass |   | icmp6_filter{}
+IPPROTO_IPV6 | IPV6_CHECKSUM | x | x | Offset of checksum field for raw sockets |   | int
+  | IPV6_DONTFRAG | x | x | Drop instead of fragment large packets | x | int
+  | IPV6_NEXTHOP | x | x | Specify next-hop address |   | sockaddr_in6{}
+  | IPV6_PATHMTU | x |   | Retrieve current path MTU |   | ip6_mtuinfo{}
+  | IPV6_RECVDSTOPTS | x |   | Receive destination options | x | int
+  | IPV6_RECVHOPLIMIT | x | x | Receive unicast hop limit | x | int
+  | IPV6_RECVHOPOPTS | x | x | Receive hop-by-hop options | x | int
+  | IPV6_RECVPATHMTU | x | x | Receive path MTU | x | int
+  | IPV6_RECVPKTINFO | x | x | Receive packet information | x | int
+  | IPV6_RECVRTHDR | x | x | Receive source route | x | int
+  | IPV6_RECVTCLASS | x | x | Receive traffic class | x | int
+  | IPV6_UNICAT_HOPS | x | x | Default unicast hop limit |   | int
+  | IPV6_USE_MIN_MTU | x | x | Use minimum MTU | x | int
+  | IPV6_V6ONLY | x | x | Disable v4 compatibility | x | int
+  | IPV6_XXX | x | x | Sticky ancillary data |   | (see text)
+  | IPV6_MULTICAST_IF | x | x | Specify outgoing interface |   | u_int
+  | IPV6_MULTICAST_HOPS | x | x | Specify outgoing hop limit |   | int
+  | IPV6_MULTICAST_LOOP | x | x | Specify loopback | x | u_int
+  | IPV6_JOIN_GROUP |   | x | Join multicast group |   | ipv6_mreq{}
+  | IPV6_LEAVE_GROUP |   | x | Leave multicast group |   | ipv6_mreq{}
+IPPROTO_IP or IPPROTO_IPV6 | MCAST_JOIN_GROUP |   | x | Join multicast group |   | group_req{}
+  | MCAST_LEAVE_GROUP |   | x | Leave multicast group |   | group_source_req{}
+  | MCAST_BLOCK_SOURCE |   | x | Block multicast source |   | group_source_req{}
+  | MCAST_UNBLOCK_SOURCE |   | x | Unblock multicast source |   | group_source_req{}
+  | MCAST_JOIN_SOURCE_GROUP |   | x | Join source-specific multicast |   | group_source_req{}
+  | MCAST_LEAVE_SOURCE_GROUP |   | x | Leave source-specific multicast |   | group_source_req{}
+
 ##### SO_REUSEADDR
 Si SO_REUSEADDR est activé sur un socket avant de le lier, le socket peut être lié avec succès à moins qu'il n'y ait un conflit avec un autre socket lié exactement à la même combinaison d'adresse source et de port. Maintenant, vous vous demandez peut-être en quoi est-ce différent d’avant ? Le mot-clé est « exactement ». SO_REUSEADDR modifie principalement la façon dont les adresses génériques (« n'importe quelle adresse IP ») sont traitées lors de la recherche de conflits.
 
