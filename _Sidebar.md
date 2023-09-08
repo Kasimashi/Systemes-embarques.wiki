@@ -152,5 +152,5 @@
 * [Glossaire](GLOSSAIRE)
 * [Foire aux questions](FAQ)
 * [Références](REFERENCES)
-
+* [Git](GIT)
 
