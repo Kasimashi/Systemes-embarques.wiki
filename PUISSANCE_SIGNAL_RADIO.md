@@ -123,14 +123,12 @@ Par exemple, si le point d’accès est configuré pour émettre à 100 mW est q
 Il faut garder à l’esprit que le dBm est une unité de puissance et que le dB est une unité de changement qui peut être appliquée à dBm. Si on part d’un signal de +10 dBm et que l’on applique une augmentation de 3 dB, on ajoute ces deux nombres pour obtenir un signal de + 13 dBm.
 
 
-3 | + | dBm | mW | x | 2
--- | -- | -- | -- | -- | --
-
-
-+ | 3 | 3 | 2 | x | 2
-+ | 3 | 6 | 4 | x | 2
-+ | 10 | 16 | 40 | x | 10
-+ | 10 | 26 | 400 | x | 10
-– | 3 | 23 | 200 | ÷ | 2
-– | 3 | 20 | 100 | ÷ | 2
+| 3 | + | dBm | mW | x | 2 |
+| -- | -- | -- | -- | -- | -- |
+| + | 3 | 3 | 2 | x | 2 |
+| + | 3 | 6 | 4 | x | 2 |
+| + | 10 | 16 | 40 | x | 10 |
+| + | 10 | 26 | 400 | x | 10 |
+| – | 3 | 23 | 200 | ÷ | 2 |
+| – | 3 | 20 | 100 | ÷ | 2 |
 
