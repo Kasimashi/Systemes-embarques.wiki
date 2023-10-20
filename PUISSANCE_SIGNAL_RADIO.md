@@ -55,7 +55,9 @@ L’antenne dipôle « Half -wave » est un type d’antenne classique utilisée
 Si la puissance en entrée d’une antenne est de 100 mW et que la puissance à la sortie est de 200 mW, le gain de l’antenne est de 3 décibel istrope (dBi). Le gain de certaines antennes peut être mesuré en décibel dipôle (dBd) ou gain en décibel par rapport à une antenne dipôle. Une antenne dipôle est omnidirectionnelle. L’unité dBd est est une mesure relative et non une mesure de puissante. Une antenne dipôle standard a une valeur dBi de 2,14. Si une antenne a une valeur de 3 dBd, cela signifie qu’elle est 3 dB supérieure a une antenne dipôle. Dans la mesure où une antenne dipôle a une valeur de 2,24 dBi, il suffit d’ajouter 3 à 2,14 pour déterminer que cette antenne est équivalente à une antenne de 5,14 dBi.
 
 $0dBd=2,14dBi$
+
 $dBi=dBd+2,14$
+
 $dBd=dBi−2,14$
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/a1a61ed5-41f7-4909-ba49-1dce6d487bd3)
