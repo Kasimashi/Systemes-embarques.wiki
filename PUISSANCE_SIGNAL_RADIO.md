@@ -59,3 +59,76 @@ $dBi=dBd+2,14$
 $dBd=dBi−2,14$
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/a1a61ed5-41f7-4909-ba49-1dce6d487bd3)
+
+### Le DECIBEL MILLIWATT
+
+La mesure de l’énergie RF en mW n’est pas toujours adéquate pour travailler avec des petites valeurs. Le dBm (« db »-milliwatts) est la comparaison du niveau de puissance comparé à un milliwatt (0 dBm = 1 mW et +20 dBm = 100 mW). Du fait que le dBm est une mesure relative (dB) qui est comparée à une valeur absolue connue (1 mW), c’est une mesure absolue et logarithmique de puissance du signal. Étant donné que dans le monde du Wi-Fi, les valeurs de puissance manipulées sont très faibles (< 1 mW), les valeurs en milliwatts sont converties en logarithme de base 10. Comme les valeurs obtenues en logarithmes sont assez faibles, alors la convention multiplie cette valeur par 10 pour obtenir une unité appelée dBm.
+
+$P_{dBm} = 10 \times log(P_{mW})$
+et
+$P_{mW} = 10^{P_{dBm}/10}$
+
+dBm | mW | dBm | mW
+-- | -- | -- | --
+0 dBm | 1 mW | 0 dBm | 1 mW
+1 dBm | 1,25 mW | -1 dBm | 0,8 mW
+3 dBm | 2 mW | -3 dBm | 0,5 mW
+6 dBm | 4 mW | -6 dBm | 0,25 mW
+7 dBm | 5 mW | -7 dBm | 0,20 mW
+10 dBm | 10 mW | -10 dBm | 0,10 mW
+12 dBm | 16 mW | -12 dBm | 0,06 mW
+13 dBm | 20 mW | -13 dBm | 0,05 mW
+15 dBm | 32 mW | -15 dBm | 0,03 mW
+17 dBm | 50 mW | -17 dBm | 0,02 mW
+20 dBm | 100 mW | -20 dBm | 0,01 mW
+30 dBm | 1000 mW (1 W) | -30 dBm | 0,001 mW
+40 dBm | 10.000 mW (10 W) | -40 dBm | 0,0001 mW
+
+On observe, dans le tableau ci-dessus que :
+
+- 0 dBm équivaut à 1 mW
+- une augmentation de 3 dB correspond au doublement (2x) de la puissance
+- une augmentation de 6 dB équivaut au quadruplement (4x) de la puissance
+- une augmentation de 10 dB équivaut à multiplier la puissance par 10
+- une baisse de 3 dB implique une réduction de moitié ( $1/2 * x$) de la puissance
+- une baisse de 6 dB correspond à une réduction du quart ( $1/4 * x$) de la puissance
+- une baisse de 10 dB équivaut diviser la puissance par 10
+
+Augmentation | Coefficient | Réduction | Coefficient
+-- | -- | -- | --
+0 dB | 1 x | 0 dB | 1 x
+1 dB | 1,25 x | -1 dB | 0,8 x
+3 dB | 2 x | -3 dB | 0,5 x
+6 dB | 4 x | -6 dB | 0,25 x
+10 dB | 10 x | -10 dB | 0,10 x
+12 dB | 16 x | -12 dB | 0,06 x
+20 dB | 100 x | -20 dB | 0,01 x
+30 dB | 1.000 x | -30 dB | 0,001 x
+40 dB | 10.000 x | -40 dB | 0,0001 x
+
+## Astuce de calcul
+
+Il est possible de manipuler les mathématiques RF sans utiliser les logarithmes, afin de trouver des valeurs approchées. Nous connaissons déjà la règle des 6 dB, qui indique que pour doubler la distance utile, la puissance du signal doit être augmentée de 6 dB, ce qui revient à multiplier la puissance absolue émise par 4 (2 x 3 dB).
+
+La règle des 10 et des 3 comporte quatre composantes à retenir :
+
+- Pour chaque gain de 3 dB (relatif), on double la puissance absolue (mW)
+- Pour chaque perte de 3 dB (relatif), on divise par deux la puissance absolue (mW)
+- Pour chaque gain de 10 dB (relatif), on multiplie par 10 la puissance absolue (mW)
+- Pour chaque perte de 10 dB (relatif), on divise par 10 la puissance absolue (mW)
+Par exemple, si le point d’accès est configuré pour émettre à 100 mW est que l’antenne fournit un gain passif de 3 dBi, alors la quantité d’énergie diffusée par l’antenne (EIRP) est de 200 mW. Si le point d’accès est connecté à un câble qui introduit une perte de 3 dB, alors le niveau d’amplitude absolue à la sortie du câble est de 50 mW.
+
+Il faut garder à l’esprit que le dBm est une unité de puissance et que le dB est une unité de changement qui peut être appliquée à dBm. Si on part d’un signal de +10 dBm et que l’on applique une augmentation de 3 dB, on ajoute ces deux nombres pour obtenir un signal de + 13 dBm.
+
+
+3 | + | dBm | mW | x | 2
+-- | -- | -- | -- | -- | --
+
+
++ | 3 | 3 | 2 | x | 2
++ | 3 | 6 | 4 | x | 2
++ | 10 | 16 | 40 | x | 10
++ | 10 | 26 | 400 | x | 10
+– | 3 | 23 | 200 | ÷ | 2
+– | 3 | 20 | 100 | ÷ | 2
+
