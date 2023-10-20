@@ -13,7 +13,7 @@ Dans tout autre milieu, le signal subit un affaiblissement dû à
 - La diffraction
 - L'absorption
 
-## Absoption
+## Absorption
 
 Lorsqu'une onde radio rencontre un obstacle, une partie de son énergie est absorbée et transformée en énergie, une partie continue à se propager de façon atténuée et une partie peut éventuellement être réfléchie.
 
