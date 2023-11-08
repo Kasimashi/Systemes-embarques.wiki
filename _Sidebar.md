@@ -9,6 +9,7 @@
 *Le monde Hardware*
 
 * [Fabriquer son PCB](MAKE_PCB)
+* [Batterie et Alimentation)(BATTERY)
 * [Les mémoires](MEMORY)
 * [Connecteur PCI](PCI_CONNECTOR)
 * [Connecteur SATA](SATA_CONNECTOR)
