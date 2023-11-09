@@ -12,7 +12,13 @@ Exemple d'une Pile duracell ultra power : https://docs.rs-online.com/2a27/090076
 
 ### Arrêt d'un système électronique suite à décharge de sa batterie.
 
-???
+Exemple alimentation de la carte BRD4160A (équipé d'un EFR32MG1P132F256GM48) : D'après la datasheet : 
+
+![brd4160a supply voltage](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/204b39c1-d858-4b68-80f0-9b48074de5e0)
+
+#### Brown out reset
+
+Lorsqu'un microprocesseur subit une baisse de tension, il se produit une réduction à court terme de la tension d'alimentation inférieure à ce qui est nécessaire pour un fonctionnement fiable. Une astuce efficace pour fiabiliser un microcontrôleur après son démarrage est d'utiliser le BOR, une solution souvent choisie pour résoudre les problèmes d'alimentation. Il est courant que les microcontrôleurs disposent d'un circuit de protection qui mesure la tension d'alimentation et se réinitialise lorsqu'il détecte des niveaux de tension faibles.
 
 ### Mesure d’état de charge (SoC) par méthode OCV (Open Circuit Voltage ou Tension en circuit ouvert)
 
