@@ -10,6 +10,10 @@ Cette relation entre tension et SOC dépend directement de la technologie de bat
 
 Exemple d'une Pile duracell ultra power : https://docs.rs-online.com/2a27/0900766b814ef4c0.pdf
 
+### Arrêt d'un système électronique suite à décharge de sa batterie.
+
+???
+
 ### Mesure d’état de charge (SoC) par méthode OCV (Open Circuit Voltage ou Tension en circuit ouvert)
 
 En reprenant la figure ci dessus on remarque que les batteries Lithium-ion ont une courbe de décharge beaucoup plus « plate », celà signifie que pour une large plage de fonctionnement, la tension aux bornes de la batterie évolue très faiblement.
