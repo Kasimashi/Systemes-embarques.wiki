@@ -15,5 +15,6 @@ On utilise pour produire en grande quantité des plaques de silicium qui sont gr
 
 ### Mise en boitier (Packaging)
 
-![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/f3a89552-7235-4481-9db7-298f7ce4520c)
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/393e03d8-5019-436c-ac64-c613215dfb34)
+
 
