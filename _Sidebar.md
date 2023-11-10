@@ -8,6 +8,7 @@
 
 *Le monde Hardware*
 
+* [Puces de Silicium - Circuit intégré](Silicium)
 * [Fabriquer son PCB](MAKE_PCB)
 * [Batterie et Alimentation](BATTERY)
 * [Les mémoires](MEMORY)
