@@ -39,6 +39,7 @@
 * [Direct Memory Access](DMA)
 * [Le controle moteur](MOTOR_DRIVER)
 * [PWM](PWM)
+* [RTC](RTC)
 * [Les communcations séries](SERIAL_INTRO)
 - [L'UART](UART)
 - [Le SPI](SPI)
