@@ -27,12 +27,24 @@ Par conséquent, 1 broche correspond à 1 bit.
 
 ### GPIO Intput mode : Pull Up and Pull Down
 
+Quand un GPIO est utilisé en tant qu'entrée numérique, la broche peut avoir 3 états: état haut, état bas, et haute impédance (aussi appelée entrée flottante). Pull up et pull down sont utilisés pour assurer que la broche est un état valide 0 ou 1. Quand un système externe ne contrôle pas la pin.
 
+- Quand le logiciel configure un GPIO en pull up, la broche est connecté en interne à une résistance qui est connecté au VCC. La broche est dans un état haut (1) jusqu'à que un circuit externe mette l'entrée à bas.
+- Cela fonctionne de la même manière pour une pull down qui est connecté au GND.
 ![Pull-Up-Pull-Down](SOFTWARE/GPIO/Pull-up-and-Pull-down-Resistor.png)
+
+Quand une broche n'est ni à l'état haut, ni à l'état bas on dit que l'entrée est flottante : Le signal analogique ne représente ni un zero ni un un. La configuration peux se faire dynamiquement pendant l'exécution du programme.
+
+Remarque : pour limiter le courant dans les résistances de pull up et de pull down on met souvent de grosses résistances (> 10KOhm)
+
+ATTENTION : Quand un circuit externe veut piloter ces circuits, le fait de tirer à l'état bas ou l'état haut ces circuits prend du temps du à l'impédance des résistances.
+Il peut arriver que cela ne correspond pas à la fréquence voulu pour les communications rapide comme pour l'I2C.
+Pour changer rapidement un pin GPIO peux être utilisé extérieurement avec des plus petites résistances. 
+Les pull up ou des pull down de petites valeurs sont appelées **strong pull-up** ou **strong pull-down**.
 
 ### GPIO Input : Schmitt Trigger
 
-Habituellement chaques entrée d'un GPIO contiennent un trigger de Schmitt. Ce dernier utilise un comparateur pour convertir un signal soit bruité pour obtenir une sortie plus clean.
+Habituellement chaque entrée d'un GPIO contiennent un trigger de Schmitt. Ce dernier utilise un comparateur pour convertir un signal soit bruité pour obtenir une sortie plus clean.
 
 Le trigger de Schmitt utilise deux valeurs de seuil et évite ainsi les effets indésirables d'un simple comparateur.
 ![Schmitt](SOFTWARE/GPIO/Schmitt-Trigger.png)
