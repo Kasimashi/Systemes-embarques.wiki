@@ -149,6 +149,9 @@ Par exemple sur le STM32L4 l'adresse mémoire 0x0000004 est un alias à la mémo
 Quand le processeur traite une interruption, ce dernier gère automatique la stack et le unstack.
 - Interrupt Stacking : Avant d'executer une interruption, on rajoute automatiquement sur la stack la valeurs de 8 registres pour préserver l'état précédent du processeur. Dans ces 8 registres on trouve : (R0,R1,R2 et R3) et 4 autres registres qui sont R12,LR,PSR et le PC.
 (Au passage le PC est modifiée avec l'addresse de l'ISR à effectuer)
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/0894a38f-7bda-4735-8dc8-2e409a686b8a)
+
 - Interrupt UnStacking : Quand l'interruption est terminée, la phase de unstack se fait automatiquement, cette dernier remet les valeurs des 8 registres dans l'état initial.
 Cela permet de retrouver l'environnement tel qu'il était avant l'ISR. En même temps le processeur nettoie les bits qu'ils avait activé dans le NVIC status register.
 
