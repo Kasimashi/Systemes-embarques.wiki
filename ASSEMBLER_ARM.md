@@ -7,7 +7,7 @@ Pour décoder le code il suffit de se référencer au manuel de ARM :
 
 https://developer.arm.com/documentation/ddi0406/c/Application-Level-Architecture/ARM-Instruction-Set-Encoding/ARM-instruction-set-encoding?lang=en
 
-Pour comprendre on peux essayer d'encoder l'instruction `ORRS r3, r1, r0, LSL #2' : le résultat donne 0xEA510380
+Pour comprendre on peux essayer d'encoder l'instruction `ORRS r3, r1, r0, LSL #2` : le résultat donne 0xEA510380
 
 ## Assembly directive 
 
