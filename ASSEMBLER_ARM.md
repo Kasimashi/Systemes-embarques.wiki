@@ -1,6 +1,13 @@
 # Le Language Assembleur (ARM)
 
-ARM Instruction set encoding/decoding : https://developer.arm.com/documentation/ddi0406/c/Application-Level-Architecture/ARM-Instruction-Set-Encoding/ARM-instruction-set-encoding?lang=en
+## ARM Instruction set encoding/decoding
+
+Le code est encodé suivant deux références : ARM Instruction & Thumb.
+Pour décoder le code il suffit de se référencer au manuel de ARM : 
+
+https://developer.arm.com/documentation/ddi0406/c/Application-Level-Architecture/ARM-Instruction-Set-Encoding/ARM-instruction-set-encoding?lang=en
+
+Pour comprendre on peux essayer d'encoder l'instruction `ORRS r3, r1, r0, LSL #2' : le résultat donne 0xEA510380
 
 ## Assembly directive 
 
