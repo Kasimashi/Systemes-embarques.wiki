@@ -151,6 +151,7 @@ Quand le processeur traite une interruption, ce dernier gère automatique la sta
 (Au passage le PC est modifiée avec l'addresse de l'ISR à effectuer)
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/0894a38f-7bda-4735-8dc8-2e409a686b8a)
+Ref : https://community.silabs.com/s/article/debug-a-hardfault?language=en_US
 
 - Interrupt UnStacking : Quand l'interruption est terminée, la phase de unstack se fait automatiquement, cette dernier remet les valeurs des 8 registres dans l'état initial.
 Cela permet de retrouver l'environnement tel qu'il était avant l'ISR. En même temps le processeur nettoie les bits qu'ils avait activé dans le NVIC status register.
