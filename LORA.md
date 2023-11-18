@@ -22,6 +22,14 @@ Il faut respecter les paramètres LoRa dans le tranceiver et le receiver à savo
 
 Cependant il faut respecter le 1% de Duty Cycle. (Si on transmet pendant 1s on ne doit plus transmettre pendant 99s).
 
+### La modulation LoRA
+
+Le procédé de modulation est emprunté à la technologie RADAR, et consiste à élaborer, pendant la durée de transmission de chaque symbole, une onde sinusoïdale su(t) présentant, autour d’une fréquence porteuse fc, une variation linéaire de fréquence. Cette onde sinusoïdale dont la fréquence varie linéairement en fonction du temps est appelée CHIRP (Compressed High Intensity Radar Pulse). On distingue les Upchirps, pour lesquels la fréquence croit linéairement au cours du temps, des Downchirps pour lesquels la fréquence décroit linéairement
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/34ed2c02-a426-40ed-9fa4-5bcfa194780e)
+
+
+
 ## Paserelle / Gateway LoRaWAN
 
 ![image](https://user-images.githubusercontent.com/62567511/219869924-4237d6c9-2603-44be-b192-3780bdb7832c.png)
