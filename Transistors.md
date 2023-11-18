@@ -1,14 +1,21 @@
 # Les Transistors
 
+## Leurs symboles
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/702e4bc9-ae30-4489-a5ac-37c07d0944d5)
+
+
 ## Transistor NMOS & PMOS (Bipolaire)
 
 Un transistor fonctionne comme tuyau (canal) qui laisse ou pas passer le courant suivant le courant qui arrive au niveau de la grille.
 Si le courant est nul sur la base le transistor ne laisse pas passer le courant entre la source et le drain.
 Plus le courant augmente plus les électrons pourront circuler entre la source et le drain : le courant passe.
 
-- Le transistor NMOS
+On peux aussi parler de collecteur,base et émetteur pour désigner la source, la grille, et le drain.
 
-- Le transistor PMOS 
+- Le transistor NMOS (NPN)
+
+- Le transistor PMOS (PNP)
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/7787449b-73ba-46e4-8719-e4fe37eaf5fe)
 
