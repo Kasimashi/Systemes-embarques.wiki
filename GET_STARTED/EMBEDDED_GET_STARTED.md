@@ -2,6 +2,10 @@
 
 Un système embarqué est un ensemble électronique et/ou informatique intégré comme composant d'un environnement plus important.
 
+On distingue plusieurs types de circuit qui peuvent être analogique ou numérique (donc souvent programmable) 
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/006fd665-3e5e-4ddf-ab1d-34b31153375a)
+
 C'est un système **électronique** et **informatique**, souvent **temps réel**, spécialisé dans une tâche ou plusieurs tâches bien précise.
 
 Un système embarqué englobe la combinaison **logicielle et matérielle** avec des capacités fixes ou plus souvent programmables.
