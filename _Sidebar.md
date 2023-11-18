@@ -9,6 +9,7 @@
 *Le monde Hardware*
 
 * [Puces de Silicium - Circuit intégré](Silicium)
+* [Les Transistors](Transistors)
 * [Fabriquer son PCB](MAKE_PCB)
 * [Batterie et Alimentation](BATTERY)
 * [Les mémoires](MEMORY)
