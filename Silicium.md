@@ -2,6 +2,17 @@
 
 ## Conception des puces de silicium
 
+Il s'agit d'un processus industriel très long et très complexe cependant tentons de décortiquer tout cela : 
+
+- La fabrication de ces puces nécessite des précautions à prendre en ce qui s'agit de la poussière. Qui peuvent altérer les puces. Donc les concepteurs doivent être équipés et une pièce ventilée qui permet de réduire le nombre de particule dans la pièce. 
+
+Tout commence par la conception sur ordinateur d'un circuit intégré à base de multitudes de transistor, qui peuvent aujourd'hui être plusieurs milliards.
+Ces circuits passent une série de tests avant de passer à l'étape de fabrication qui représente de nombreuses étapes.
+Cependant la base du circuit intégré repose dans la matière appelée silicium qui se trouve naturellement dans le sable. Celui-ci va être fondu pour en extraire du silicium pure pour le former en forme de cylindre. 
+
+
+
+
 https://www.youtube.com/watch?app=desktop&v=ee-LhNZPZ1U
 
 ### La Lithographie
