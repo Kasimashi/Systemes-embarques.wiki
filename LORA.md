@@ -85,15 +85,15 @@ _Bande de fréquence_
 En Europe, l’interface radio LoRa utilise la bande de fréquence ISM (Industrielle, Scientifique et Médicale) dite Sub-GHz des 868 MHz (alors qu’aux Etats-Unis on utilise la bande des 915 MHz). 
 
 _Largeur de bande BW ou encombrement spectral du signal modulé $su(t)$_
-La variation de fréquence d’un chirp (fmax-fmin), que nous avons notée 2ΔF, se note en anglais BW pour BandWidth, soit largeur de bande en français. La norme prévoit 3 valeurs de BW possibles : 125 kHz, 250 kHz et 500 kHz. En Europe, seules les largeurs de bande 125 kHz et 250 kHz sont utilisées. 
+La variation de fréquence d’un chirp ($fmax-fmin$), que nous avons notée $2ΔF$, se note en anglais BW pour BandWidth, soit largeur de bande en français. La norme prévoit 3 valeurs de BW possibles : 125 kHz, 250 kHz et 500 kHz. En Europe, seules les largeurs de bande 125 kHz et 250 kHz sont utilisées. 
 
 _Facteur d’étalement SF ou nombre de bits par symbole_
 
-Le constructeur définit une grandeur notée SF pour Spreading Factor (facteur d’étalement en français), telle que -/ = %0)/23, où Ts désigne la durée de transmission d’un symbole. Selon la norme, le facteur d’étalement SF peut prendre les 6 valeurs entières distinctes 7 à 12. Le facteur d’étalement SF correspond également au nombre de bits transmis pendant la durée Ts.
+Le constructeur définit une grandeur notée SF pour Spreading Factor (facteur d’étalement en français), telle que $Ts = 2^{SF}/BW$, où Ts désigne la durée de transmission d’un symbole. Selon la norme, le facteur d’étalement SF peut prendre les 6 valeurs entières distinctes 7 à 12. **Le facteur d’étalement SF correspond également au nombre de bits transmis pendant la durée Ts**.
 
 _Taux de codage CR de la donnée à transmettre_
 
-Le constructeur ajoute au message m(t) à transmettre des bits supplémentaires qui seront analysés en réception afin de détecter et de corriger d’éventuelles erreurs (technique classique dite FEC pour Forward Error Correction). Le nombre et la fréquence d’introduction de ces bits sont caractérisés par le taux de codage CR (pour Code Rate en anglais). Pour ce qui concerne la modulation LoRa, il est possible de sélectionner 4 valeurs de CR distinctes : 4/5, 4/6, 4/7 et 4/8. Ainsi, pour un taux de codage de 4/7, on introduit 7-4 = 3 bits redondants tous les 4 bits d’information utiles. Plus la valeur de CR est élevée, plus la communication est considérée comme robuste.
+Le constructeur ajoute au message $m(t)$ à transmettre des bits supplémentaires qui seront analysés en réception afin de détecter et de corriger d’éventuelles erreurs (technique classique dite FEC pour Forward Error Correction). Le nombre et la fréquence d’introduction de ces bits sont caractérisés par le taux de codage CR (pour Code Rate en anglais). Pour ce qui concerne la modulation LoRa, il est possible de sélectionner 4 valeurs de CR distinctes : 4/5, 4/6, 4/7 et 4/8. Ainsi, pour un taux de codage de 4/7, on introduit 7-4 = 3 bits redondants tous les 4 bits d’information utiles. Plus la valeur de CR est élevée, plus la communication est considérée comme robuste.
 Et évidemment, plus la valeur du taux de codage CR est élevée, plus le nombre et la fréquence d’introduction de bits redondants sont élevés, et plus le débit binaire utile diminue. 
 
 _Débit binaire de transmission Rb en bits/s_
@@ -103,6 +103,7 @@ La valeur du débit de transmission binaire, noté Rb (bit Rate en anglais) et e
 $R_{b} = SF * ( BW/2^{SF}) \times CR$ (en bits/s)
 
 _Vitesse (ou rapidité) de modulation Rs en Bauds_
+
 Puisque le facteur d’étalement SF est égal au nombre de bits par symbole, on peut déduire de la relation précédente, la valeur de la vitesse de modulation notée Rs (symbol Rate) et exprimée en Bauds : 
 
 $R_{s} = BW * ( BW/2^{SF}) \times CR$ (en bauds).
@@ -140,6 +141,7 @@ lorsque la passerelle reçoit une donnée, elle procède à une mesure de niveau
 Si les spécifications de la modulation LoRa sont connues, en revanche, le constructeur Semtech ne dit absolument rien sur le procédé de démodulation (en réception). Il s’agit là d’une solution propriétaire ayant fait l’objet d’un dépôt de brevet sur laquelle il ne communique évidemment pas. Cependant, on trouve sur internet, y-compris dans le domaine universitaire supposé être sérieux et fiable, des éléments laissant à penser que la démodulation peut s’effectuer de deux manières : en multipliant le signal modulé su(t) réceptionné par l’antenne soit par un upchirp, soit par un downchirp. Nous envisageons dans ce qui suit ces 2 procédés.
 
 ### Caractéristique des devices LoRa
+
 Il faut respecter les paramètres LoRa dans le tranceiver et le receiver à savoir : 
 - Channels (Canal)
 - Bandwidth (Bande passante)
