@@ -1,5 +1,4 @@
 # LoRA
-[https://lora-alliance.org/about-lorawan/](https://lora-alliance.org/about-lorawan/)
 
 LoRaWAN (**Lo**w **Ra**nge **W**ide **A**era **N**etwork - Réseau Étendue Longue Portée) est un protocole de communication radio qui constitue l'architecture du système et qui vous permet d'avoir **une transmission de données bas débit** mais surtout **longue portée** pour tous vos objets connectés, et **peu consommatrice d'énergie**. (exemple : capteur IoT communicant).
 
@@ -154,7 +153,7 @@ Cependant il faut respecter le 1% de Duty Cycle. (Si on transmet pendant 1s on n
 ![image](https://user-images.githubusercontent.com/62567511/219869924-4237d6c9-2603-44be-b192-3780bdb7832c.png)
 
 # Référence
-
+[https://lora-alliance.org/about-lorawan/](https://lora-alliance.org/about-lorawan/)
 https://eduscol.education.fr/sti/sites/eduscol.education.fr.sti/files/ressources/pedagogiques/10864/10864-caracterisation-interface-radio-lor-vf.pdf
 https://www.youtube.com/watch?v=j0ONEdkOm28
 
