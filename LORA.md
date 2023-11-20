@@ -150,7 +150,7 @@ Il faut respecter les paramètres LoRa dans le tranceiver et le receiver à savo
 
 Cependant il faut respecter le 1% de Duty Cycle. (Si on transmet pendant 1s on ne doit plus transmettre pendant 99s).
 
-## LORAWAN
+# LORAWAN
 
 https://resources.lora-alliance.org/document/lorawan-specification-v1-0-2
 
@@ -177,6 +177,28 @@ https://resources.lora-alliance.org/document/lorawan-specification-v1-0-2
   - "Frame Control" : **1 byte** pour les informations de contrôle du réseau, par exemple s'il faut utiliser le débit de données spécifié par la passerelle pour la transmission en liaison montante, si ce message accuse réception du message précédent, si la passerelle dispose de plus de données pour le mote.
   - "Frame Counter" **2 bytes** pour la numérotation séquentielle
   - "Frame Options" : **15 bytes** pour les commandes utilisées pour modifier le débit de données, la puissance de transmission et la validation de la connexion, etc.
+
+## La sécurité en Lorawan
+
+Il y a deux niveau de sécurités en ce qui concerne Lorawan
+- Une clef AES-128-CBC bits NwkSKey (Network Session Key) utilisé pour assurer l'intégrité des données et l'authenticité. 
+- Une clef AES-128 bits AppSKey (Application Session Key) utilisé pour la confidentialité. 
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/999d2db9-893f-4164-ac61-bb5199c08d3a)
+
+### Etablir une communication en LoraWan
+
+Deux façon pour établir une connexion en LoraWan : 
+- Joindre un réseau dynamiquement (OTAA (Over-The-Air Activation))
+  - La procédure de JOIN est faites entre le end-device et le network server.
+  - DevAddr est assigné au device, émis par le Network Server
+  - Les clées de sécurités sont négociés à chaques activation.
+
+- Hardcoded session (ABP (Activation by Personalization))
+  - La procédure de JOIN n'est pas nécessaire
+  - DevAddr et les clés de sécurités sont hardcodé dans le device. 
+
+
 
 # Référence
 [https://lora-alliance.org/about-lorawan/](https://lora-alliance.org/about-lorawan/)
