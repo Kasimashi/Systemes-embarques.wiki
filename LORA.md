@@ -152,6 +152,8 @@ Cependant il faut respecter le 1% de Duty Cycle. (Si on transmet pendant 1s on n
 
 ## LORAWAN
 
+https://resources.lora-alliance.org/document/lorawan-specification-v1-0-2
+
 ## Format des packets
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/8e4045f7-a484-4af7-89f7-59900f94fe2e)
