@@ -150,9 +150,31 @@ Il faut respecter les paramètres LoRa dans le tranceiver et le receiver à savo
 
 Cependant il faut respecter le 1% de Duty Cycle. (Si on transmet pendant 1s on ne doit plus transmettre pendant 99s).
 
-## Passerelle / Gateway LoRaWAN
+## LORAWAN
 
-![image](https://user-images.githubusercontent.com/62567511/219869924-4237d6c9-2603-44be-b192-3780bdb7832c.png)
+## Format des packets
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/8e4045f7-a484-4af7-89f7-59900f94fe2e)
+
+- Trame de couche physique : au niveau de la couche PHY 
+  - une trame LoRa commence par un préambule. Outre la fonction de synchronisation, le préambule définit le schéma de modulation des paquets, modulé avec le même facteur d'étalement que le reste du paquet. Typiquement, la durée du préambule est de 12,25 Ts. 
+  - Le préambule est suivi d'un en-tête PHY et d'un en-tête CRC qui, ensemble, ont une longueur de **20 bits** et sont codés avec le débit de code le plus fiable de , tandis que le reste de la trame est codé avec le débit de code spécifié dans l'en-tête PHY. L'en-tête PHY contient également des informations telles que la longueur de la charge utile et si le CRC de **16 bits** de la charge utile est présent dans la trame. Plus précisément, dans un réseau LoRa, seules les trames de liaison montante contiennent la charge utile CRC. La charge utile PHY contient une trame MAC
+
+- Trame de couche MAC : le paquet traité dans la couche MAC se compose de : 
+  - Une en-tête MAC (1bytes), L'en-tête MAC définit la version du protocole et le type de message, c'est-à-dire s'il s'agit d'une trame de données ou de gestion, si elle est transmise en liaison montante ou descendante, si elle doit être accusée de réception. L'en-tête MAC peut également indiquer qu'il s'agit d'un message spécifique au fournisseur.
+  - Une charge utile MAC : Dans une procédure de jointure pour l'activation du nœud final, la charge utile MAC peut être remplacée par une demande de jointure ou des messages d'acceptation de jointure. 
+  - Un code d'intégrité de message (MIC).  L'intégralité de la partie en-tête MAC et charge utile MAC est utilisée pour calculer la valeur MIC avec une clé de session réseau grâce à un AES CMAC (Nwk_SKey). La valeur MIC est utilisée pour empêcher la falsification des messages et authentifier le nœud final. 
+
+- Paquet de couche application : la charge utile MAC gérée par la couche application se compose de : 
+  - D'un en-tête de trame (**7-22bytes**)
+  - D'un port de trame (**1 byte**) et d'une charge utile de trame. La valeur Frame Port est déterminée en fonction du type d’application. 
+  - La valeur Frame Payload (**N Bytes**) est chiffrée avec une clé de session d’application (App_SKey). Ce cryptage est basé sur l'algorithme AES 128.
+
+- Le "Frame Header" contient les informations suivantes:
+  - "Device Address" **4 bytes** contient deux parties. Les 8 premiers bits identifient le réseau, les autres bits sont attribués dynamiquement lors de la connexion au réseau et identifient l'appareil dans un réseau.
+  - "Frame Control" : **1 byte** pour les informations de contrôle du réseau, par exemple s'il faut utiliser le débit de données spécifié par la passerelle pour la transmission en liaison montante, si ce message accuse réception du message précédent, si la passerelle dispose de plus de données pour le mote.
+  - "Frame Counter" **2 bytes** pour la numérotation séquentielle
+  - "Frame Options" : **15 bytes** pour les commandes utilisées pour modifier le débit de données, la puissance de transmission et la validation de la connexion, etc.
 
 # Référence
 [https://lora-alliance.org/about-lorawan/](https://lora-alliance.org/about-lorawan/)
