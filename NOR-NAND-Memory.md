@@ -80,3 +80,6 @@ Les fabricants de mémoires flash NOR, y compris le principal fabricant des Éta
 - Winbond Electronics Corp.
 - Micron Technology Inc.
 
+## Références
+
+https://www.youtube.com/watch?v=2r0maty5H58
