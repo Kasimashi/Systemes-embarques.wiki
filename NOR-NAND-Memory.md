@@ -1,6 +1,13 @@
 # Les mémoires Flash/NVM
 Il existe deux types de [mémoire flash](https://recoverit.wondershare.com/flashdrive-recovery/what-is-flash-memory.html). Mémoire flash de type NOR et mémoire flash de type NAND. Une mémoire Flash est composée de FGMOS ou FGMOSFETs (Floating Gate Metal Oxide Field Effect Transistors). Chaque FGMOS est un composant électronique qui peut stocker soit 0 soit 1. C'est pourquoi ces transistors sont appelés cellules.
 
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/1e90e172-a8a1-42af-8819-2b0ee30bd287)
+
+Un transistor à grille flottante ou MOSFET à grille flottante (FGMOS) est similaire à un MOSFET classique, sauf qu'il possède une grille flottante supplémentaire isolée électriquement entre la grille et le canal.
+Étant donné que la grille flottante est électriquement isolée, tout électron atteignant la grille y sera piégé même après la suppression de la tension. Cela fournit la propriété non volatile de la mémoire. Contrairement à un MOSFET classique, qui a une tension de seuil fixe, la tension de seuil d'un FGMOS dépendra de la quantité de charge stockée dans la grille flottante. Plus il y a de charge, plus la tension de seuil est élevée. Semblable à un MOSFET ordinaire, lorsque la tension appliquée à la grille de contrôle est supérieure à la tension de seuil, le FGMOS commence à conduire. Les informations stockées dans le FGMOS sont ainsi identifiées en mesurant sa tension de seuil et en la comparant à un niveau de tension fixe. C'est ce qu'on appelle une opération de lecture dans la mémoire Flash.
+
+https://www.embedded.com/flash-101-types-of-nand-flash/
+
 ## La mémoire NAND
 
 La mémoire flash NAND a été développée par une société japonaise bien connue, Toshiba, en 1989. Fujio Masuoka était l'ingénieur principal qui a créé ce type de mémoire flash avec ses coéquipiers déterminés. Les inventions de Fujio Masuoka ont changé le monde à jamais, car son objectif était de remplacer les dispositifs de stockage magnétique, gros, lourds, anciens et lents. La mémoire NAND Flash est aujourd'hui installée dans la plupart des appareils numériques.
