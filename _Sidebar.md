@@ -13,7 +13,7 @@
 * [Fabriquer son PCB](MAKE_PCB)
 * [Batterie et Alimentation](BATTERY)
 * [Les mémoires](MEMORY)
-* [Les mémoires Flash/NVM](NVM_MEMORY)
+* [Les mémoires NOR/NAND](NOR-NAND-Memory)
 * [Connecteur PCI](PCI_CONNECTOR)
 * [Connecteur SATA](SATA_CONNECTOR)
 
