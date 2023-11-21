@@ -198,6 +198,17 @@ Deux façon pour établir une connexion en LoraWan :
   - La procédure de JOIN n'est pas nécessaire
   - DevAddr et les clés de sécurités sont hardcodé dans le device. 
 
+Avant de commencer une communications les informations suivantes sont nécessaires : **DevAddr, NwkSKey, AppSKey**
+#### Over-The-Air Activation (OTAA)
+
+Le device et le réseau échange une clef 128 bits AppKey. Quand le device envoi la demande de JOIN, l'AppKey est utilisé pour créer un Message Integrity Code (MIC), le serveur ensuite vérifie le MIC avec l'AppKey. Si le check est valid, le serveur créer deux nouvelles clées 128 bits : 
+- The App Session key (AppSkey)
+- The Network Session Key (NwkSkey).
+Ces clefs sont envoyés au device en utilisant l'AppKey comme clé d'encryptions. Quand les clefs sont reçu le device decrypte et installe les deux clés de sessions. 
+
+#### Activation by Personalization (ABP)
+
+Dans ce cas les clefs de sessions sont hard codé. Cette méthode est moins sécuritaire. 
 
 
 # Référence
