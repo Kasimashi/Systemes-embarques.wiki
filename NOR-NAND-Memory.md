@@ -68,6 +68,8 @@ La Serial NOR Flash est également connue sous le nom de SPI NOR, qui signifie "
 #### Parallel NOR
 Dans ce type de Flash NOR, le contrôleur de mémoire adresse la mémoire par l'intermédiaire d'un bus d'adresse parallèle. Le parallel NOR peut avoir un bus de 8 ou 16 bits. Un bus d'adresse de 16 bits peut accéder à la mémoire parallel NOR, qui dispose d'une capacité de stockage supplémentaire.
 
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/a5c9b980-aa3c-4472-9cd2-2731816a85e9)
+
 #### Les fabriquants principaux
 
 Les fabricants de mémoires flash NOR, y compris le principal fabricant des États-Unis, ont connu des circonstances importantes en 2016. Cependant, de nombreuses entreprises américaines de premier plan continuent de fabriquer des mémoires flash NOR de haute qualité. Selon une enquête de 2016, les principaux fabricants de mémoire Flash NOR sont les suivants :
