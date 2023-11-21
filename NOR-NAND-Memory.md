@@ -9,9 +9,9 @@ Un transistor à grille flottante ou MOSFET à grille flottante (FGMOS) est simi
 
 https://www.embedded.com/flash-101-types-of-nand-flash/
 
-## La mémoire NAND
+La mémoire flash NAND/NOR a été développée par une société japonaise bien connue, Toshiba, en 1989. Fujio Masuoka était l'ingénieur principal qui a créé ce type de mémoire flash avec ses coéquipiers déterminés. Les inventions de Fujio Masuoka ont changé le monde à jamais, car son objectif était de remplacer les dispositifs de stockage magnétique, gros, lourds, anciens et lents. La mémoire NAND Flash est aujourd'hui installée dans la plupart des appareils numériques.
 
-La mémoire flash NAND a été développée par une société japonaise bien connue, Toshiba, en 1989. Fujio Masuoka était l'ingénieur principal qui a créé ce type de mémoire flash avec ses coéquipiers déterminés. Les inventions de Fujio Masuoka ont changé le monde à jamais, car son objectif était de remplacer les dispositifs de stockage magnétique, gros, lourds, anciens et lents. La mémoire NAND Flash est aujourd'hui installée dans la plupart des appareils numériques.
+## La mémoire NAND
 
 Dans la mémoire flash NAND, ces cellules sont disposées en série, c'est pourquoi nous ne pouvons accéder à cette mémoire que de manière sérielle. La mémoire flash NAND est non volatile par nature. Cela signifie qu'il peut stocker en permanence son contenu même lorsqu'il n'est pas connecté à une source d'alimentation.
 La mémoire NAND Flash comporte des millions de cellules de mémoire à piège à charge qui sont constituées de MOSFETs. Ces cellules sont créées à l'aide de la technologie nanométrique. Chaque cellule de mémoire flash à piège de charge (CTF) peut soit piéger des électrons, soit les libérer. Ainsi, chaque cellule ne pouvait représenter qu'un seul bit, soit 0 ou 1, dans le passé.
