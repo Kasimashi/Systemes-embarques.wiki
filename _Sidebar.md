@@ -14,6 +14,7 @@
 * [Batterie et Alimentation](BATTERY)
 * [Les mémoires](MEMORY)
 * [Les mémoires NOR/NAND](NOR-NAND-Memory)
+* [Les mémoires non volatile](NON_VOLATILE_MEMORY)
 * [Connecteur PCI](PCI_CONNECTOR)
 * [Connecteur SATA](SATA_CONNECTOR)
 
