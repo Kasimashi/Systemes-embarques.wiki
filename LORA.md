@@ -206,6 +206,62 @@ Le device et le réseau échange une clef 128 bits AppKey. Quand le device envoi
 - The Network Session Key (NwkSkey).
 Ces clefs sont envoyés au device en utilisant l'AppKey comme clé d'encryptions. Quand les clefs sont reçu le device decrypte et installe les deux clés de sessions. 
 
+##### LoRaWAN 1.0.x
+Dans LoRaWAN 1.0.x, la procédure de JOIN nécessite l'échange de deux messages MAC entre le EndDevice et le NetworkServer :
+
+Avant l'activation, l'AppEUI, le DevEUI et l'AppKey doivent être stockés sur le endDevice. **L'AppKey **est une clé secrète AES-128 bits connue sous le nom de clé root (racine). La même AppKey doit être mise à disposition sur le Network Server sur lequel le périphérique final va s'enregistrer. 
+Note : L'AppEUI et le DevEUI ne sont pas secrets et sont visibles par tous. L'**AppKey n'est jamais envoyé sur le réseau**.
+
+Demande de JOIN
+- Join-Request- from end device to the Network Server
+  - AppEUI : Application Identifier
+  - DevEUI : Le DevEUI est un identifiant global de périphérique final dans l'espace d'adressage IEEE EUI64 qui identifie de manière unique
+20 le périphérique final.
+  - DevNonce : Nombre aléatoire généré par le end device
+
+  L'intégrité du message (4 bits) est assurée par le message integrity code (MIC) : il est calculé ainsi : 
+
+  $cmac=aes128_cmac(AppKey,MHDR | AppEUI [ DevEUI | DevNonce)$
+  
+  $MIC = cmac[0..3]$
+
+- Join-accept- from Network Server to the end device.
+  - AppNonce : Valeur aléatoire donnée par le network server 
+  - NetID : Network Identifier
+  - DevAddr : End Device Address
+  - RxDelay : Delais entre TX et RX
+  - CFList : Channel Frequencies Optional List (Region specific)
+
+  Les clefs dans le end device sont calculés ainsi : 
+  
+  $ NwkSKey = aes128_encrypt(AppKey, 0x01 | AppNonce | NetID | DevNonce | pad16)$
+  $ AppSKey = aes128_encrypt(AppKey, 0x02 | AppNonce | NetID | DevNonce | pad16)$
+
+  La valeur du MIC pour le join request lui est calculé ainsi : 
+
+  
+
+Le schémas ci dessous montre la procédure de Over The Air Activation (OTAA).
+
+```mermaid
+sequenceDiagram
+    EndDevice->>+NetworkServer: Join-Request (AppEUI,DevEUI,DevNonce)
+    Note over EndDevice,NetworkServer: Not secured exchange
+    loop Processes the Join-request
+        NetworkServer-->>NetworkServer: session key generation (AppSKey,NwkSKey)
+    end
+    NetworkServer->>-EndDevice: Join-accept (AppNonce, NetID, DevAddr, RxDelay, CFList)
+    Note over EndDevice,NetworkServer: Encrypted with AppKey
+    loop Keeps NwkSKey
+        NetworkServer->>ApplicationServer: AppSKey distribution
+    end
+    loop 
+        EndDevice->>EndDevice: Session key generation (AppSKey, NwkSKey)
+    end
+    
+```
+
+
 #### Activation by Personalization (ABP)
 
 Dans ce cas les clefs de sessions sont hard codé. Cette méthode est moins sécuritaire. 
