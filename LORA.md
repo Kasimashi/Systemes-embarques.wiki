@@ -214,10 +214,10 @@ Note : L'AppEUI et le DevEUI ne sont pas secrets et sont visibles par tous. L'**
 
 Demande de JOIN
 - Join-Request- from end device to the Network Server
-  - **AppEUI **: Application Identifier
-  - **DevEUI **: Le DevEUI est un identifiant global de périphérique final dans l'espace d'adressage IEEE EUI64 qui identifie de manière unique
+  - **AppEUI**: Application Identifier
+  - **DevEUI**: Le DevEUI est un identifiant global de périphérique final dans l'espace d'adressage IEEE EUI64 qui identifie de manière unique
 20 le périphérique final.
-  - **DevNonce **: Nombre aléatoire généré par le end device
+  - **DevNonce**: Nombre aléatoire généré par le end device
 
   L'intégrité du message (4 bits) est assurée par le message integrity code (MIC) : il est calculé ainsi grâce à un CMAC: 
 
@@ -226,15 +226,16 @@ Demande de JOIN
   $MIC = cmac[0..3]$
 
 - Join-accept- from Network Server to the end device.
-  - **AppNonce **: Valeur aléatoire donnée par le network server 
-  - **NetID **: Network Identifier
-  - **DevAddr **: End Device Address
-  - **RxDelay **: Delais entre TX et RX
-  - **CFList **: Channel Frequencies Optional List (Region specific)
+  - **AppNonce**: Valeur aléatoire donnée par le network server 
+  - **NetID**: Network Identifier
+  - **DevAddr**: End Device Address
+  - **RxDelay**: Delais entre TX et RX
+  - **CFList**: Channel Frequencies Optional List (Region specific)
 
   Les clefs dans le end device sont calculés ainsi : 
   
   $NwkSKey = aes128encrypt(AppKey, 0x01 | AppNonce | NetID | DevNonce | pad16)$
+
   $AppSKey = aes128encrypt(AppKey, 0x02 | AppNonce | NetID | DevNonce | pad16)$
 
   La valeur du MIC pour le join request lui est calculé ainsi grâce à un CMAC  : 
