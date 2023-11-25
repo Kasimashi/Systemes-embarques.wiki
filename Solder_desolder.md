@@ -4,11 +4,11 @@ Une belle soudure est une soudure "brillante".
 
 ## Quel type d'étain pour l'électronique
 
-Les composants électroniques résiste jusqu'à un certain point à la chaleur, de l'**étain AVEC plomb** est préférable à l'étain sans plomb car sa température de fusion est plus faible que celui sans plomb.
+Les composants électroniques résiste jusqu'à un certain point à la chaleur, de l'**étain AVEC plomb** (210 degrés) est préférable à l'étain sans plomb car sa température de fusion est plus faible que celui sans plomb.
 
 ## Le fer à souder
 
-L'extrémité d'un fer à souder est appelé "pan" , préférez un pan biseauté.
+L'extrémité d'un fer à souder est appelé "pan" , préférez un pan biseauté. (Permet un meilleur transfert de chaleur)
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/b6e0c71d-b0be-4f70-b83a-fdaa87e5598b)
 
@@ -32,3 +32,15 @@ Permet de chauffer une surface
 ## La tresse à dessouder
 
 Sert à nettoyer une soudure , par absorption.
+
+## Pâte à souder
+
+Mélange d'étain et de flux "sous forme de micro bille".
+
+## Nettoyage
+
+Alcool Isopropanol avec brosse à dent pour le nettoyage des soudures.
+Alcool Isopropylique 
+Nettoyage ultra son.
+
+
