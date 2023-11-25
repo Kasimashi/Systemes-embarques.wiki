@@ -10,6 +10,7 @@
 
 * [Puces de Silicium - Circuit intégré](Silicium)
 * [Les Transistors](Transistors)
+* [Apprendre à souder/dessouder](Solder_desolder)
 * [Fabriquer son PCB](MAKE_PCB)
 * [Batterie et Alimentation](BATTERY)
 * [Les mémoires](MEMORY)
