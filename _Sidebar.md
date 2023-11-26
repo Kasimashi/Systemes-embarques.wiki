@@ -11,6 +11,7 @@
 * [Puces de Silicium - Circuit intégré](Silicium)
 * [Le Quartz](Quartz)
 * [Les Transistors](Transistors)
+* [Les Résistances](Resistors)
 * [Apprendre à souder/dessouder](Solder_desolder)
 * [Fabriquer son PCB](MAKE_PCB)
 * [Batterie et Alimentation](BATTERY)
