@@ -10,8 +10,10 @@
 
 * [Puces de Silicium - Circuit intégré](Silicium)
 * [Le Quartz](Quartz)
+* [La diode](Diode)
 * [Les Transistors](Transistors)
 * [Les Résistances](Resistors)
+* [Les Transformateurs](Transformers)
 * [Apprendre à souder/dessouder](Solder_desolder)
 * [Fabriquer son PCB](MAKE_PCB)
 * [Batterie et Alimentation](BATTERY)
@@ -20,6 +22,11 @@
 * [Les mémoires non volatile](NON_VOLATILE_MEMORY)
 * [Connecteur PCI](PCI_CONNECTOR)
 * [Connecteur SATA](SATA_CONNECTOR)
+
+Les circuits hardware à connaitre
+
+* [Redresseur ou pont de diode](Redresseur_pont_diode)
+* [Onduleur](Onduleur)
 
 **Programmation et Debug**
 * [Programmation et Debug](PROGRAMMATION_AND_DEBUG)
