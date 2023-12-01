@@ -45,6 +45,8 @@ Quand le R apparait : il correspond au "." décimal par exemple R56=0.56ohm
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/f1b0e000-3fc6-4a77-80a8-752880a594ea)
 
+On distingue les résistances classique en céramique des résistances "de shunt" : Un shunt est une **résistance calibrée** et conçue pour la mesure de courants. Pour ce faire on mesure la tension à ses bornes à l'aide d'un voltmètre branché en parallèle, l'utilisation de la loi d'Ohm permet de déduire le courant traversant le shunt. Il peut mesurer des courants de plusieurs kiloampère (kA). (https://www.electrical4u.com/shunt-resistors/)
+
 ## Les potentiomètres
 
 Résistances variables à réglage manuel ajustable à l'aide d'une molette. Utilisé par exemple pour la commande de volume d'un poste radio. 
