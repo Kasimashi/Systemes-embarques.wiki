@@ -10,7 +10,8 @@ Le protocole DALI entre un contrôleur et des luminaires est une de ces technolo
 
 DALI (Digital Addressable Lighting Interface) est un protocole ouvert et standard (IEC 62386) développé et soutenu par différents constructeurs(PHILIPS LIGHTING, SANDER , SCEMTEC, etc ...) de ballasts électroniques, qui permet de gérer une installation d'éclairage par l'intermédiaire d'un bus de communication à deux fils.
 
-L'association [DALIAG](http://www.dali-ag.org/) (Digital Addressable Lighting Interface Activity Group) est chargée de la promotion et de la coordination des activités. Maintenant il s'agit de DLa norme DALI garantit l'interchangeabilité des produits des différents constructeurs
+L'association [DALIAG](http://www.dali-ag.org/) (Digital Addressable Lighting Interface Activity Group) est chargée de la promotion et de la coordination des activités. Maintenant il s'agit de de [DALI Alliance](https://www.dali-alliance.org/) 
+La norme DALI garantit l'interchangeabilité des produits des différents constructeurs
 
 La technologie numérique utilisée par DALI permet :
 
