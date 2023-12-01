@@ -98,6 +98,6 @@ Ex: Diagramme de fonctionnement d'un ballast (AN809)
 
 ## References
 
-https://www.dali-alliance.org/dali/standards.html
-https://www.dali-alliance.org/downloads/
+- https://www.dali-alliance.org/dali/standards.html
+- https://www.dali-alliance.org/downloads/
 
