@@ -28,6 +28,7 @@ Les circuits hardware à connaitre
 
 * [Redresseur ou pont de diode](Redresseur_pont_diode)
 * [Onduleur](Onduleur)
+* [Alimentation à découpage](Alim_découpage)
 
 **Programmation et Debug**
 * [Programmation et Debug](PROGRAMMATION_AND_DEBUG)
