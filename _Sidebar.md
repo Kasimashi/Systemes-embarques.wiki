@@ -97,6 +97,7 @@ Les circuits hardware à connaitre
 * [ARP](ARP)
 * [HTTP](HTTP)
 * [MODBUS](MODBUS)
+* [DALI](DALI)
 
 *Les réseaux sans fils*
 - [Introduction](WIRELESS_INTRODUCTION)
