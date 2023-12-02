@@ -38,3 +38,6 @@ Le chip 4004 est un microprocesseur 4 bits qui se cadence à 740KHz, emploie une
 Il possède également 4Kbytes de mémoire pour son programme et 640 bytes de RAM (en externe).
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/c3d45a14-9a50-4406-84c3-3983e25c96c8)
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/b716d59a-c8a0-4479-8c8f-6aa10edf12be)
+
