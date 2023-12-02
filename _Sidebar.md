@@ -8,7 +8,13 @@
 
 *Le monde Hardware*
 
+**La MicroElectronique**
+
 * [Puces de Silicium - Circuit intégré](Silicium)
+* [Porte Logique et transistors](Porte_Logique_Transistors)
+
+**L'électronique**
+
 * [Le Quartz](Quartz)
 * [La LED](LED)
 * [La diode](Diode)
