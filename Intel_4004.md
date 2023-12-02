@@ -10,6 +10,7 @@ Sortie en 1971, le microordinateur MCS-4 de chez Intel est commosé de 4 composa
 
 
 Manual : https://en.wikichip.org/w/images/9/9b/MCS-4_Manual.pdf
+Emulateur online : http://e4004.szyc.org/index_en.html
 
 ## Architecture
 
