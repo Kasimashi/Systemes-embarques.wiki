@@ -13,6 +13,7 @@
 * [Puces de Silicium - Circuit intégré](Silicium)
 * [Porte Logique et transistors](Porte_Logique_Transistors)
 * [Le premier micro-ordinateur MCS-4 de Intel4004](Intel_4004)
+* [Les multiplexeurs](Multiplexeur)
 
 **L'électronique**
 
