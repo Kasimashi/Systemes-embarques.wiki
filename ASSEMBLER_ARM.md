@@ -9,6 +9,17 @@ https://developer.arm.com/documentation/ddi0406/c/Application-Level-Architecture
 
 Pour comprendre on peux essayer d'encoder l'instruction `ORRS r3, r1, r0, LSL #2` : le résultat donne 0xEA510380
 
+Pour écrire un programme qui fait C = A + B on va écrire le programme suivant : 
+```
+LD R3, [&A] // On charge depuis la mémoire la valeur stocké dans l'adresse &A dans le registre R3 (choisi aléatoirement)
+LD R2, [&B] // On charge depuis la mémoire la valeur stocké dans l'adresse &B dans le registre R2 (choisi aléatoirement)
+ADD R0,R3,R2 // On effectue l'addition et on stocke le résultat dans R0
+STR R0, [&C] // On met la valeur du résultat en mémoire à l'adresse &C 
+```
+
+Chacune de ces instructions ont un encodage binaire que le processeur est capable de comprendre grâce au jeu d'instruction.
+
+
 ## Assembly directive 
 
 | | Instruction          |
