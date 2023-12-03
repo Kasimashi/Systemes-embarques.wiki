@@ -17,6 +17,7 @@
   * [von Neumann](Microprocessors_architecture_von_Neumann)
   * [RISC](RISC)
   * [Register File](Register_file)
+  * [Unité de commande et de contrôle)[UCC]
 * [Le premier micro-ordinateur MCS-4 de Intel4004](Intel_4004)
 * [Les multiplexeurs](Multiplexeur)
 * [Additionneur](Additionneur)
