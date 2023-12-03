@@ -16,6 +16,7 @@
   * [Harvard](Microprocessors_architecture_Hardvard)
   * [von Neumann](Microprocessors_architecture_von_Neumann)
   * [RISC](RISC)
+  * [Register File](Register_file)
 * [Le premier micro-ordinateur MCS-4 de Intel4004](Intel_4004)
 * [Les multiplexeurs](Multiplexeur)
 * [Additionneur](Additionneur)
