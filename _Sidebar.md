@@ -24,6 +24,8 @@
 * [Les multiplexeurs](Multiplexeur)
 * [Additionneur](Additionneur)
 * [UAL : Unité Arithmétique et Logique](UAL)
+* Les mémoires
+  * [SRAM](SRAM_Memory)
 
 **L'électronique**
 
