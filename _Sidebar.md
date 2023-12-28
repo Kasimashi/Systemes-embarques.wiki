@@ -57,6 +57,12 @@ Les circuits hardware à connaitre
 * [Alimentation Linéaire/Continue](Alim_continue)
 * [Alimentation à découpage](Alim_découpage)
 
+Les capteurs et sensors
+
+* [Accéléromètre](Accelerometer)
+* [Magnétomètre](Magnetometer)
+* [Gyroscope](Gyroscope)
+
 **Programmation et Debug**
 * [Programmation et Debug](PROGRAMMATION_AND_DEBUG)
 * [JTAG](JTAG)
