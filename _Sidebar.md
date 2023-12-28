@@ -35,6 +35,7 @@
 * [Les Transistors](Transistors)
 * [Les Résistances](Resistors)
 * [Les condensateurs](Capacitors)
+* [Les inducteurs et bobines](Inductors)
 * [Les optocoupleurs](Optocoupleurs)
 * [Les Transformateurs](Transformers)
 * [Apprendre à souder/dessouder](Solder_desolder)
