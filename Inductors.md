@@ -6,4 +6,7 @@ Caractérisé par son inductance (Notée **L**) et exprimé en **Henry**: une bo
 
 Comme le formule l'indique elle s'oppose à la variation de courant.  **Donc une bobine n’a un rôle qu’en régime variable, pas en régime permanent.**
 
-$U= L \times \dfrac{di}{dt}$
+| Equation caractéristique  | Impédance |
+| :--------------- |:---------------:|
+| $U= L \times \dfrac{di}{dt}$  |   $Z= \frac{U}{i} = jL\omega$       |
+
