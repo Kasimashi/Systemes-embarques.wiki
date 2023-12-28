@@ -1,6 +1,6 @@
 # Les condensateurs
 
-Le rôle d'un condensateur est de stocker l'énergie, ce qui le différencie d'une batterie est sa capacité à se **se charger et se décharger** beaucoup plus rapidement.
+Le rôle d'un condensateur est de stocker l'énergie, ce qui le différencie d'une batterie est sa capacité à se **se charger et se décharger** beaucoup plus rapidement. La formule mathématique qui caractérise un condensateur est la suivante : $i= C \times \dfrac{dU}{dt}$
 Il est utilisé pour : 
 - Atténuer les interruptions de l'alimentations.
 - Le filtrage (Filtre passe bas, passe haut etc ...)
