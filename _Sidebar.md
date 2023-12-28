@@ -49,6 +49,7 @@
 
 Les circuits hardware à connaitre
 
+* [Circuit RC](RC_Circuit)
 * [Redresseur ou pont de diode](Redresseur_pont_diode)
 * [Onduleur](Onduleur)
 * [Alimentation à découpage](Alim_découpage)
