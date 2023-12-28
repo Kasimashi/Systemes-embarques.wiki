@@ -114,7 +114,7 @@ Si $\omega$ petit devant $\omega_0$ alors $G_{dB}\simeq 20\log\dfrac{\omega}{\om
 Si $\omega$ grand devant $\omega_0$ alors $G_{dB}\simeq
 20\log\dfrac{\omega}{\omega_0}-10\log\left(\dfrac{\omega}{\omega_0}\right)^2=0$
 
-La \textbf{bande passante} de ce filtre, c'est à dire l'ensemble
+La *bande passante* de ce filtre, c'est à dire l'ensemble
 des pulsations qu'il laisse passer, est donc $[\omega_0,\infty[$.
 ![passehaut_gain](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/7d0d302b-9e5f-4be3-83e4-38bc6c2b3046)
 
