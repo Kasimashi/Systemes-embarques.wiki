@@ -4,7 +4,7 @@ Le rôle d'un condensateur est de stocker l'énergie, ce qui le différencie d'u
 
 | Equation caractéristique  | Impédance |
 | :--------------- |:---------------:|
-| $i= C \times \dfrac{dU}{dt}$  |   $Z= \frac{U}{i} = \frac{1}{jCw}$        |
+| $i= C \times \dfrac{dU}{dt}$  |   $Z= \frac{U}{i} = \frac{1}{jC\omega}$        |
 
 
 Il est utilisé pour : 
