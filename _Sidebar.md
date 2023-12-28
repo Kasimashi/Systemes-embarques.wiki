@@ -34,6 +34,7 @@
 * [La diode](Diode)
 * [Les Transistors](Transistors)
 * [Les Résistances](Resistors)
+* [Les condensateurs](Capacitors)
 * [Les optocoupleurs](Optocoupleurs)
 * [Les Transformateurs](Transformers)
 * [Apprendre à souder/dessouder](Solder_desolder)
