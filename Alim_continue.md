@@ -1,7 +1,7 @@
 # Les alimentations linéaires
 
 Nous devons passer d'une forme d'énergie sinusoïdale ( 230 V 50 HZ ) à une forme continue fixe.
-On peut utiliser pour cela une alimentation dite linéaire : mais dans le réel on préféra **une alimentation à découpage qui a un rendement beaucoup plus intéressant. **
+On peut utiliser pour cela une alimentation dite linéaire : mais dans le réel on préféra **une alimentation à découpage qui a un rendement beaucoup plus intéressant.**
 Ceci peut se décomposer en plusieurs étapes. (Comme ci-dessous)
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/260ac291-bf56-4d12-ba1e-d01280f95364)
