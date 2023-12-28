@@ -50,8 +50,10 @@
 Les circuits hardware à connaitre
 
 * [Circuit RC](RC_Circuit)
+* [Circuit RL](RL_Circuit)
 * [Redresseur ou pont de diode](Redresseur_pont_diode)
 * [Onduleur](Onduleur)
+* [Alimentation Linéaire/Continue](Alim_continue)
 * [Alimentation à découpage](Alim_découpage)
 
 **Programmation et Debug**
