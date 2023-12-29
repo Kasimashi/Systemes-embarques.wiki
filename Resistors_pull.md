@@ -1,10 +1,11 @@
 # Résistances de pull up et pull down
 
-## Résistance de pull up
+## Résistance de pull up / pull down
 
-Elle permet de définir à coup sûr l'état d'une sortie / entrée. Dans le cas suivant l'entrée du MCU est à Vcc quand S1 n'est pas appuyé et à GND quand on appui sur S1. On parle ici d'un pull-up.
+Elle permet de définir à coup sûr l'état d'une sortie / entrée. Dans le cas suivant l'entrée du MCU est à Vcc quand le switch n'est pas appuyé et à GND quand on appui sur le switch. On parle ici d'un pull-up.
 
-![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/2ea50a03-dcda-43b6-8c0c-41453f9614b5)
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/a0828b25-7bb3-4fe4-a616-2f6e26dd36a9)
+
 
 Attention il est très probable qu'une résistance de pull-up ou pull down soit câblé dans le MCU directement. Pour cela il faut se référencer au datasheet du MCU. Et au code source. 
 
@@ -27,13 +28,13 @@ La valeur de l’intensité $I_{IH}$ est une caractéristique du microcontrôleu
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/9f6041d2-c19c-4943-a49d-7a6098a68e61)
 
-IIL est le courant consommé par l'entrée lorsqu'elle est à l'état bas (c'est un courant qui sort du composant), et IIH est le courant consommé par l'entrée lorsqu'elle est à l'état haut (c'est un courant qui entre dans le composant).
+$I_{IL}$ est le courant consommé par l'entrée lorsqu'elle est à l'état bas (c'est un courant qui sort du composant), et $I_{IH}$ est le courant consommé par l'entrée lorsqu'elle est à l'état haut (c'est un courant qui entre dans le composant).
 
 Ainsi, quel que soit l’état de l’entrée, le courant de fuite ne dépasse pas 1 μA.
 
 Ce courant de fuite va induire une chute de tension au niveau de l’entrée :
 
-U = 5 - 10 000 x 0,000001 = 4,99 V avec une résistance de 10 kΩ.
+$U = 5 - 10 000 x 0,000001 = 4,99 V$ avec une résistance de 10 kΩ.
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/afa0a4fe-c064-44bf-8a24-eb1eaafefb67)
 
