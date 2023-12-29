@@ -34,6 +34,7 @@
 * [La diode](Diode)
 * [Les Transistors](Transistors)
 * [Les Résistances](Resistors)
+* [Résistances pull-up pull-down](Resistors_pull)
 * [Les condensateurs](Capacitors)
 * [Les condensateurs à découplage](Capacitors_decouplage)
 * [Les inducteurs et bobines](Inductors)
