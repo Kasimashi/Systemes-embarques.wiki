@@ -40,6 +40,7 @@
 * [Les inducteurs et bobines](Inductors)
 * [Les optocoupleurs](Optocoupleurs)
 * [Les Transformateurs](Transformers)
+* [Les régulateurs](Regulators)
 * [Apprendre à souder/dessouder](Solder_desolder)
 * [Fabriquer son PCB](MAKE_PCB)
 * [Batterie et Alimentation](BATTERY)
