@@ -127,12 +127,3 @@ expérimentalement $\varphi(\omega)=\varphi_s-\varphi_e$
 
 La courbe se déduit de celle du passe-bas par une translation de $\dfrac{\pi}{2}$.%
 ![passehaut_phase](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/c4608412-6c3b-419f-bb37-c48b3fd86043)
-
-
-## Charge d'un condensateur
-
-![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/8f1bdc30-5868-41eb-a4b3-a6d1ca1bdc86)
-
-## Décharge d'un condensateur
-
-![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/56a33959-cb95-4717-971e-14dc7ccb6b8c)
