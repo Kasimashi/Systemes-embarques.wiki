@@ -29,6 +29,7 @@ Attention il existe d'autres type de régulateur dit programmable qui ne respect
 
 ## Pinout
 
+Brochage : il faut faire très attention, le brochage des régulateurs négatifs n'est pas le même que le brochage des régulateurs positifs ! Voici ci-dessous le brochage des régulateurs fixes les plus communs LM78xx / LM79xx en boitier TO220 (composants montrés de face, références visibles).
 Il faut pour cela se référencer au datasheet du composant 
 Mais on distingue 3 pattes qui correspondent à : 
 - Vin : Pour l'entrée du signal non régulé.
@@ -36,5 +37,12 @@ Mais on distingue 3 pattes qui correspondent à :
 - GND : Pour la masse
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/3cbc8ce2-94dd-489b-b283-c22296f765e4)
+
+## Application typique 
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/6beca01a-a256-43b4-9b22-9e4fc6d6778c)
+
+Exemple d'utilisation avec un régulateur de type 7812, où un condensateur a été ajouté à l'entrée du régulateur, et un second à sa sortie (on peut parfois se passer de ce dernier pour les régulateurs positifs, mais il est conseillé de garder ce bon réflexe qui consiste à le prévoir) :
+Ce type de régulateur dispose d'une entrée (sur deux fils), et une sortie (aussi sur deux fils). Comme un des deux fils de l'entrée est commun à l'un des deux fils de sortie (la masse), on ne retrouve que trois pattes sur le composants : l'entrée, la masse et la sortie. On applique la tension à réguler entre la patte d'entrée et la patte de masse, et on récupère la tension régulée entre la patte de sortie et la patte de masse.
 
 
