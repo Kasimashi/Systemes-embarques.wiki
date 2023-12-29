@@ -34,7 +34,7 @@ Ainsi, quel que soit l’état de l’entrée, le courant de fuite ne dépasse p
 
 Ce courant de fuite va induire une chute de tension au niveau de l’entrée :
 
-$U = 5 - 10 000 x 0,000001 = 4,99 V$ avec une résistance de 10 kΩ.
+$U = 5 - 10 000 \times 0,000001 = 4,99 V$ avec une résistance de 10 kΩ.
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/afa0a4fe-c064-44bf-8a24-eb1eaafefb67)
 
