@@ -48,16 +48,20 @@
 * [Connecteur PCI](PCI_CONNECTOR)
 * [Connecteur SATA](SATA_CONNECTOR)
 
-Les circuits hardware à connaitre
+**Les circuits hardware à connaitre**
 
-* [Circuit RC](RC_Circuit)
-* [Circuit RL](RL_Circuit)
+* [Pont Diviseur de Tension](Pont_Diviseur)
 * [Redresseur ou pont de diode](Redresseur_pont_diode)
 * [Onduleur](Onduleur)
 * [Alimentation Linéaire/Continue](Alim_continue)
 * [Alimentation à découpage](Alim_découpage)
 
-Les capteurs et sensors
+Les filtres
+  * [Circuit RC : Passe bas et passe haut](RC_Circuit)
+  * [Circuit RC : Charge et décharge](RC_Circuit_charge)
+  * [Circuit RL : Passe bas et passe haut](RL_Circuit)
+
+**Les capteurs et sensors**
 
 * [Accéléromètre](Accelerometer)
 * [Magnétomètre](Magnetometer)
