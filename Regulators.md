@@ -42,7 +42,13 @@ Mais on distingue 3 pattes qui correspondent à :
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/6beca01a-a256-43b4-9b22-9e4fc6d6778c)
 
-Exemple d'utilisation avec un régulateur de type 7812, où un condensateur a été ajouté à l'entrée du régulateur, et un second à sa sortie (on peut parfois se passer de ce dernier pour les régulateurs positifs, mais il est conseillé de garder ce bon réflexe qui consiste à le prévoir) :
+Exemple d'utilisation avec un régulateur de type 7812, où un condensateur a été ajouté à l'entrée du régulateur **qui va aider à atténuer les interruptions de l'approvisionnement et les distorsions à basse fréquence** On peut aussi rajouter un second condensateur de 1uF en parallèle afin de filtrer les bruits à haute fréquence de l'alimentation, et un second à sa sortie (on peut parfois se passer de ce dernier pour les régulateurs positifs, mais il est conseillé de garder ce bon réflexe qui consiste à le prévoir) :
 Ce type de régulateur dispose d'une entrée (sur deux fils), et une sortie (aussi sur deux fils). Comme un des deux fils de l'entrée est commun à l'un des deux fils de sortie (la masse), on ne retrouve que trois pattes sur le composants : l'entrée, la masse et la sortie. On applique la tension à réguler entre la patte d'entrée et la patte de masse, et on récupère la tension régulée entre la patte de sortie et la patte de masse.
+
+Concernant les valeurs des condensateurs il faut se référencer à l'application circuit du fabricant : 
+On peut aussi utiliser des condensateurs plus gros mais éviter de prendre des condensateurs plus petit que ceux recommandés par le fabricant.
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/5a88ea13-d2a2-4d50-b1d3-005b67939b69)
+
 
 
