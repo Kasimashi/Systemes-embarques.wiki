@@ -95,6 +95,7 @@ Les filtres
 * [PWM](PWM)
 * [RTC](RTC)
 * [Les communcations séries](SERIAL_INTRO)
+- [L'ADC](ADC)
 - [L'UART](UART)
 - [Le SPI](SPI)
 - [L'I2C](I2C)
