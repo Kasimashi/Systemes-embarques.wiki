@@ -57,6 +57,7 @@
 * [Onduleur](Onduleur)
 * [Alimentation Linéaire/Continue](Alim_continue)
 * [Alimentation à découpage](Alim_découpage)
+* [Le Trigger de Schmitt](Schmitt_Trigger)
 
 Les filtres
   * [Circuit RC : Passe bas et passe haut](RC_Circuit)
