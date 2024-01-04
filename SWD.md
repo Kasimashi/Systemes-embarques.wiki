@@ -8,6 +8,7 @@ Le protocole SWD n'a que 2 broches à savoir
 
 - SWDIO (Serial Wire Data Input Output : la ligne de données) et
 - SWCLK (Serial Wire Clock : la ligne d'horloge)
+- SWO (Serial Wire Output) (Optionnel) qui utilise le protocole SWV (Serial Wire Viewer) : Plus d'info : https://www.codeinsideout.com/blog/stm32/swv/ 
 
 ![image](https://user-images.githubusercontent.com/62567511/219867443-7b770fbd-4cdf-4689-89b3-bb311161a633.png)
 
