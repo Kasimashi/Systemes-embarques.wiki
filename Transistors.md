@@ -28,6 +28,14 @@ Un transistor fonctionne comme tuyau (canal) qui laisse ou pas passer le courant
 Si le courant est nul sur la base le transistor ne laisse pas passer le courant entre la source et le drain.
 Plus le courant augmente plus les électrons pourront circuler entre la source et le drain : le courant passe.
 
+Ils se divisent également en deux catégories : 
+- les MOSFET à enrichissement. Ils sont les plus utilisés du fait de leur non conduction en l'absence de polarisation, de leur forte capacité d'intégration ainsi que pour leur fabrication plus aisée.
+- les MOSFET à appauvrissement. Ceux-ci se caractérisent par un canal conducteur en l'absence de polarisation de grille ().canal conducteur en l'absence de polarisation de grille ().
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/58820b79-6deb-4289-bfc9-111b62629b47)
+
+On distingue deux types de transistors MOSFET : ceux à canal P (**Flèche sortante**) et ceux à canal N (**Flèche rentrante**).
+Leurs comportements diffèrent ensuite suivant s'il sont dopé P ou N : 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/7787449b-73ba-46e4-8719-e4fe37eaf5fe)
 
 ### MOSFETs à enrichissement
