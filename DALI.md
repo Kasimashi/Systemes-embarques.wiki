@@ -117,7 +117,8 @@ On retrouve plusieurs types de spécification comme par exemple :
 - Part 105 : Firmware update (etc ...)
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/467a149a-37ab-441b-ab88-3603e8248c74)
 
-Les échanges d'information se font sous forme de trames à la vitesse de 1200 bit/s. Les bits sont codés en biphasé (codage de type Manchester), , le 0 logique correspond à une transition négative, le 1 logique, à une transition positive. Chaque période de bit dure 833,33 µs et chaque demi-bit dure 416,67 µs. Les temps de période d'un demi-bit sont importants puisque le codage Manchester nécessite des transitions de deux bits pour chaque bit de données logiques.
+Les échanges d'information se font sous forme de trames à la **vitesse de 1200 bit/s**. Les bits sont codés en biphasé (**codage de type Manchester**), **le 0 logique correspond à une transition négative, le 1 logique, à une transition positive**. Chaque période de bit dure 833,33 µs et chaque demi-bit dure 416,67 µs. Les temps de période d'un demi-bit sont importants puisque le codage Manchester nécessite des transitions de deux bits pour chaque bit de données logiques.
+Le bit de poids fort(MSB) est envoyé en premier.
 
 ## DALI 1
 
@@ -288,5 +289,6 @@ Ex: Diagramme de fonctionnement d'un ballast (AN809)
 
 - https://www.dali-alliance.org/dali/standards.html
 - https://www.dali-alliance.org/downloads/
+- https://www.silabs.com/documents/public/application-notes/an1220-efr32-dali.pdf
 
 
