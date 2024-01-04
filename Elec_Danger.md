@@ -12,6 +12,22 @@ On protège les personnes d'une électrocution à l’aide d’une prise de Terr
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/18af1f59-a422-4fb5-9991-f58b9fbc1ab5)
 
+Exemple : 
+
+Un lave-linge présente un défaut d'isolation. Par détérioration de la gaine isolante, le fil de phase dénudé, touche la carcasse métallique de l'appareil.
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/800e8c4a-f553-4064-a79d-6c57a2b67861)
+
+L'utilisateur qui touche la carcasse métallique est traversé par un courant de fuite. Ce courant rejoint le fil de neutre en passant par le corps, puis par la terre. L'utilisateur peut s'électrocuter.
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/fce3096d-1e55-4a09-bb37-6a6be021bc85)
+
+Un courant de fuite passe de la carcasse à la terre. Si la prise de terre est bonne, c'est-à-dire si la résistance de la prise de terre est inférieure à celle du corps humain, l'intensité du courant de fuite sera plus grande dans la prise de terre que dans le corps humain. L'utilisateur sera partiellement protégé.
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/ee1c1fa4-a576-47da-a998-8557cacf67f5)
+
+Si un courant de fuite existe, le courant dans le fil neutre a une intensité plus faible que dans le fil de phase. Le disjoncteur différentiel est capable de détecter cette différence.
+
 La prise de **terre**, associée au **disjoncteur différentiel**, assure la protection des personnes.
 
 ## Pour les installations : l’incendie.
