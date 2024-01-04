@@ -1,5 +1,7 @@
 # Codage Manchester
 
+Le codage Manchester est un codage synchrone, ce qui signifie que, outre les données à transmettre, les signaux transmis intègrent également l'horloge de synchronisation nécessaire à leur décodage.
+
 Valeurs à coder | Valeurs transmise
 -- | --
 0 logique | transition du niveau bas vers le niveau haut
