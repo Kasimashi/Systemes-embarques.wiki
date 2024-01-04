@@ -61,7 +61,9 @@
 * [Le Trigger de Schmitt](Schmitt_Trigger)
 
 **Transmission des données**
+  * [Codage Manchester](Codage_Manchester)
   * [Signaux différentielles](Differentiel_signal)
+
 
 **Les filtres**
   * [Circuit RC : Passe bas et passe haut](RC_Circuit)
