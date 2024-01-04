@@ -12,6 +12,7 @@
 
 * [Puces de Silicium - Circuit intégré](Silicium)
 * [Porte Logique et transistors](Porte_Logique_Transistors)
+* [La Bascule RS](RS_FLIPFLOP)
 * [La Bascule D](D_FLIPFLOP)
 * [Architecture des microprocesseurs](Microprocessors_architecture)
   * [Harvard](Microprocessors_architecture_Hardvard)
