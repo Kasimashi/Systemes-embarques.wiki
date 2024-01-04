@@ -66,6 +66,7 @@ Les filtres
 
 **Electricité**
 
+* [Electricité Domestique](Elec_domestique)
 * [Facteur de puissance λ](Power_Factor)
 
 **Les capteurs et sensors**
