@@ -41,11 +41,16 @@ Direct Arc Power Control (DAPC)| A method that immediately sets an individual or
 Scene| A configurable preset lighting level.
 Building Management System (BMS)| A computer-based control system installed in buildings that controls and monitors the mechanical and electrical equipment of a building.
 
-## Niveau logique
+## Spécification électrique
+Le bus DALI fonctionne sur une plage de tension nominale comprise entre 0 V et 20,5 V et une plage de tension maximale absolue entre -6,5 V et 22,5 V. La chute de tension maximale autorisée aux bornes du bus est de 2 V. Le courant maximum du bus DALI est de 250 mA, chaque unité du bus étant limitée à une consommation de courant maximale de 2 mA.
+
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/3731b5ff-87a0-4d3c-a13c-fdcaa11003c7)
 
 Le niveau logique « haut » d'un dispositif de contrôle se situe entre 10 V et 22,5 V. Un niveau logique « bas » se situe entre 0 V et 4,5 V. La région de tension seuil (non définie) se situe entre 4,5 V et 10 V (voir la figure ci-dessous).
 
-![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/3731b5ff-87a0-4d3c-a13c-fdcaa11003c7)
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/4ed47aa4-e94c-4fb1-972a-1546907fc0f7)
+
 
 
 ## Branchement "type"
