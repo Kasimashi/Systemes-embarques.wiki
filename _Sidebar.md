@@ -60,7 +60,10 @@
 * [Alimentation à découpage](Alim_découpage)
 * [Le Trigger de Schmitt](Schmitt_Trigger)
 
-Les filtres
+**Transmission des données**
+  * [Signaux différentielles](Differentiel_signal)
+
+**Les filtres**
   * [Circuit RC : Passe bas et passe haut](RC_Circuit)
   * [Circuit RC : Charge et décharge](RC_Circuit_charge)
   * [Circuit RL : Passe bas et passe haut](RL_Circuit)
