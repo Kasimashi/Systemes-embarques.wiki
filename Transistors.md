@@ -24,6 +24,12 @@ De plus ils sont plus petit et simple à fabriquer.
 
 **Ce type de transistor se pilote en tension.**
 
+Un transistor fonctionne comme tuyau (canal) qui laisse ou pas passer le courant suivant le courant qui arrive au niveau de la grille.
+Si le courant est nul sur la base le transistor ne laisse pas passer le courant entre la source et le drain.
+Plus le courant augmente plus les électrons pourront circuler entre la source et le drain : le courant passe.
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/7787449b-73ba-46e4-8719-e4fe37eaf5fe)
+
 ### MOSFETs à enrichissement
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/c6e75f89-277d-4723-9460-dbf2b38ca524)
@@ -45,18 +51,3 @@ Par exemple pour le transistor IRLML6344 (https://www.infineon.com/dgdl/irlml634
 
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/a596035e-5b4e-4856-8f0a-cf9993638a11)
-
-### Transistor NMOS & PMOS
-
-Un transistor fonctionne comme tuyau (canal) qui laisse ou pas passer le courant suivant le courant qui arrive au niveau de la grille.
-Si le courant est nul sur la base le transistor ne laisse pas passer le courant entre la source et le drain.
-Plus le courant augmente plus les électrons pourront circuler entre la source et le drain : le courant passe.
-
-On peux aussi parler de collecteur,base et émetteur pour désigner la source, la grille, et le drain.
-
-- Le transistor NMOS (NPN)
-
-- Le transistor PMOS (PNP)
-
-![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/7787449b-73ba-46e4-8719-e4fe37eaf5fe)
-
