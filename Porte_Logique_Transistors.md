@@ -64,7 +64,11 @@ Voici sa représentation en circuit PMOS
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/01febbc0-5f41-4f16-b6b5-67dcd3138b04)
 
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/c83460f6-b2e4-4553-92d3-c7bc7798386b)
+
 
 ## XNOR
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/3f5d148e-8080-4a18-8314-81685404d3c5)
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/abe2fc80-dcd7-4917-9450-dd386a8d6f0a)
