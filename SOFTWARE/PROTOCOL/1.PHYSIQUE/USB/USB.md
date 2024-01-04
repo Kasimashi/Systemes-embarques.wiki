@@ -11,5 +11,42 @@ Ces technologies sont rétrocompatible.
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/3daa2827-1ce5-493a-a27f-b068191c2933)
 
+## USB : Type A,B
 
+La liaison USB (Universal Serial Bus) est un bus série qui permet la connexion à chaud des périphériques sur les ordinateurs. Le connecteur USB dispose de quatre fils :
+
+- une alimentation de +5V
+- La référence de tension GND
+- de deux signaux différentiels (D+ et D-)
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/1337e0d1-81a5-4ca3-a75a-2ace09de3982)
+
+### Les signaux
+
+Les chronogrammes de transmissions sont différents du protocole RS232 dans le sens où les signaux respectent le codage NRZI (Non Retour à Zéro Inversé) : un niveau logique 1 (NL1) est représenté par un non changement d'état du signal alors qu'un NL0 entraîne un changement d'état.
+
+On utilise habituellement les lettres J et K pour définir ces changements d'état :
+
+- Etat J : D- > D+ d'au moins 200 mV
+- Etat K : D+ > D- d'au moins 200 mV
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/28d72024-2e91-40ba-bb33-fa2fa0aa9316)
+
+Une trame de transmission commence par un mot de start de 8 bits (00000001) et deux bits de stop (EOP= 11).
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/ebae9a24-930a-42de-9c35-d90308fabbf9)
+
+
+## Vitesse de transmission
+
+La vitesse de transmission dépend de la norme.
+
+Version | USB 1.0 | USB 1.1 | USB 2.0 | Wireless USB | USB 3.0 | USB 3.1
+-- | -- | -- | -- | -- | -- | --
+Année | 1996 | 1998 | 2000 | 2005 | 2008 | 2013
+Débit | 1,5 Mbit/s(0,19 Mo/s) | 12 Mbit/s(1,5 Mo/s) | 480 Mbit/s (60 Mo/s) | 480 Mbit/s (60 Mo/s) | 5 Gbit/s(600 Mo/s) | 10 Gbit/s (1,2 Go/s)
+
+## USB : Type C
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/d51eb444-4bca-4f57-91c7-b240b45fc3d4)
 
