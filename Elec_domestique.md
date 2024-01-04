@@ -1,12 +1,5 @@
 # Electricité domestique
 
-## Raccordement électrique
-
-| Type  | Couleur          | 
-| :--------------- |:---------------:|
-| La phase | généralement sombre (noir, marron, rouge…) |
-| La terre | de couleurs striées vert et jaune |
-| Le neutre | de couleur bleue |
 
 ## Elément d'une installation électrique d'une maison
 
@@ -69,4 +62,18 @@ Chaques recepteurs doivent être branché avec la phase (de couleur rouge, marro
 
 ![http://clausschimphycol.chez-alice.fr/Images/Electricite/circuitdomestique.jpg](http://clausschimphycol.chez-alice.fr/Images/Electricite/circuitdomestique.jpg)
 
+
+## Raccordement électrique
+
+Derrière le tableau de répartition on peut y brancher les prises électriques : ou différents équipements
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/f1b5c4ae-0e58-4c71-a0d8-416c5ab3ed99)
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/51a15b9e-2fba-4795-955e-29e2665d868b)
+
+| Type  | Couleur          | Plus |
+| :--------------- |:---------------:|:---------------:|
+| La phase | généralement sombre (noir, marron, rouge…) | La phase est le câble électrique qui permet d'apporter le courant électrique dans l'installation, pour faire fonctionner un appareil |
+| La terre | de couleurs striées vert et jaune | Grâce à une prise de terre **obligatoire**, le courant qui s'échappe est directement dirigé vers la terre, minimisant l'impact de la décharge électrique. Aussi, en cas d'incident ou de fuite de courant, la prise de terre obligatoire va actionner le disjoncteur différentiel qui va alors couper le courant |
+| Le neutre | de couleur bleue | sert de point de référence. La phase aura un potentiel électrique variable d’un appareil à un autre alors que le neutre restera toujours avec un potentiel électrique nul comme une prise sol, c’est-à-dire à 0 Volt. |
 
