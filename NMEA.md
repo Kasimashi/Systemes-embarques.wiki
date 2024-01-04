@@ -21,18 +21,7 @@ Exemple :
 
 `$GPGGA,064036.289,4836.5375,N,00740.9373,E,1,04,3.2,200.2,M,,,,0000*0E`
 
-## Talker ID
-
-Le type d'équipement à l'origine du signal (talker id) est défini par les deux caractères qui suivent le $. 
-
-Les principaux préfixes sont :
-
-- BD ou GB - Beidou ;
-- GA - Galileo
-- GP - GPS
-- GL - GLONASS
-
-Le préfixe GN est utilisé dans le cas de signaux mixés GPS + GLONASS.
+Pour décoder ce style de trame on peut utiliser ce document : https://www.sparkfun.com/datasheets/GPS/NMEA%20Reference%20Manual-Rev2.1-Dec07.pdf 
 
 ## NMEA 2000
 
