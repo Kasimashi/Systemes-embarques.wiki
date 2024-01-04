@@ -75,6 +75,7 @@ L'installation DALI est reliée par 3 fils pour l'alimentation :
 et d'un bus de donnée DALI constitué de 2 fils 
 - DALI +
 - DALI -
+
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/e7f4bd3d-8b8e-4a2d-bbb0-55a2c27a3be6)
 
 Le câblage peut se faire suivant une topologie de type bus ou de type étoile ou de type mixte (association des deux types).
