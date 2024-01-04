@@ -8,7 +8,8 @@ Pourtant, jusqu’à 60 % de ces consommations pourraient être économisées gr
 
 Le protocole DALI entre un contrôleur et des luminaires est une de ces technologies. Il permet une gestion optimale de l’éclairage par l'intermédiaire d'un bus appelé ligne DALI. L’allumage, l’extinction et la variation de l’éclairage sont commandés via cette ligne
 
-![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/9bc752ed-b563-4546-a3a8-9de2e063fe79)
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/89d11739-d064-467e-84fd-b424aaa27a8f)
+
 
 DALI (**Digital Addressable Lighting Interface**) est un protocole ouvert et standard (IEC 62386) développé et soutenu par différents constructeurs(PHILIPS LIGHTING, SANDER , SEMTEC, etc ...) de ballasts électroniques, qui permet de gérer une installation d'éclairage par l'intermédiaire d'un bus de communication à deux fils.
 
@@ -80,6 +81,15 @@ Avec une section de câble de 2,5 mm², il est possible d'atteindre une longueur
 
 # Le protocole DALI
 
+La spécification DALI basé sur **IEC62386** est payante :  [DALI Specification](https://webstore.iec.ch/searchform&q=62386#)
+
+On retrouve plusieurs types de spécification comme par exemple : 
+- Part 101 : System
+- Part 102 : Control gear
+- Part 103 : Control devices
+- Part 105 : Firmware update (etc ...)
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/467a149a-37ab-441b-ab88-3603e8248c74)
+
 Les échanges d'information se font sous forme de trames à la vitesse de 1200 bit/s. Les bits sont codés en biphasé (codage de type Manchester), , le 0 logique correspond à une transition négative, le 1 logique, à une transition positive. Chaque période de bit dure 833,33 µs et chaque demi-bit dure 416,67 µs. Les temps de période d'un demi-bit sont importants puisque le codage Manchester nécessite des transitions de deux bits pour chaque bit de données logiques.
 
 ## DALI 1
@@ -120,14 +130,11 @@ Une fois que le dispositif de contrôle a terminé la transmission de la trame, 
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/0cbd86ed-3a6a-4d03-af82-313876fbfe84)
 
+## Part 102 : Control GEAR 
 
+Quelques informations sur le part 102 : 
 
-
-
-
-
-
-## Commandes DALI
+### Commandes DALI
 
 Command | Opcode | Description
 -- | -- | --
