@@ -1,10 +1,26 @@
 # Electricité domestique
 
+## Raccordement électrique
+
+| Type  | Couleur          | 
+| :--------------- |:---------------:|
+| La phase | généralement sombre (noir, marron, rouge…) |
+| La terre | de couleurs striées vert et jaune |
+| Le neutre | de couleur bleue |
+
+## Elément d'une installation électrique d'une maison
+
 Les principaux éléments d'une installation électrique domestique sont :
 
-- On trouve le poste de distribution électrique (transformateur): permet d'abaisser la tension de 20000V à une tension de 230V qui sera acceptable par l'abonné). Ce dernier se trouve sur le domaine public
+- On trouve le poste de distribution électrique (transformateur): permet d'abaisser la tension de 20000V à une tension de 230V qui sera acceptable par l'abonné). Ce dernier se trouve sur le domaine public.
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/df13030a-5131-47d0-b424-1be9c70136c5)
+
 - Le point de raccordement ou coffret coupe circuit principal individuel: raccordé au 230V du poste de distribution qu'on retrouve devant chez soi.
 Il comporte des fusibles pour la protection de la ligne publique et permet au gestionnaire du réseau de découpler l'installation individuel du réseau publique en cas de besoin.
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/5f707463-d3cc-4f03-a63d-8aff59f4c087)
+
 - Le point de raccordement est relié par un conduit souvent enterré (dans un tube pour protection des cables (TPC) ou aerien ) à l'habitation.
 ![https://www.electroplast.nl/l/en/library/download/urn:uuid:58d689a0-61a1-440c-b88d-a3f6030927fb/tpc-flexibele-kabelbeschermbuis-004](https://www.electroplast.nl/l/en/library/download/urn:uuid:58d689a0-61a1-440c-b88d-a3f6030927fb/tpc-flexibele-kabelbeschermbuis-004.jpg)
 
@@ -19,7 +35,12 @@ Maintenu et exploité par le gestionnaire du réseau de distribution (ENEDIS).
 Il protège contre de possibles anomalies dans l'installation mais n'assure pas la sécurité des personnes ! Ce dernier marque la limite entre le domaine publique et privée.
 Tout les installations en aval du point de livraison est à la charge de l'occupant.
 
-Le tableau de répartation est le point de départ des différents circuit électrique de la maison.
+## Tableau de répartition 
+
+Le tableau de répartition est le point de départ des différents circuit électrique de la maison.
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/af504906-48c0-43c1-82c0-31543b377316)
+
 Circuit de chauffage, éclairage, prise etc ...
 
 On y trouve :
@@ -48,10 +69,4 @@ Chaques recepteurs doivent être branché avec la phase (de couleur rouge, marro
 
 ![http://clausschimphycol.chez-alice.fr/Images/Electricite/circuitdomestique.jpg](http://clausschimphycol.chez-alice.fr/Images/Electricite/circuitdomestique.jpg)
 
-## Raccordement électrique
 
-| Type  | Couleur          | 
-| :--------------- |:---------------:|
-| La phase | généralement sombre (noir, marron, rouge…) |
-| La terre | de couleurs striées vert et jaune |
-| Le neutre | de couleur bleue |
