@@ -117,7 +117,7 @@ On retrouve plusieurs types de spécification comme par exemple :
 - Part 105 : Firmware update (etc ...)
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/467a149a-37ab-441b-ab88-3603e8248c74)
 
-Les échanges d'information se font sous forme de trames à la **vitesse de 1200 bit/s**. Les bits sont codés en biphasé (**codage de type Manchester**), **le 0 logique correspond à une transition négative, le 1 logique, à une transition positive**. Chaque période de bit dure 833,33 µs et chaque demi-bit dure 416,67 µs. Les temps de période d'un demi-bit sont importants puisque le codage Manchester nécessite des transitions de deux bits pour chaque bit de données logiques.
+Les échanges d'information se font sous forme de trames à la **vitesse de 1200 bit/s**. Les bits sont codés en biphasé (**codage de type Manchester**), **le 0 logique correspond à une transition négative, le 1 logique, à une transition positive**. Chaque période de bit dure 833,33 µs et chaque demi-bit dure 416,67 µs qu'on appellera TE par la suite. Les temps de période d'un demi-bit sont importants puisque le codage Manchester nécessite des transitions de deux bits pour chaque bit de données logiques.
 Le bit de poids fort(MSB) est envoyé en premier.
 
 ## DALI 1
@@ -144,6 +144,10 @@ La requête contient 19 bits : 1 bit de start + 1 octet d'adresse + 1 octet de d
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/9b0364a5-c523-4707-9480-57b25e91ff07)
 
+Exemple : 
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/efa5bc41-276d-4143-99f5-db94a3ff4a14)
+
 ### Backward Frame
 
 La réponse contient 11 bits : 1 bit de start + 1 octet de donnée + 2 bits de stop.
@@ -153,10 +157,17 @@ La réponse contient 11 bits : 1 bit de start + 1 octet de donnée + 2 bits de s
 Une trame Backward est le paquet de réponse transmis de l'équipement de contrôle au dispositif de contrôle. Une trame backward se compose du bit de start, d'un octet de données et d'une condition d'arrêt (voir la figure ci-dessus). Une trame backward, comprenant les bits de start et de stop, dure 9,95 ms (environ 24 périodes d'un demi-bit). 
 L'octet de données peut avoir n'importe quelle valeur, en fonction de la commande émise par le dispositif de contrôle. Si l'octet de données d'une trame arrière est 0xFF, la réponse est considérée comme un « oui ». Si une réponse est attendue et que le bus reste inactif, la réponse est considérée comme un « non ».
 
+Exemple : 
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/d66dbe8b-886d-47e5-a11c-dabc840f04b0)
+
+
 ### Timing 
 Une fois que le dispositif de contrôle a terminé la transmission de la trame, l'appareillage de commande doit commencer à transmettre la trame vers l'arrière au plus tôt 5,5 ms (environ 14 demi-bits) et au plus tard 10,5 ms (environ 25 demi-bits). Une fois la trame arrière reçue dans son intégralité, l'appareil de contrôle doit attendre un minimum de 2,4 ms (environ six périodes d'un demi-bit) avant de transmettre la trame forward suivante.
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/0cbd86ed-3a6a-4d03-af82-313876fbfe84)
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/64d1466e-230b-4b69-ad46-a3404c1e70f4)
 
 ## Part 102 : Control GEAR 
 
