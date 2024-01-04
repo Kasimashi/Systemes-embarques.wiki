@@ -17,11 +17,11 @@ La valeur moyenne d'un PWM est basé sur un signal à dent de scie et une valeur
 Le temps de cycle (duty cycle) est défini ainsi :
 
 
-`duty cycle = (pulse on time (Ton) / pulse switching period (Ts)) * 100`
+$$duty cycle = (\frac{pulse on time (Ton)}{pulse switching period (Ts)}) \times 100$$
 
 Ou 
 
-` pulse switching period (Ts) = 1/PWM switching frequency`
+$$pulse switching period (Ts) = \frac{1}{PWM switching frequency}$$
 
 ![Duty_cycle](https://i.ytimg.com/vi/ERMAPLVG8Z8/maxresdefault.jpg)
 
@@ -47,27 +47,27 @@ Les formules suivantes permettent de calculer la période du PWM :
 
 Pour un mode upcounting ou downcounting :
 
-` PWMPeriod = (1+ARR) * (Clock Period of Timer)/(1+ Prescaler)`
+$$PWMPeriod = (1+ARR) * (Clock Period of Timer)/(1+ Prescaler)$$
 
 Pour un mode center-counting-mode :
 
-` PWMPeriod = 2 * ARR * (Clock Period of Timer)/(1+ Prescaler)`
+$$PWMPeriod = 2 * ARR * (Clock Period of Timer)/(1+ Prescaler)$$
 
 Pour le PWM duty cycle, suivant le mode du PWM et le bit de polarité, le duty cycle de la sortie principale OC en mode upcounting ou downcounting est :
 
-` Duty cycle = CRR / (ARR + 1) `
+$$Duty cycle = CRR / (ARR + 1)$$
 
 ou de son complémentaire 
 
-` Duty cycle = 1- CRR / (ARR + 1)`
+$$Duty cycle = 1- CRR / (ARR + 1)$$
 
 Pour le mode center-counting on a :
 
-` Duty cycle = (CRR / ARR) `
+$$Duty cycle = (CRR / ARR)$$
 
 ou de son complémentaire
 
-` Duty cycle = 1 - (CRR / ARR) `
+$$Duty cycle = 1 - (CRR / ARR)$$
 
 Dans le mode center aligned , quand le registre CCR est à 0 ou le registre ARR, OCREF est 1 ou 0. Cela dépend du mode PWM.
 
