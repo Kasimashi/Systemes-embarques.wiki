@@ -23,6 +23,13 @@ La technologie numérique utilisée par DALI permet :
 - de mémoriser 16 ambiances d’éclairement (scénarios de commande et de gestion)
 - de connaître l’état de l’installation : remontées individuelles d’état des lampes
 
+[Zhaga](http://www.zhagastandard.org/) est un consortium créé en février 2010. Il regroupe plus de 190 entreprises dans le domaine de l’éclairage. Objectif : créer un standard afin de permettre l’interchangeabilité entre les produits conçus par différents fabricants.
+Le D4i est une extension du programme de certification DALI 2. Zhaga s’est associé à DiiA (Digital Illumination Interface Alliance) pour créer une certification unique : le [D4i](https://www.dali-alliance.org/d4i) dédiée aux luminaires intelligents et l’IoT (Internet of Things) afin de garantir une interopérabilité des luminaires, des capteurs, et des nœuds de communication de marques différentes.
+Ainsi, les drivers compatibles D4i ont la capacité de stocker et de récupérer des données des luminaires, d’énergie et de diagnostic. Le tout dans un format standardisé.
+
+Par exemple, il permet à un fabricant d’intégrer des données sur le luminaire et lorsque celui-ci est installé. Les données sont facilement accessibles au réseau de contrôle de l’éclairage afin de superviser cet appareil.
+Aujourd’hui cette standardisation D4i est surtout appliquée aux luminaires extérieurs. Les applications intérieures étant un travail encore en cours.
+
 ## Glossaire
 
 Command | Description
