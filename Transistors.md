@@ -59,3 +59,7 @@ Par exemple pour le transistor IRLML6344 (https://www.infineon.com/dgdl/irlml634
 
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/a596035e-5b4e-4856-8f0a-cf9993638a11)
+
+## Références 
+
+https://www.crepp.org/wp-content/uploads/2016/02/TEC.pdf
