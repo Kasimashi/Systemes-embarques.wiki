@@ -27,6 +27,9 @@ La technologie numérique utilisée par DALI permet :
 Le D4i est une extension du programme de certification DALI 2. Zhaga s’est associé à DiiA (Digital Illumination Interface Alliance) pour créer une certification unique : le [D4i](https://www.dali-alliance.org/d4i) dédiée aux luminaires intelligents et l’IoT (Internet of Things) afin de garantir une interopérabilité des luminaires, des capteurs, et des nœuds de communication de marques différentes.
 Ainsi, les drivers compatibles D4i ont la capacité de stocker et de récupérer des données des luminaires, d’énergie et de diagnostic. Le tout dans un format standardisé.
 
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/bb7d8f73-3b6e-4570-ab52-56fa7bb5f3b4)
+
+
 Par exemple, il permet à un fabricant d’intégrer des données sur le luminaire et lorsque celui-ci est installé. Les données sont facilement accessibles au réseau de contrôle de l’éclairage afin de superviser cet appareil.
 Aujourd’hui cette standardisation D4i est surtout appliquée aux luminaires extérieurs. Les applications intérieures étant un travail encore en cours.
 
