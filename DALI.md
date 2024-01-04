@@ -89,6 +89,21 @@ La polarité est indifférente lors du raccordement (limitation des erreurs de c
 La section minimale des câbles à utiliser dépend de la longueur du réseau
 Avec une section de câble de 2,5 mm², il est possible d'atteindre une longueur de 300*2,5/1,5 = 500 mètres
 
+## Les groupes DALI
+
+Les groupes permettent de regrouper plusieurs appareils DALI sur la même ligne, ce qui permet aux appareils d'effectuer une action ensemble.
+
+Chaque appareil DALI peut être affecté à un ou plusieurs groupes. Ce regroupement permet d'envoyer des commandes en groupes, tous les membres du groupe réagissant à une commande de groupe individuelle. Si un appareil ne fait pas partie du groupe, il sera ignoré.
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/70ad668a-ee0a-480f-bc24-09aaf7f957a4)
+
+## Les scènes DALI
+
+Une scène est un "niveau d'arc" configurable qui peut être appliqué à un équipement de commande électronique (ECG). Un ECG peut avoir jusqu'à 12 valeurs de scène. Les scènes peuvent recevoir une étiquette pour chaque scène de chaque groupe DALI. Lorsqu'une commande de scène est envoyée via la ligne DALI, chaque appareil DALI reçoit la commande et vérifie sa mémoire. S'il a une action stockée, le dispositif DALI exécutera l'action, sinon il ignorera la commande.
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/b47abdba-4e16-4130-bcb6-2f70cddc5179)
+
+
 # Le protocole DALI
 
 La spécification DALI basé sur **IEC62386** est payante :  [DALI Specification](https://webstore.iec.ch/searchform&q=62386#)
