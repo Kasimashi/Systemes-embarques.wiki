@@ -48,4 +48,10 @@ Chaques recepteurs doivent être branché avec la phase (de couleur rouge, marro
 
 ![http://clausschimphycol.chez-alice.fr/Images/Electricite/circuitdomestique.jpg](http://clausschimphycol.chez-alice.fr/Images/Electricite/circuitdomestique.jpg)
 
+## Raccordement électrique
 
+| Type  | Couleur          | 
+| :--------------- |:---------------:|
+| La phase | généralement sombre (noir, marron, rouge…) |
+| La terre | de couleurs striées vert et jaune |
+| Le neutre | de couleur bleue |
