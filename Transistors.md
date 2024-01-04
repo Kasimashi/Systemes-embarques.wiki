@@ -20,6 +20,12 @@ Moyen mémo : N**P**N P**N**P :
 
 ## Transistor MOSFET
 
+### Historique 
+
+Le MOSFET a été conçu de façon théorique en 1920 par Julius Edgar Lilienfeld qui le breveta comme étant un composant servant à contrôler le courant. Cependant, la technologie nécessaire à sa construction ne fut pas disponible avant 1950. En effet, les caractéristiques du MOSFET requièrent des techniques de fabrication non disponibles à cette époque. L'avènement des circuits intégrés permit sa réalisation. Ainsi, M.M Atalla et Dawon Khang des laboratoires Bell construisirent le premier MOSFET en 1960 qui fera son apparition dans les circuits intégrés en 1963. Peu après, l'élaboration de la technologie CMOS assura le futur commercial et technologique du MOSFET en électronique intégrée
+
+### Introduction
+
 Acronyme de Metal Oxide Semiconductor Field Effect Transistor : C'est à dire Transistor à effet de champ à grille isolée.
 Les MOSFET offrent les mêmes capacités que les transistors bipolaires mais sont contrôlés par la tension à la borne de la grille plutôt que par le courant, ce qui leur permet d'utiliser beaucoup moins d'énergie pour s'allumer.
 De plus ils sont plus petit et simple à fabriquer. 
