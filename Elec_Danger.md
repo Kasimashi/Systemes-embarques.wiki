@@ -12,7 +12,7 @@ On protège les personnes d'une électrocution à l’aide d’une prise de Terr
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/18af1f59-a422-4fb5-9991-f58b9fbc1ab5)
 
-
+La prise de **terre**, associée au **disjoncteur différentiel**, assure la protection des personnes.
 
 ## Pour les installations : l’incendie.
 
@@ -24,3 +24,5 @@ Si un trop grand nombre d’appareils électriques est branché sur la même pri
 Le risque d’incendie est évité à l’aide de fusibles et d’un disjoncteur thermique à maximum d’intensité comme le montre cette installation moderne :
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/a5bf64de-c8e4-444b-8979-2f96037cbb41)
+
+Les **fusibles** et le **disjoncteur** à maximum de courant protègent les installations des surintensités, en particulier celles provoquées par un court-circuit.
