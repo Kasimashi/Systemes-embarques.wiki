@@ -64,6 +64,10 @@ Les filtres
   * [Circuit RC : Charge et décharge](RC_Circuit_charge)
   * [Circuit RL : Passe bas et passe haut](RL_Circuit)
 
+**Electricité**
+
+* [Facteur de puissance λ](Power_Factor)
+
 **Les capteurs et sensors**
 
 * [Accéléromètre](Accelerometer)
