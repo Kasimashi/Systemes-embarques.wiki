@@ -68,6 +68,8 @@ Attention si vous chauffez trop le flux s'évapore et va vous compliquer la tâc
 
 #### Composant plus petit
 
+Utiliser du flux, de la pâte à souder et un pistolet à air chaud
+
 https://youtube.com/shorts/oYvlWIE9Ajc?si=-5bMH-2as6sHmMuI
 
 ## Le désoudage
