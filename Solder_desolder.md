@@ -1,4 +1,4 @@
-# La soudure
+# La soudure / brasure
 
 Une belle soudure est une soudure "brillante".
 
@@ -26,6 +26,8 @@ Dans le fil d'étain il y a à cœur du flux qui permet d'empêcher le contact a
 
 Le flux ou Pâte de flux aide à la diffusion de la chaleur.
 
+https://youtube.com/shorts/_P9Kl3c9CXU?si=y23DpoU8LyorOXoV
+
 ### Pistolet à air chaud
 
 Permet de chauffer une surface
@@ -45,6 +47,28 @@ Alcool Isopropylique
 Nettoyage ultra son.
 
 ## Le soudage
+
+### Composant traversants
+
+- Vissez les broches du composant dans les trous de montage correspondants afin que le composant s'adapte uniformément et fermement sur la carte PCB.
+- Soudez les broches des composants sur la carte PCB avec de la soudure, les joints de soudure doivent être pleins d'étain mais pas trop.
+- Coupez les épingles en excès avec une pince coupante.
+
+### Composant CMS (Monté en surface).
+
+#### Composant de taille moyenne à grande
+
+Si l'écartement entre les pattes n'est pas trop petit :  (Utiliser une pan biseauté)
+- Placer de l'étain (privilégier du sans plomb 0.8mm avec un fer à 230°C) sur une patte du composant (généralement en haut à droite).
+- A l'aide d'une pince à épiler (ESD de préférence) placer le composant et chauffer l'étain préalablement placé pour fixer le composant. 
+- Placer de l'étain sur la patte opposée. Pour figer le composant.
+- Placer une goutte d'étain sur le reste des pattes et effectuer un mouvement de bas en haut pour appliquer l'étain sur toutes les pattes
+
+Attention si vous chauffez trop le flux s'évapore et va vous compliquer la tâche ...
+
+#### Composant plus petit
+
+https://youtube.com/shorts/oYvlWIE9Ajc?si=-5bMH-2as6sHmMuI
 
 ## Le désoudage
 
