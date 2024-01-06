@@ -6,6 +6,8 @@
 
 Il vous faudra un peu de matériel.
 
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/c92bae6a-8bef-4546-8eb0-6aff10ddce19)
+
 - Fer à souder
 - Etain sans plomb (0.8mm)
 - Multimètre
@@ -13,9 +15,15 @@ Il vous faudra un peu de matériel.
 - Pince à épiler ESD (Electrostatique)
 - Pince coupante
 - Un microscope vidéo industriel ou loupe (binoculaire) / loupe . (optionnel)
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/fb6aff69-6ae5-49a2-8579-427273a3af6f)
+
 - Un tapis ESD (optionnel)
 - Du flux (recommandé)
 - Pompe à dessouder (recommandé)
+- Un médiator (optionnel) (à piquer à sa petite soeur qui fait de la guitare) permet d'ouvrir une coque de téléphone (car assez fin)
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/ddadd0e4-a4f2-456d-ae4c-fc2f414905ce)
 
 ### La préparation
 
