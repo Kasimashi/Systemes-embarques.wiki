@@ -1,8 +1,28 @@
-# La soudure / brasure
+# Assemblage d'une carte électronique à la main
 
-Une belle soudure est une soudure "brillante".
+## Avant de commencer
 
-## Le matériel 
+### Le matériel 
+
+Il vous faudra un peu de matériel.
+
+- Fer à souder
+- Etain sans plomb (0.8mm)
+- Multimètre
+- Tourne vis électronique
+- Pince à épiler ESD (Electrostatique)
+- Pince coupante
+- Un microscope vidéo industriel ou loupe (binoculaire) / loupe . (optionnel)
+- Un tapis ESD (optionnel)
+- Du flux (recommandé)
+- Pompe à dessouder (recommandé)
+
+### La préparation
+
+- Identifier le numéro et les composants suivants la liste des composants fournie (BOM : Bill of Material)
+- Vérifier la valeur des résistances au multimètre.
+- Vérifier la polarité et comment se monte les composant en avance
+
 ### Quel type d'étain pour l'électronique
 
 Les composants électroniques résiste jusqu'à un certain point à la chaleur, de l'**étain AVEC plomb** (210 degrés) est préférable à l'étain sans plomb car sa température de fusion est plus faible que celui sans plomb.
@@ -46,7 +66,9 @@ Alcool Isopropanol avec brosse à dent pour le nettoyage des soudures.
 Alcool Isopropylique 
 Nettoyage ultra son.
 
-## Le soudage
+## Le soudage/ La brasure
+
+Une belle soudure est une soudure "brillante".
 
 ### Composant traversants
 
