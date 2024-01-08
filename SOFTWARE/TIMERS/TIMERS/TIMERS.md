@@ -25,11 +25,11 @@ Par exemple si le registre ARR est à 4, le compteur va prendre les valeurs 0,1,
 Le compteur du timer forme en faites un signal triangulaire ou un signal à dent de scie. La période était controllé par la fréquence de l'horloge du compteur et de la valeur stocké dans le registre ARR.
 Pour un compteur "up-counting" et "down-counting", la période du signal à dent de scie est donnée par la formule :
 
-` Counting period = (1+ARR) * 1/fclk_cnt`
+$Countingperiod = (1+ARR) \times \frac{1}{f_{clkcnt}}$
 
 Pour un compteur "center-aligned counting" , la période du signal triangulaire est donnée par la formule :
 
-` Counting period = 2 * ARR * 1/fclk_cnt`
+$Countingperiod  = 2 * ARR * \frac{1}{f_{clkcnt}}`
 
 Le compteur d'un timer possède deux événements : overflow et underflow.
 Dans le mode "up-counting", l'overflow est atteint lorsque le compteur est remis à 0.
@@ -44,7 +44,7 @@ Le compteur du timer (CNT) est une valeur encodée sur 16 bits. Le registre de c
 Dans le STM32L, 4 canaux de sorties partagent le même compteur de timer. Malgrès que le timer compares la valeur du compteur avec 4 registres CCR simultanément et génères 4 sorties indépendantes basés sur cette comparaison.
 L'horloge permet de comparer le compteur du timer. (CLOCK_CNT), ce dernier peut être ralenti par la valeur d'une constante appelé prescaler pour générer une sortie qui s'étend sur une longue période.
 
-`fclock_cnt = fclock_psc / (Prescaler + 1)`
+$fclockcnt = \frac{fclockpsc}{(Prescaler + 1)}$
 
 Une valeur importante de Prescaler  permet de réduire la résolution du timer, mais réduit les occurences d'overflow et l'underflow ce qui améliorre les performances énergétiques.
 Plusieurs horloges peuvent controler les timers : ces horloges inclus des mécanismes internes que sont le processeur, l'external crytal oscillators et certain signaux internes comme la sortie d'un autre timer.
@@ -118,10 +118,10 @@ c'est impossible qu'une broche supporte toutes les fonctions. Dans le cas de not
 Supposons que la clock du système soit à 80 MHz, et que cette dernière soit notre clock système qui pilote le TIMER 2.
 Le calcul suivant nous permet donc de calculer le prescaler qui va nous permettre de déscendre le timer à 2 KHz :
 
-` fclk_cnt = fclk_psc / (Prescaler + 1)`
+$fclk_cnt = \frac{fclkpsc}{(Prescaler + 1)}`
 donc
 
-` Prescaler = (fclk_psc / fclock_cnt) - 1 = 80 MHz / 2KHz - 1 = 40000 - 1 = 39999`
+$Prescaler = \frac{fclkpsc}{fclock_cnt} - 1 = 80 MHz / 2KHz - 1 = 40000 - 1 = 39999`
 
 Ainsi pour allumer et éteindre la LED toutes les secondes nous devons placer notre ARR à 1999 car la fréquence d'horloge est à 2KHz.
 Le timer compte ainsi de 0 à 1999, donc 2000 cycles pour chaques périodes. Le registre CCR peut être alors placé entre 0 et 1999.
@@ -196,7 +196,7 @@ Un Update Event (UEV) est généré à chàque fois qu'on atteint l'overflow dan
 
 Ainsi la période de l'UEV est :
 
-` UEVPeriod = (1+ARR) * (1+Prescaler) * 1/ fclk_cnt`
+$UEVPeriod = (1+ARR) \times (1+Prescaler) \times  \frac{1}{fclkcnt}$
 
 Les événements UEV ont 3 objectifs :
 - Généré une trigger output (TRGO) ou sortie de déclenchement pour d'autres modules internes que sont les timers DMA, ADC et DAC.
