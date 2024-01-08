@@ -1,6 +1,9 @@
 # Peripheral Reflex System
 
 **Ceci est une SPECIFICITE Silicons-Labs** et ne concerne pas les processeurs du type TI, STM32, etc ...
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/ac22d302-bc5a-40ca-94f3-f8ba65cc2c82)
+
 Le but de ce système est d'améliorer les performances du système en terme énergétique et en charge du CPU.
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/679d7d0a-be8d-437b-b269-7b84eec8b459)
