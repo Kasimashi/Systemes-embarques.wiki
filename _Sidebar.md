@@ -189,7 +189,10 @@
 
 * [Principes de la cybersécurité](CYBER_PRINCIPE)
 
-**Chiffrement**
+**Stéganographie**
+* [Stéganographie](STEGANOGRAPHIE)
+
+**Cryptographie**
 * [César](CESAR)
 * [Substitution](SUBSTITUTION)
 * [ROT13](ROT13)
@@ -217,8 +220,12 @@
 * [Diffie–Hellman(DH) / Echange des clefs](Diffie–Hellman)
 
 **Surface d'attaques**
-- [Usurpation d'adresse IP (Spoofing)](SPOOFING)
+- [Usurpation (Spoofing)](SPOOFING)
 - [Détournement de session (Hijacking)](HIJACKING)
+- [Altération des données (Tampering)](TAMPERING)
+- [Repudiation](REPUDIATION)
+- [Déni de Service (DoS)](DOS)
+- [Privilege Escallation](PRIVILEGE_ESCALLATION)
 - [ARP Poisoning](POISONING)
 - [Ecoute Réseau](SNIFFERS)
 - [Balayage de port (Port Scanning)](PORT_SCANNING)
