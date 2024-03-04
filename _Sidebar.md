@@ -104,7 +104,7 @@
 * [Les GPIOs](GPIOS)
 * [Les Timers](TIMERS)
 * [Le SysTick](SYSTICK)
-* [Direct Memory Access](DMA)
+* [Direct Memory Access (DMA)](DMA)
 * [Le controle moteur](MOTOR_DRIVER)
 * [PWM](PWM)
 * [RTC](RTC)
