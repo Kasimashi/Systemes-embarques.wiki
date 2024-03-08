@@ -66,7 +66,7 @@
 
 
 **Les filtres**
-
+* [Filtre Actif vs Filtre passif](Filtre_passif_actif)
 ***Les filtres passif***
   * [Circuit RC : Passe bas et passe haut](RC_Circuit)
   * [Circuit RC : Charge et décharge](RC_Circuit_charge)
