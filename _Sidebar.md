@@ -66,9 +66,14 @@
 
 
 **Les filtres**
+
+***Les filtres passif***
   * [Circuit RC : Passe bas et passe haut](RC_Circuit)
   * [Circuit RC : Charge et décharge](RC_Circuit_charge)
   * [Circuit RL : Passe bas et passe haut](RL_Circuit)
+
+***Les filtres actifs (à base d'AOP)***
+  * [Passe bas et passe haut](AOP_PasseBasPasseHaut_Circuit)
 
 **Electricité**
 
