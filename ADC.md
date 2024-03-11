@@ -8,6 +8,8 @@ Les trois paramètres de performance clés des ADC sont :
 - **la résolution** : Entre 6 et 24 bits.
 - **la dissipation de puissance.**
 
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/3c83bf26-2352-4a46-8973-a3bb7842fabd)
+
 ## Architecture de l'ADC
 
 Il y a 3 principales architectures possibles concernant les ADC : 
@@ -33,10 +35,5 @@ La logique de contrôle SAR modifie dynamiquement la sortie du CAN de sorte que 
 
 Si l'ADC a une résolution de n bits, les conversions  prennent n steps pour être accomplis. Ainsi la résolution et la vitesse d'échantillonnage sont "en concurrence" : il faut trouver un bon compromis pour l'utilisation voulue.  Ex : Une haute résolution réduit la le taux d'échantillonnage de l'ADC. 
 
-
- 
-
-
-![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/3c83bf26-2352-4a46-8973-a3bb7842fabd)
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/ef613c1c-acb3-4593-9762-5a64b57db70e)
