@@ -17,6 +17,8 @@ Il y a 3 principales architectures possibles concernant les ADC :
 - Les ADC **_successive-approximation_** (SAR) : Pour les applications qui ont peu d'énergie. Typiquement moins de 5 millions d'échantillons/secondes.
 - Les ADC **_pipelined_** : Pour les applications qui nécessite une vitesse d'échantillonnage importante. Typiquement : les oscilloscopes, les télévisions, les communications radars qui ont besoin d'une vitesse d'échantillonnage supérieur à 5 millions d'échantillons/secondes. Et typiquement une faible résolution inférieur à 18 bits. 
 
+# Architecture SAR 
+
 Généralement les ADC dans les microcontrôleurs sont des ADC de type SAR, Celui ci possède 2 composants majeurs : Le "Sample-and-hold amplifier" (SHA) : https://en.wikipedia.org/wiki/Sample_and_hold (https://www.falstad.com/circuit/circuitjs.html?startCircuit=samplenhold.txt) , et le "SAR digital quantization".
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/04e81e09-b6c6-4a33-819a-4d35984c69ec)
