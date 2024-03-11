@@ -10,3 +10,15 @@ L'Aop a deux modes de fonctionnement :
 
 
 - Mode( ou régime)non linéaire : il y a pas de contre réaction négative, dans ce cas l'AOP fonctionne en saturation. la sortie ne peut prendre que deux valeurs : +Vsat ou -Vsat, la tension ε ne peut être négligée.
+
+## Montage suiveur
+
+Lorsque les blocs fonctionnels ont des impédances d’entrée et de sortie qu’il n’est pas possible de modifier, pouvoir
+insérer un étage supplémentaire dans la cascade ayant une impédance d’entrée quasiment infinie et une impédance de
+sortie quasiment nulle devient très intéressant : c’est le rôle du montage suiveur à ALI. Comme sa fonction de transfert
+vaut exactement 1, il ne modifie pas les signaux, mais il permet de réaliser l’adaptation d’impédance entre les deux
+filtres qui, eux, ont un effet direct sur le signal.
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/e78e09f8-4925-48ad-b2a9-1434104421b3)
+
+
