@@ -116,6 +116,7 @@
 * [Les interruptions](INTERRUPTS)
 * [Memory Management Unit](MMU)
 * [La chaine de compilation, compilation, linker](TOOLCHAIN)
+* [Les caractéristiques électrique d'un processor](ElectricalCharacteristic)
 * [Les horloges](CLOCKS)
 * [Les GPIOs](GPIOS)
 * [Les Timers](TIMERS)
