@@ -69,6 +69,7 @@
 **Les filtres**
 
 * [Filtre Actif vs Filtre passif](Filtre_passif_actif)
+* [Les filtres en cascade](Filtre_cascade)
 
 ***Les filtres passif***
   * [Circuit RC : Passe bas et passe haut](RC_Circuit)
