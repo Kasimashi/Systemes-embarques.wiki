@@ -31,8 +31,9 @@
 **L'électronique**
 
 * [Le Quartz](Quartz)
-* [La LED](LED)
 * [La diode](Diode)
+* [La LED](LED)
+* [Les caractéristiques électrique d'un processor](ElectricalCharacteristic)
 * [Les Transistors](Transistors)
 * [Les Résistances](Resistors)
 * [Résistances pull-up pull-down](Resistors_pull)
@@ -116,7 +117,6 @@
 * [Les interruptions](INTERRUPTS)
 * [Memory Management Unit](MMU)
 * [La chaine de compilation, compilation, linker](TOOLCHAIN)
-* [Les caractéristiques électrique d'un processor](ElectricalCharacteristic)
 * [Les horloges](CLOCKS)
 * [Les GPIOs](GPIOS)
 * [Les Timers](TIMERS)
