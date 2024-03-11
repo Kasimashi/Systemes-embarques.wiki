@@ -1,5 +1,18 @@
 # Les caractéristiques électrique d'un processeur
 
+## Glossaire
+
+- VCC : C=circuit signifie circuit, c'est-à-dire la tension connectée au circuit
+- VDD : D=appareil signifie appareil, c'est-à-dire la tension de fonctionnement interne de l'appareil.
+- VSS : la série S= signifie une connexion commune, se réfère généralement à la tension de la borne de terre commune du circuit
+- VEE : alimentation en tension négative ; source(s) du tube à effet de champ
+- VBAT : lorsqu'il est connecté à la broche VBAT à l'aide d'une batterie ou d'une autre source d'alimentation, le contenu du registre de sauvegarde peut être enregistré et le RTC maintenu lorsque VDD est éteint. Si aucune batterie externe n'est utilisée dans l'application, la broche VBAT doit être connectée à la broche VDD.
+- VPP : Tension de programmation/effacement.
+- GND : souvent désigné comme la base de référence de tension dans les circuits.
+- La différence entre V et VA est : numérique vs analogique
+
+## Les caractéristiques des Pins
+
 Pour connaitre les caractéristiques technique du processeur il faut se référer à la datasheet dans le tableau "Electrical Characteristics" 
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/1e65d2d0-a2db-4ce5-a2e0-357e76b5b3dd)
