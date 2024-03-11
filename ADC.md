@@ -10,6 +10,8 @@ Les trois paramètres de performance clés des ADC sont :
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/3c83bf26-2352-4a46-8973-a3bb7842fabd)
 
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/ef613c1c-acb3-4593-9762-5a64b57db70e)
+
 ## Architecture de l'ADC
 
 Il y a 3 principales architectures possibles concernant les ADC : 
@@ -33,9 +35,22 @@ La logique de contrôle SAR modifie dynamiquement la sortie du CAN de sorte que 
 - 3 : Ensuite, si la tension DAC (Vdac) est mise 1 ou à 0 : à 3/4 Vref, ou 1/4 Vref (suivant la comparaison entre Vdac et Vin)
 - 4 : Le proccess se répète jusqu'à que l'ensemble des bits de la sortie de l'ADC soit déterminé.
 
-![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/67a9d06b-a3dc-41b4-be17-6488ff4a5a34)
-
 Si l'ADC a une résolution de n bits, les conversions  prennent n steps pour être accomplis. Ainsi la résolution et la vitesse d'échantillonnage sont "en concurrence" : il faut trouver un bon compromis pour l'utilisation voulue.  Ex : Une haute résolution réduit la le taux d'échantillonnage de l'ADC. 
 
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/67a9d06b-a3dc-41b4-be17-6488ff4a5a34)
 
-![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/ef613c1c-acb3-4593-9762-5a64b57db70e)
+Dans l'exemple ci dessus on montre la conversion de l'entrée analogique Vin en une sortie 4 digits en utilisant un ADC SAR.
+
+# Exemple 
+
+Ci contre deux exemples concret sur l'overview de l'ADC chez STMElectronic (STM32F401RE) et Silicons Labs (EFR32XG12)
+On peut voir dans les 2 exemples que l'ADC peut être piloté par différentes sources d'horloges. Chez ST par des Timers, Chez Silabs par des clocks interne.
+
+Chez ST on voit que la tension de référence est comprise entre VRef- et Vref+ : Ces deux entrées corresponde à des entrées du micro ou bien à une référence interne. Les références internes sont calibrés à l'usinage du processeur et ne peuvent être changés.
+Chez Silabs on peut aussi choisir plusieurs entrées possibles pour la tension de référence.
+
+A noter qu'on peut aussi remonter des interruptions ou lever des watchdogs si on monitor la valeur de l'ADC. Par exemple un usage courant est de monitorer la valeur d'un capteur, comme un capteur de température. Et remonter une alarme si un certain seul est dépassé.
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/d07d5cf7-5772-4a4d-a181-acd91e19dabf)
+
+
