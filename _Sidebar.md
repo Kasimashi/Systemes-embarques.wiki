@@ -197,7 +197,7 @@
 - [NFC](NFC)
 
 ***LPWAN (Low Power)***
-- [LoRaWAN](LORA)
+- [LoRaWAN](LORAWAN)
 
 **WLAN**
 - [Wifi](WIFI)
