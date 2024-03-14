@@ -1,6 +1,4 @@
-# Frequency Modulation
-
-![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/fece252b-3cca-47a1-9a32-353e8310a00c)
+# Frequency Modulation (FM)
 
 Communications radio survivalistes : FM ou NFM ? Quel mode FM est le meilleur pour une utilisation en cas d'urgence ? Qu’est-ce que le NFM ? Qu’est-ce que le Nouveau-Brunswick ? Qu'est-ce que la FM à bande étroite ou la FM à large bande ? La FM va plus loin que la NFM, mais pourquoi ? La réponse à ces questions est importante pour le préparateur de communications lors de la programmation d'un talkie-walkie VHF/UHF pour les communications d'urgence. Dans cet article de RadioMaster Reports, nous perçons les secrets des différents modes FM et expliquons comment…
 
