@@ -10,4 +10,7 @@ Même si fournir ce gain ne constitue pas un défi majeur dans l'électronique m
 
 Figure 1 : L'amplificateur à faible bruit sur le chemin de réception et l'amplificateur de puissance sur le chemin de transmission se connectent à l'antenne via un duplexeur, qui sépare les deux signaux pour empêcher que la sortie relativement puissante de l'amplificateur de puissance surcharge l'entrée sensible de l'amplificateur à faible bruit. (Source de l'image : DigiKey)
 
+## Exemple Transiver SX1261
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/55ceab19-0349-4d9f-b958-d253222c3e18)
 
