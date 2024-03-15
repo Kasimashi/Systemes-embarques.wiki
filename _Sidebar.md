@@ -182,6 +182,7 @@
 - [Amplificateur faible bruit (LNA)](LNA)
 
 **Asservissement**
+- [Transformées en Z](Z_Transform)
 - [Asservissement PID](AsservPID)
 - [Asservissement PI](AsservPI)
 
