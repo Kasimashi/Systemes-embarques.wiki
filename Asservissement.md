@@ -22,6 +22,8 @@ Grâce aux critères du revers (ATTENTION : Analyse à faire sur la **FTBO** !):
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/20d884ee-2ede-4989-bcbd-4f1cf282a807)
 
+Exemple : https://www.youtube.com/watch?v=PfaE2hAo77g
+
 ## Forme canonique
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/0786909b-002a-439f-b564-c833aea1518c)
