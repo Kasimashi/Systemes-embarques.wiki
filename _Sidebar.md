@@ -183,6 +183,7 @@
 
 **Asservissement**
 - [Asservissement PID](AsservPID)
+- [Asservissement PI](AsservPI)
 
 **Modulation**
 
