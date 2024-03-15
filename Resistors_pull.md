@@ -1,5 +1,6 @@
 # Résistances de pull up et pull down
 
+
 ## Résistance de pull up / pull down
 
 Elle permet de définir à coup sûr l'état d'une sortie / entrée. Dans le cas suivant l'entrée du MCU est à Vcc quand le switch n'est pas appuyé et à GND quand on appui sur le switch. On parle ici d'un pull-up.
@@ -8,6 +9,12 @@ Elle permet de définir à coup sûr l'état d'une sortie / entrée. Dans le cas
 
 
 Attention il est très probable qu'une résistance de pull-up ou pull down soit câblé dans le MCU directement. Pour cela il faut se référencer au datasheet du MCU. Et au code source. 
+
+## Cas possibles
+
+Attention il existe 4 cas possibles : 
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/7f516a74-f459-4f19-8a6c-e5eb9b1cbfa3)
 
 ## Déterminer la valeur de la résistance
 
