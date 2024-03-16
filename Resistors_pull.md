@@ -3,7 +3,7 @@
 
 ## Résistance de pull up / pull down
 
-Elle permet de définir à coup sûr l'état d'une sortie / entrée. Dans le cas suivant l'entrée du MCU est à Vcc quand le switch n'est pas appuyé et à GND quand on appui sur le switch. On parle ici d'un pull-up.
+Elle permet de définir à coup sûr l'état d'une sortie / entrée. Dans le cas suivant l'entrée du MCU est à Vcc quand le switch n'est pas appuyé et à GND quand on appui sur le switch. On parle ici d'un pull-up. **Surtout utile quand le GPIO est une entrée ?**
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/a0828b25-7bb3-4fe4-a616-2f6e26dd36a9)
 
