@@ -3,12 +3,17 @@
 
 ## Résistance de pull up / pull down
 
-Elle permet de définir à coup sûr l'état d'une sortie / entrée. Dans le cas suivant l'entrée du MCU est à Vcc quand le switch n'est pas appuyé et à GND quand on appui sur le switch. On parle ici d'un pull-up. **Surtout utile quand le GPIO est une entrée ?**
+Elle permet de définir à coup sûr l'état d'une sortie / entrée. Dans le cas suivant l'entrée du MCU est à Vcc quand le switch n'est pas appuyé et à GND quand on appui sur le switch. On parle ici d'un pull-up. 
+
+Les résistances pull-up et pull-down sont souvent utilisées lors de l'interface d'un commutateur ou d'une autre entrée avec un microcontrôleur ou d'autres portes numériques. La plupart des microcontrôleurs ont des résistances pull-up et/ou pull-down programmables intégrées, ce qui signifie que moins de composants externes sont nécessaires. Il est possible d'interfacer directement un switch avec ces microcontrôleurs. Les résistances pull-up sont en général utilisées plus souvent que les résistances pull-down, bien que certaines familles de microcontrôleurs proposent à la fois des résistances pull-up et pull-down.
+
+Ils sont souvent utilisés pour fournir un flux de courant contrôlé dans un capteur résistif avant la conversion analogique-numérique du signal de tension de sortie du capteur.
+
+Une autre application est le bus de protocole I2C, où des résistances de rappel sont utilisées pour permettre à une seule broche d'agir comme une entrée ou une sortie. Lorsqu'elle n'est pas connectée à un bus, la broche flotte dans un état à haute impédance.
+
+Des résistances pull-down sont également utilisées sur les sorties pour fournir une impédance de sortie connue.
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/a0828b25-7bb3-4fe4-a616-2f6e26dd36a9)
-
-
-Attention il est très probable qu'une résistance de pull-up ou pull down soit câblé dans le MCU directement. Pour cela il faut se référencer au datasheet du MCU. Et au code source. 
 
 ## Cas possibles
 
