@@ -4,6 +4,8 @@
 
 https://blog.technic-achat.com/quest-ce-que-le-pid/#:~:text=Un%20r%C3%A9gulateur%20PID%20(Proportionnel%20Int%C3%A9gral,ferm%C3%A9e%20d'un%20syst%C3%A8me%20automatique.
 
+http://w3.cran.univ-lorraine.fr/perso/hugues.garnier/Enseignement/Auto_num/G_PID_numerique.pdf
+
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/6e2bec10-408e-45ea-8b2a-c14c18a9b67e)
 
 ## Code exemple
