@@ -17,14 +17,16 @@ Ex : Les onduleurs de puissance utilisent un bus 240 Vcc avec 20 batteries 12 V 
 
 https://www.tecnipass.com/videos/alimentations-cc-en-parallele.mp4
 
-Les seuls cas où c'est permis, et encore c'est risqué, c'est la mise en parallèle de piles ou de batteries, rigoureusement identiques, du même lot de fabrication et du même vécu. Cela permet de demander au couple de fournir un courant théoriquement double. C'est comme Ben Hur qui avait trois ou quatre chevaux, côte à côte devant son char.
-
-Imagine son attelage avec un pur sang, une bourrique, un poney et un bœuf.
+⚠️ Attention toutes les alimentations en pratique ne donne pas la même tension : c'est le générateur de plus forte tension qui va commencer à débiter du courant en premier, puis le second, le troisième etc ...
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/b643586a-2a39-4793-8935-82dd98231b0a)
 
+Les seuls cas où c'est permis, et encore c'est risqué, c'est la mise en parallèle de piles ou de batteries, rigoureusement identiques, du même lot de fabrication et du même vécu. Cela permet de demander au couple de fournir un courant théoriquement double. C'est comme Ben Hur qui avait trois ou quatre chevaux, côte à côte devant son char.
 
-Si les tensions ne sont pas identiques (à ≃ ± 2%), la source la plus faible deviendra récepteur de l'autre avec un échauffement pouvant aller jusqu'à la destruction voire l'incendie pour des écarts trop élevés !
+
+Imagine son attelage avec un pur sang, une bourrique, un poney et un bœuf.
+
+Si les tensions ne sont pas identiques (à ≃ ± 2%), la source la plus faible deviendra récepteur de l'autre avec un échauffement pouvant aller jusqu'à la destruction voire l'incendie pour des écarts trop élevés ! (Si pas de limiteur de courant dans le récepteur)
 
 Mais bien pire : le plus dangereux est l'inversion de polarité !
 
