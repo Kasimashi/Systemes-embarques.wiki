@@ -63,6 +63,7 @@
 * [Alimentation à découpage](Alim_découpage)
 * [Le Trigger de Schmitt](Schmitt_Trigger)
 * [Les AOP](AOP)
+* [Les générateurs](Generateurs)
 
 **Transmission des données**
   * [Codage Manchester](Codage_Manchester)
