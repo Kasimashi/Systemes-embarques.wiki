@@ -30,6 +30,7 @@
 
 **L'électronique**
 
+* [Un peu de vocabulaire](Hardware_vocab)
 * [Le Quartz](Quartz)
 * [La diode](Diode)
 * [La LED](LED)
