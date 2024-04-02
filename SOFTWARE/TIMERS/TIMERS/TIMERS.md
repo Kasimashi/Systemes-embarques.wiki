@@ -59,7 +59,7 @@ Cette partie est très importante. La fréquence minimale que l'appareil peut li
 - Je laisse l'ARR à 0xffffffff (Max pour Timer 32 bits)
 - La fréquence minimale que le Timer peut lire est égale à (TIMx CLOCK/ARR). Dans notre cas, ce sera (1MHz/0xffffffff) Hz.
 
-Le TIMER1 est configuré pour donner un signal de sortie PWM. Si vous souhaitez en savoir plus sur la sortie PWM
+Le TIMER1 est configuré pour donner un signal de sortie PWM.
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/94962c1d-e34c-48e4-8086-feb67597e527)
 
