@@ -39,6 +39,173 @@ Dans le mode "center-aligned counting", l'overflow et l'underflow est atteint al
 Quand on utilise un timer pour mesurer une grande différence de temps entre deux événements, le soft doit considérer que le underflow et l'overflow pour éviter de sous estimer la différence de temps.
 Le timer handler peut vérifier en vérifiant les flag du timer status register pour compter le nombre d'overflow et de underflow.
 
+### Input Capture
+Le mode input capture d'un timer permet la mesure des signaux digitaux en terme de fréquence, largeur d'impulsion.
+On va par ici compter à partir d'un front et réarmer le timer à chaques front montant par exemple pour y mesurer la fréquence.
+
+Passons à l'exemple : 
+Nous utiliserons la capture d'entrée pour mesurer la fréquence et la largeur du signal d'entrée.
+Ici, je vais utiliser deux minuteries, c'est-à-dire Timer 1 pour la sortie PWM et Timer 2 pour la capture d'entrée.
+- Le timer 1 est connecté à l'horloge APB2, qui fonctionne à 180 MHz
+- Le Timer 2 est connecté à l'horloge APB1, qui fonctionne à 90 MHz
+
+Cette partie est très importante. La fréquence minimale que l'appareil peut lire en dépend. Ci-dessous la configuration du TIMER 2
+
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/d5b51f4a-8604-4943-b3ab-7a6a6102a8d8)
+
+- J'ai activé le mode direct de capture d'entrée pour le canal 1
+- Le Prescaler est réglé sur 90, ce qui diviserait l'horloge APB2 par 90, ce qui rendrait l'horloge du Timer 2 = 1 MHz
+- Je laisse l'ARR à 0xffffffff (Max pour Timer 32 bits)
+- La fréquence minimale que le Timer peut lire est égale à (TIMx CLOCK/ARR). Dans notre cas, ce sera (1MHz/0xffffffff) Hz.
+
+Le TIMER1 est configuré pour donner un signal de sortie PWM. Si vous souhaitez en savoir plus sur la sortie PWM
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/94962c1d-e34c-48e4-8086-feb67597e527)
+
+#### Mesure de la fréquence 
+
+Afin de mesurer la fréquence du signal d'entrée, nous devons mesurer le temps entre les 2 fronts montants, ou entre 2 fronts descendants.
+
+Ci-dessous la figure expliquant la même chose
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/8546a474-d8f6-4219-8837-4ac32f20994c)
+
+- Lorsque le premier front montant se produit, la valeur du compteur est enregistrée.
+- Une autre valeur du compteur est enregistrée après l'apparition du deuxième front montant.
+- Maintenant la différence entre ces 2 valeurs de compteur est calculée.
+- La différence entre les valeurs du compteur nous donnera la fréquence.
+- L'ensemble de ce processus est illustré ci-dessous
+
+```
+#define TIMCLOCK   90000000
+#define PRESCALAR  90
+
+uint32_t IC_Val1 = 0;
+uint32_t IC_Val2 = 0;
+uint32_t Difference = 0;
+int Is_First_Captured = 0;
+
+/* Measure Frequency */
+float frequency = 0;
+
+void HAL_TIM_IC_CaptureCallback(TIM_HandleTypeDef *htim)
+{
+	if (htim->Channel == HAL_TIM_ACTIVE_CHANNEL_1)
+	{
+		if (Is_First_Captured==0) // if the first rising edge is not captured
+		{
+			IC_Val1 = HAL_TIM_ReadCapturedValue(htim, TIM_CHANNEL_1); // read the first value
+			Is_First_Captured = 1;  // set the first captured as true
+		}
+
+		else   // If the first rising edge is captured, now we will capture the second edge
+		{
+			IC_Val2 = HAL_TIM_ReadCapturedValue(htim, TIM_CHANNEL_1);  // read second value
+
+			if (IC_Val2 > IC_Val1)
+			{
+				Difference = IC_Val2-IC_Val1;
+			}
+
+			else if (IC_Val1 > IC_Val2)
+			{
+				Difference = (0xffffffff - IC_Val1) + IC_Val2;
+			}
+
+			float refClock = TIMCLOCK/(PRESCALAR);
+
+			frequency = refClock/Difference;
+
+			__HAL_TIM_SET_COUNTER(htim, 0);  // reset the counter
+			Is_First_Captured = 0; // set it back to false
+		}
+	}
+}
+```
+
+- La fonction de rappel ci-dessus est appelée chaque fois qu'un front montant est détecté.
+- Lors de son premier appel, Is_First_Captured était 0, donc IC_Val1 sera enregistré.
+- Lorsqu'il est appelé après le deuxième front montant, Is_First_Captured est désormais 1 donc IC_Val2 sera enregistré.
+- Nous calculerons ensuite la Différence entre les 2 valeurs.
+- L'horloge de référence est calculée en fonction de la configuration que nous avons effectuée pour notre minuterie.
+- La fréquence est égale à la (Horloge de référence / Différence).
+
+Dans la fonction principale, nous devons démarrer le TIMER en mode interruption de capture d'entrée.
+Je démarre également le Timer 1 en mode PWM, afin de fournir le signal pour le Timer2.
+
+```
+  TIM1->CCR1 = 50;
+  HAL_TIM_PWM_Start(&htim1, TIM_CHANNEL_1);
+
+  HAL_TIM_IC_Start_IT(&htim2, TIM_CHANNEL_1);
+```
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/054b7d85-cf16-4adc-a991-b96523c58b27)
+
+#### Mesure de la taille d'un pulse 
+
+Afin de mesurer la largeur d'impulsion, nous voulons que l'interruption se déclenche sur les deux fronts du signal entrant.
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/561e5053-f47f-462c-8080-9b22806aee5a)
+
+Comme vous pouvez le voir sur la figure ci-dessus, j'ai changé la polarité sur les deux bords.
+Cela déclenchera l'interruption sur les deux fronts du signal entrant.
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/d204de6d-4982-4ceb-9fe5-37101ff51881)
+
+- Lorsque le premier front montant se produit, la valeur du compteur est stockée dans l'ICVal 1
+- La prochaine interruption se produira sur le front descendant et la valeur du compteur est stockée dans l'IC val 2
+- La largeur d'impulsion peut être calculée à l'aide de cette valeur de compteur.
+- Le processus pour cela est indiqué ci-dessous
+
+```
+/* Measure Width */
+uint32_t usWidth = 0;
+
+void HAL_TIM_IC_CaptureCallback(TIM_HandleTypeDef *htim)
+{
+	if (htim->Channel == HAL_TIM_ACTIVE_CHANNEL_1)  // if the interrupt source is channel1
+	{
+		if (Is_First_Captured==0) // if the first value is not captured
+		{
+			IC_Val1 = HAL_TIM_ReadCapturedValue(htim, TIM_CHANNEL_1); // read the first value
+			Is_First_Captured = 1;  // set the first captured as true
+		}
+
+		else   // if the first is already captured
+		{
+			IC_Val2 = HAL_TIM_ReadCapturedValue(htim, TIM_CHANNEL_1);  // read second value
+
+			if (IC_Val2 > IC_Val1)
+			{
+				Difference = IC_Val2-IC_Val1;
+			}
+
+			else if (IC_Val1 > IC_Val2)
+			{
+				Difference = (0xffffffff - IC_Val1) + IC_Val2;
+			}
+
+			float refClock = TIMCLOCK/(PRESCALAR);
+			float mFactor = 1000000/refClock;
+
+			usWidth = Difference*mFactor;
+
+			__HAL_TIM_SET_COUNTER(htim, 0);  // reset the counter
+			Is_First_Captured = 0; // set it back to false
+		}
+	}
+}
+```
+
+- La fonction de rappel ci-dessus est appelée lorsque le front montant ou descendant est détecté.
+- Lorsqu'il est appelé pour le front montant, Is_First_Captured était 0, donc IC_Val1 sera enregistré.
+- Lorsqu'il est appelé pour le front descendant, Is_First_Captured est maintenant 1 donc IC_Val2 sera enregistré.
+- Nous calculerons ensuite la Différence entre les 2 valeurs.
+- Cette différence est le temps pendant lequel le Pulse est haut, et ce temps dépendra de la configuration du timer.
+- Pour mesurer ce temps en microsecondes, il faut utiliser l'horloge de référence.
+- L'horloge de référence est calculée en fonction de la configuration que nous avons effectuée pour notre minuterie.
+- Et enfin, la usWidth sera calculée.
+
 ### Compare Output
 Le compteur du timer (CNT) est une valeur encodée sur 16 bits. Le registre de capture/compare (CCR) garde la valeur qui est comparé avec la valeur du compteur.
 Dans le STM32L, 4 canaux de sorties partagent le même compteur de timer. Malgrès que le timer compares la valeur du compteur avec 4 registres CCR simultanément et génères 4 sorties indépendantes basés sur cette comparaison.
