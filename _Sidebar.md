@@ -34,7 +34,7 @@
 * [Le Quartz](Quartz)
 * [La diode](Diode)
 * [La LED](LED)
-* [Les caractéristiques électrique d'un processor](ElectricalCharacteristic)
+* [Les caractéristiques électrique d'un processeur](ElectricalCharacteristic)
 * [Les Transistors](Transistors)
 * [Les Résistances](Resistors)
 * [Les Relais](Relais)
