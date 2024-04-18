@@ -48,3 +48,7 @@ Les diodes Schottky peuvent également être utilisées dans des conceptions RF 
 Présente à l'entrée des GPIO, elle assure la protection contre les décharges électrostatiques des broches.
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/974d5bee-1755-4bc9-9a50-0bc7f52bac26)
+
+## Tester une diode
+
+https://fr.wikihow.com/tester-une-diode-%C3%A9lectroluminescente
