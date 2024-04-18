@@ -43,3 +43,8 @@ Les diodes Schottky peuvent également être utilisées dans des conceptions RF 
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/bc5b33ae-5737-4bef-a453-6da35001465e)
 
+## Diode de protection ESD
+
+Présente à l'entrée des GPIO, elle assure la protection contre les décharges électrostatiques des broches.
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/974d5bee-1755-4bc9-9a50-0bc7f52bac26)
