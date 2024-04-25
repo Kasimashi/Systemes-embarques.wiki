@@ -8,6 +8,23 @@ En particulier, si le courant et la tension sont des fonctions sinusoïdales du 
 
 $\lambda = cos \phi$
 
+## Puissance Active, Puissance Réactive, Puissance Apparente. 
+
+Lorsqu'on met une charge (dipôle) dans un circuit se créer un déphasage entre i(t) et u(t).
+Seulement dans le cas ou le circuit comporte des condensateurs (effet capacitif) ou des bobines (effet inductif).
+
+Exemple : un moteur contient des bobines il y aura un décalage dans la tension / courant.
+
+![image-8](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/798f1460-1e2e-4aa4-b777-4e2f88dd48ef)
+
+- S = puissance apparente (VA), s'exprime en Volt-Ampère : celle donnée par le compteur Linky par exemple
+- P = puissance active (W) en Watt : la puissance absorbé par le dipôle.
+- Q = puissance réactive (VAR) en Volt-Ampère-Réactif : puissance utilisé par un dipôle inductif (non utile au travail d'un moteur : la mousse au dessus de la bière) , on peut adapter cette puissance par le rajout de condensateur (batterie de condensateurs).  On dit que les condensateurs "produise" de la puissance réactive. 
+Produit principalement par des moteurs, matériel de froid, composants informatiques (Du matériel à effet inductif), surtout présente chez les industriels. 
+- $\Phi$ est le facteur de puissance c'est le déphasage entre la tension et l'intensité.
+
+Ref: https://www.youtube.com/watch?v=_TUdv30LSGU
+
 ## Analogie
 
 Une comparaison mécanique possible serait le facteur d'embrayage d'une boîte de vitesses :
