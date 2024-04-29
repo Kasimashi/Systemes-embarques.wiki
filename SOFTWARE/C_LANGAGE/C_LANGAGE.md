@@ -35,6 +35,8 @@ Par exemple on peut utiliser une macro `HWREG` pour lire en mémoire sur 32 bits
 Elles sont utilisés pour modifier le comportement du compilateur (par exemple, en termes d'optimisation du code généré, ou de génération des infos de débogage)
 Ensuite, l'utilisation des pragmas est propre à chaque compilo, alors c'est la doc de ton compilo qu'il faut aller voir pour avoir la liste des pragmas supportés et leur signification.
 
+Il faut mettre ces pragma sous define de compilation sinon ces lignes remonte des warnings sur d'autres toolchain : voici la liste des defines à utiliser suivant le compilateur : https://sourceforge.net/p/predef/wiki/Compilers/
+
 
 ## Les mots clées 
 
