@@ -25,7 +25,7 @@ Chaques bits dans l'IDR correspond à une entrée d'une broche différente appar
 Par conséquent, 1 broche correspond à 1 bit.
 - Tout les broches GPIO d'un GPIO port peuvent être configuré indépendaments en entrée ou en sortie.
 
-### GPIO Intput mode : Pull Up and Pull Down
+### GPIO Input mode : Pull Up and Pull Down
 
 Quand un GPIO est utilisé en tant qu'entrée numérique, la broche peut avoir 3 états: état haut, état bas, et haute impédance (aussi appelée entrée flottante). Pull up et pull down sont utilisés pour assurer que la broche est un état valide 0 ou 1. Quand un système externe ne contrôle pas la pin.
 
