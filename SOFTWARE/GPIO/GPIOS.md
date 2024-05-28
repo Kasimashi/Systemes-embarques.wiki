@@ -47,6 +47,10 @@ Les pull up ou des pull down de petites valeurs sont appelées **strong pull-up*
 Habituellement chaque entrée d'un GPIO contiennent un Trigger de Schmitt. Ce dernier utilise un comparateur pour convertir un signal soit bruité pour obtenir une sortie "plus clean".
 
 Le trigger de Schmitt utilise deux valeurs de seuil et évite ainsi les effets indésirables d'un simple comparateur.
+Les valeurs de seuils ($V_{IL}$ et $V_{IH}$) sont fixés dans la datasheet du microcontrôleurs et dépende de chacun des micro:
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/80374bc3-ffcf-4eb8-bc11-38ccdb4854ef)
+
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/4d758e76-9a22-40b2-8517-1c7ea090f39c)
 
