@@ -1,6 +1,6 @@
 ## Les GPIOs
 
-GPIO signifie General Purpose Input/Output : ils font partis des périphériques. 
+GPIO signifie **General Purpose Input/Output** : ils font partis des périphériques. 
 C'est le périphérique qui permet de contrôler les broches et qui permet de communiquer avec le monde extérieur.
 Ces broches sont des sorties numériques (qui sortent uniquement 0 ou 5V) et qui permettent d'allumer des LEDs, de rajouter des bouttons poussoirs ou encore d'y insérer par exemple un clavier.
 
@@ -44,11 +44,31 @@ Les pull up ou des pull down de petites valeurs sont appelées **strong pull-up*
 
 ### GPIO Input : Schmitt Trigger
 
-Habituellement chaque entrée d'un GPIO contiennent un trigger de Schmitt. Ce dernier utilise un comparateur pour convertir un signal soit bruité pour obtenir une sortie plus clean.
+Habituellement chaque entrée d'un GPIO contiennent un Trigger de Schmitt. Ce dernier utilise un comparateur pour convertir un signal soit bruité pour obtenir une sortie "plus clean".
 
 Le trigger de Schmitt utilise deux valeurs de seuil et évite ainsi les effets indésirables d'un simple comparateur.
-![Schmitt](SOFTWARE/GPIO/Schmitt-Trigger.png)
 
-### GPIO Open-Drain Output
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/4d758e76-9a22-40b2-8517-1c7ea090f39c)
+
+Dans les systèmes réels, un signal d’entrée provenant de périphériques externes ne peut généralement pas changer instantanément. Un tel signal d'entrée a tendance à avoir une vitesse de montée en puissance en raison de capacités parasites inhérentes, de résistance ou d'induction dans le chemin de données d'entrée. Une puce de processeur est généralement dotée de déclencheurs Schmitt intégrés pour augmenter la vitesse de balayage et améliorer l'immunité au bruit.
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/37cc1d19-97fc-4a62-b88d-1b15a8552931)
+
+### GPIO Output modes: Push Pull et Open Drain
+
+Le logiciel peut configurer une broche de sortie GPIO en mode push-pull ou open-drain. Les modes push-pull permettent à la broche de fournir et d'absorber du courant. Cependant, une broche GPIO en mode open-frain (également appelé collecteur) ne peut absorber que du courant.
+
+#### GPIO Push-Pull Output
+
+Une sortie push pull se compose d’une paire de transistors complémentaires. Un seul d’entre eux est activé à la fois.
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/edc54cad-27f7-46bf-bc49-2e00d7cf79b7)
+
+- Quand la broche sort la logique 0, le transistor connecté à la masse est activé pour absorber un courant électrique du circuit externe.
+- Lorsque la broche sort la logique 1, le transistor connecté à l'alimentation est allumé et fournit un courant électrique au circuit externe connecté à la broche de sortie.
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/9d9b8e2c-e933-4834-a9bd-161768584365)
+
+#### GPIO Open-Drain Output
 
 ![Open-Drain](https://www.elprocus.com/wp-content/uploads/op3.png)
