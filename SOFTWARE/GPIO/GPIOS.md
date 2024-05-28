@@ -72,3 +72,18 @@ Une sortie push pull se compose d’une paire de transistors complémentaires. U
 #### GPIO Open-Drain Output
 
 ![Open-Drain](https://www.elprocus.com/wp-content/uploads/op3.png)
+
+### GPIO Slew rate (Vitesse de balayage)
+
+La vitesse de balayage d'une broche GPIO est la vitesse de changement de sa tension de sortie par unité de temps, telle que définie comme suit.
+
+$SlewRate = \frac{\Delta V}{\Delta t}$
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/8e4263ad-38eb-4e4c-93a6-813540bf8d66)
+
+Si la sortie logique de la broche GPIO passe de 0 à 1 et qu'en conséquence la tension de sortie de cette broche passe de 0 V à 3 V en 3 us, la vitesse de montée est de 1 volt par us. La définition de la vitesse de montée s'applique à la fois au front montant et au front descendant ainsi qu'au front descendant d'une sortie de tension.
+
+
+
+
+
