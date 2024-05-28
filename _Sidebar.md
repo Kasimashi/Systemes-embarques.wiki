@@ -178,6 +178,7 @@
 * [MODBUS](MODBUS)
 * [DALI](DALI)
 * [NMEA](NMEA)
+* [IrDA](IrDA)
 
 *Les réseaux sans fils*
 - [Introduction](WIRELESS_INTRODUCTION)
