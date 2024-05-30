@@ -65,6 +65,8 @@ $$V_C(t) = V_{in} \times ( 1 - \exp{\frac{-t}{T_C}})$$
 
 Ou $T_C = (R_{in} + R_{adc}) \times C_{adc}$. Cela montre que la tension d'entrée $V_{in}$ ne peut pas être échantillonnée instantanément. Par exemple, lorsque l'interrupteur est fermé pendant une durée de 3Tc, la tension aux bornes du condensateur $V_C$ ne représente que 95 % de la tension d'entrée $V_{in}$.
 
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/07a589dc-1019-4d73-a556-667277b91049)
+
 Ainsi, pour obtenir une conversion analogique-numérique précise, le software doit laisser le commutateur de capture se fermer pendant suffisamment de temps. La durée pendant laquelle le commutateur de capture reste fermé est appelée **durée d'échantillonnage**.
 
 Sur les processeurs STPM32L, l'ADC utilise HSI comme horloge par défaut, quelle que soit l'horloge utilisée par le processeur. L'ADC peut utiliser un diviseur d'horloge pour modifier la vitesse d'horloge de l'ADC. Le diviseur est 1 pour la pleine vitesse (16 MHz), 2 pour la vitesse moyenne (8 MHz) et 4 pour la faible vitesse (4 MHz). Chaque canal ADC peut sélectionner son propre temps d'échantillonnage, en définissant le bit SMP[2:0] des registres SMPRx correspondants (x=1,2 ou 3).
@@ -119,4 +121,15 @@ Après chaque conversion, le résultat de l'ADC doit être copié dans un tampon
 Ref : https://wiki.st.com/stm32mcu/wiki/Getting_started_with_ADC
 
 
+## Alignement des données dans l'ADC
+
+Le logiciel peut modifier la résolution ADC. La résolution peut être de 12,10, 8 ou 6 bits, déterminée par les bits RES[1:0] dans le registre de configuration ADC ADC_CFGR.
+
+Cependant, chaque registre de données ADC (DR, JDR1...) possède 16 bits. Étant donné que le résultat de l'ADC comporte moins de bits que les registres de données de l'ADC, l'alignement doit être pris en compte lorsqu'un résultat de données est stocké dans un registre de données. La figure ci-dessous montre différents formats d'alignement de données. Les registres de données de sortie ADC peuvent être alignés à droite ou à gauche.
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/61c6ab49-9e5d-44dc-9de0-c75e1565bc27)
+
+Les résultats ADC sont signés lorsqu'un décalage est appliqué à un canal. Si l'indicateur binaire OFFSET_EN est défini dans le registre de décalage ADC (OFR), les résultats ADC sont soustraits d'une constante définie dans le registre OFR avant d'être enregistrés dans le registre de données ADC. Si le bit OFFSET_EN est activé dans le registre OFR, l'extension du signe doit être effectuée pour l'alignement à droite et à gauche. Une opération d'extension de signe duplique le bit le plus à gauche d'un nombre signé (c'est-à-dire le bit de signe) sur tous les bits à gauche.
+
+Toutes les données de sortie, à l'exception de celles de 6 bits, sont alignées sur la base de "halfwords" et leurs adresses mémoire sont un multiple de 2. Pour une sortie 6 bits, l'alignement de la partie de données est aligné sur la limite d'octets. Deux bits zéro sont ajoutés à la fin de la sortie 6 bits pour un canal normal, et un bit zéro est ajouté pour un canal injecté.
 
