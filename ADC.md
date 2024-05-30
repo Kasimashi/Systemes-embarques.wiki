@@ -41,7 +41,7 @@ Si l'ADC a une résolution de n bits, les conversions  prennent n steps pour êt
 
 Dans l'exemple ci dessus on montre la conversion de l'entrée analogique Vin en une sortie 4 digits en utilisant un ADC SAR.
 
-# Exemple 
+## Exemple 
 
 Ci contre deux exemples concret sur l'overview de l'ADC chez STMElectronic (STM32F401RE) et Silicons Labs (EFR32XG12)
 On peut voir dans les 2 exemples que l'ADC peut être piloté par différentes sources d'horloges. Chez ST par des Timers, Chez Silabs par des clocks interne.
@@ -52,5 +52,56 @@ Chez Silabs on peut aussi choisir plusieurs entrées possibles pour la tension d
 A noter qu'on peut aussi remonter des interruptions ou lever des watchdogs si on monitor la valeur de l'ADC. Par exemple un usage courant est de monitorer la valeur d'un capteur, comme un capteur de température. Et remonter une alarme si un certain seul est dépassé.
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/d07d5cf7-5772-4a4d-a181-acd91e19dabf)
+
+## Échantillonnage et maintien
+
+Le sample-and-hold amplifier (SHA) comprend un condensateur commuté et un amplificateur opérationnel, qui sont utilisés pour échantillonner la tension d'entrée analogique $V_{in}$ et maintenir la valeur pendant un certain temps pour un traitement CAN ultérieur. Le circuit d'échantillonnage et de maintien est un simple circuit résistance-condensateur.
+
+Lorsque l'interrupteur est fermé, la tension aux bornes du condensateur $V_c$ augmente de façon exponentielle, comme le montre l'équation suivante :
+
+$$V_C(t) = V_{in} \times ( 1 - \exp{\frac{-t}{T_C}})$$
+
+Ou $T_C = (R_{in} + R_{adc}) \times C_{adc}$. Cela montre que la tension d'entrée $V_{in}$ ne peut pas être échantillonnée instantanément. Par exemple, lorsque l'interrupteur est fermé pendant une durée de 3Tc, la tension aux bornes du condensateur $V_C$ ne représente que 95 % de la tension d'entrée $V_{in}$.
+
+Ainsi, pour obtenir une conversion analogique-numérique précise, le software doit laisser le commutateur de capture se fermer pendant suffisamment de temps. La durée pendant laquelle le commutateur de capture reste fermé est appelée **durée d'échantillonnage**.
+
+Sur les processeurs STPM32L, l'ADC utilise HSI comme horloge par défaut, quelle que soit l'horloge utilisée par le processeur. L'ADC peut utiliser un diviseur d'horloge pour modifier la vitesse d'horloge de l'ADC. Le diviseur est 1 pour la pleine vitesse (16 MHz), 2 pour la vitesse moyenne (8 MHz) et 4 pour la faible vitesse (4 MHz). Chaque canal ADC peut sélectionner son propre temps d'échantillonnage, en définissant le bit SMP[2:0] des registres SMPRx correspondants (x=1,2 ou 3).
+
+Le temps total de conversion ADC est le suivant. Notez que si l'ADC a une résolution de n bits, le temps de conversion d'approximations successives prend n cycles.
+
+$T_{conversion} = Sampling Time + Channel Conversion Time$
+
+Pour la conversion ADC 12 bits, si le temps d'échantillonnage est réglé sur 4 cycles et l'horloge ADC est réglée sur 16 MHz, alors on a :
+
+$T_{conversion}=4+12=16 cycles = 1\micro s$ 
+
+Une durée d'échantillonnage plus longue est recommandée si l'ADC répond aux exigences de vitesse de l'application. Comme indiqué précédemment, pour obtenir une conversion analogique-numérique précise, le commutateur de capture du composant SAR doit être fermé pendant une durée suffisante.
+
+## Erreur d'échantillonnage ADC
+
+To be completed ...
+
+## Diagramme ADC
+
+To be completed ...
+
+
+## Mode de conversion de l'ADC
+
+Le module ADC effectue des conversions sur les canaux de conversion sélectionnés en mode de conversion **single** ou en mode de conversion **continuous**.
+
+### One Input Channel
+
+Considérons d'abord une convention unique sur un canal d'entrée.
+
+- Pour un canal du groupe normal, le canal cible est déterminé par le bit SQ1[4:0] dans le registre SQR1. Le registre de données ADC 16 bits (ADC_DR) contient le résultat de la conversion. Après la conversion, l'indicateur de fin de conversion régulière (EOC) est défini dans le registre ISR. Le module ADC génère une demande d'interruption si le bit EOCIE est défini dans le registre d'activation d'interruption (IER).
+
+- Pour un canal du groupe injecté, les bits JSQ1[4:0] dans les registres JSQR sélectionnent le canal de conversion, le registre 16 bits ADC_JDR1 contient le résultat de la conversion. Après le canal de conversion. Le registre 16 bits ADC_JDR1 contient le résultat de la conversion.
+Après la conversion, l'indicateur de fin de conversion injectée (JEOC) est défini dans le registre ISR. Une interruption ADC sera générée si le bit JEOCIE est défini dans le registre d'activation d'interruption (IER).
+
+Si le mode de conversion continue est utilisé sur un canal d'entrée, le module ADC démarre automatiquement une nouvelle conversion immédiatement après en avoir terminé une. Le résultat de la dernière conversion est sauvegardé dans le registre ADC_DR pour un canal normal et dans le registre ADC_JDR1 pour un canal injecté. Le bit CONT du registre CFGR active le mode continu.
+
+
+
 
 
