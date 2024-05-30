@@ -15,7 +15,7 @@ Les trois paramètres de performance clés des ADC sont :
 ## Architecture de l'ADC
 
 Il y a 3 principales architectures possibles concernant les ADC : 
-- Les ADC **_sigma-delta_** : Pour les applications qui nécessite peu de vitesse d'échantillonnage mais une haute résolution. Typiquement moins de 100000 échantillons/secondes avec une résolution de 12 à 24 bites. Ils sont utilisés pour les applications audio ou encore largement utilisé dans les téléphones modernes. 
+- Les ADC **_sigma-delta_** : Pour les applications qui nécessite peu de vitesse d'échantillonnage mais une haute résolution. Typiquement moins de 100000 échantillons/secondes avec une résolution de 12 à 24 bits. Ils sont utilisés pour les applications audio ou encore largement utilisé dans les téléphones modernes. 
 - Les ADC **_successive-approximation_** (SAR) : Pour les applications qui ont peu d'énergie. Typiquement moins de 5 millions d'échantillons/secondes.
 - Les ADC **_pipelined_** : Pour les applications qui nécessite une vitesse d'échantillonnage importante. Typiquement : les oscilloscopes, les télévisions, les communications radars qui ont besoin d'une vitesse d'échantillonnage supérieur à 5 millions d'échantillons/secondes. Et typiquement une faible résolution inférieur à 18 bits. 
 
