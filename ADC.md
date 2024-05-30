@@ -55,6 +55,8 @@ A noter qu'on peut aussi remonter des interruptions ou lever des watchdogs si on
 
 ## Échantillonnage et maintien
 
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/e131b527-60f3-428b-b553-f619adeb04f3)
+
 Le sample-and-hold amplifier (SHA) comprend un condensateur commuté et un amplificateur opérationnel, qui sont utilisés pour échantillonner la tension d'entrée analogique $V_{in}$ et maintenir la valeur pendant un certain temps pour un traitement CAN ultérieur. Le circuit d'échantillonnage et de maintien est un simple circuit résistance-condensateur.
 
 Lorsque l'interrupteur est fermé, la tension aux bornes du condensateur $V_c$ augmente de façon exponentielle, comme le montre l'équation suivante :
@@ -92,7 +94,7 @@ Le module ADC effectue des conversions sur les canaux de conversion sélectionn�
 
 ### One Input Channel
 
-Considérons d'abord une convention unique sur un canal d'entrée.
+Considérons d'abord une conversion **single** sur un canal d'entrée.
 
 - Pour un canal du groupe normal, le canal cible est déterminé par le bit SQ1[4:0] dans le registre SQR1. Le registre de données ADC 16 bits (ADC_DR) contient le résultat de la conversion. Après la conversion, l'indicateur de fin de conversion régulière (EOC) est défini dans le registre ISR. Le module ADC génère une demande d'interruption si le bit EOCIE est défini dans le registre d'activation d'interruption (IER).
 
@@ -101,7 +103,20 @@ Après la conversion, l'indicateur de fin de conversion injectée (JEOC) est dé
 
 Si le mode de conversion continue est utilisé sur un canal d'entrée, le module ADC démarre automatiquement une nouvelle conversion immédiatement après en avoir terminé une. Le résultat de la dernière conversion est sauvegardé dans le registre ADC_DR pour un canal normal et dans le registre ADC_JDR1 pour un canal injecté. Le bit CONT du registre CFGR active le mode continu.
 
+### Multiple Input Channels
 
+Le module ADC peut effectuer un échantillonnage et des conversions sur un ensemble de canaux d'entrée prédéfinis de manière circulaire. Le schéma de conversion est appelé mode **scan**.
+
+Pour un groupe régulier., ce mode analyse tous les canaux définis dans les registres ADC_SQR1, ADC_SQR2, ADC_SQR3 et ADC_SQR4.
+Pour un groupe injecté, les canaux à analyser sont sélectionnés via le registre ADC_JSQR. L'ADC convertit un canal du groupe puis continue successivement à convertir le canal suivant du groupe.
+
+L'opération de conversion peut être configurée pour être effectuée une seule fois ou de manière répétée, en fonction du bit CONT dans le registre ADC_CFGR. Pour le groupe injecté, il existe un enregistreur de données pour chaque canal injecté. Cependant, pour un groupe normal, il n'existe qu'un seul registre de données partagé par tous les canaux de ce groupe. Ainsi, après chaque conversion dans un groupe régulier, le logiciel doit lire le registre de données entre les échantillonnages continus.
+
+Après chaque conversion, le résultat de l'ADC doit être copié dans un tampon utilisateur car l'ADC peut écraser les registres de données de l'ADC (DR, JDR1, JDR2, JDR3 et JDR4). Une demande d'interruption ou une demande DMA peut être déclenchée à la fin de chaque conversion si elle est activée. Ainsi, pour réduire la surcharge logicielle, nous utilisons souvent le gestionnaire d'interruption ADC ou le contrôleur DMA pour copier les résultats ADC dans un tampon utilisateur.
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/b02aa273-d62e-404b-93c6-9bcbaac6499e)
+
+Ref : https://wiki.st.com/stm32mcu/wiki/Getting_started_with_ADC
 
 
 
