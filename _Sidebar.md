@@ -109,6 +109,7 @@
 * [Programmation et Debug](PROGRAMMATION_AND_DEBUG)
 * [JTAG](JTAG)
 * [SWD](SWD)
+* [ITM](ITM)
 
 *La programmation embarquée*
 
