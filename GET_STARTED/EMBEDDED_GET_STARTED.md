@@ -1,5 +1,12 @@
-## Introduction aux systèmes embarqués :
+# Les systèmes embarqués
 
+Un système embarqué est généralement un système de petite taille, munie d'une batterie qui doit effectuer une action bien précise.
+Il doit être adapté au cas d'usage. Trouvant un compromis entre autonomie, prix , puissance de calcul et sa taille.
+Un exemple concret : le téléphone portable, objets IOT ...
+
+![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/93a9f7cc-fcd5-430f-bb1a-ae0db059fb24)
+
+## Introduction 
 Un système embarqué est un ensemble électronique et/ou informatique intégré comme composant d'un environnement plus important.
 
 On distingue plusieurs types de circuit qui peuvent être analogique ou numérique (donc souvent programmable) 
