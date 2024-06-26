@@ -119,6 +119,7 @@
 * [L'assembleur ARM](ASSEMBLER_ARM)
 * [Les opérations atomiques](ATOMICS)
 * [Bootloader : U-Boot](U-BOOT)
+* [SecureBoot](SecureBoot)
 * [Le langage C](C_LANGAGE)
 * [L'endianness](ENDIANNESS)
 * [La table des vecteurs d'interruption](VECTOR_TABLE)
