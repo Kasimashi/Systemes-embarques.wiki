@@ -66,4 +66,5 @@ OCW Operating Channel Width
 FC Frequency Carrier
 RBW Résolution Band Width (In Hz)
 ERP Effective radiated power
+OBW The occupied bandwidth
 ```
