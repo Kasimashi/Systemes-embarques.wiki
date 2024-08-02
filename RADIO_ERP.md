@@ -7,5 +7,5 @@ La puissance apparente rayonnée (E.R.P) est la puissance rayonnée dans la dire
 Formule pour trouver la Puissance Apparente Rayonnée (ERP),
 - P = puissance max. en W (sortie du TX ou après l'ampli),
 - dB = gain résultant (gain de l'antenne moins pertes et atténuations),
-- ERP = PAR = Puissance Apparente Rayonnée, à calculer pour chaque antenne et chaque bande de fréquences utilisée puisque les paramètres (gain, atténuation etc...) varient de cas en cas !
+- ERP(dBm) = PAR = Puissance Apparente Rayonnée, à calculer pour chaque antenne et chaque bande de fréquences utilisée puisque les paramètres (gain, atténuation etc...) varient de cas en cas !
 
