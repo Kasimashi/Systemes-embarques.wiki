@@ -199,7 +199,7 @@ Les systèmes asservis dans les systèmes embarqués :
 - [Amplificateur faible bruit (LNA)](LNA)
 - [Received Signal Streigth Indicator (RSSI)](RSSI)
 
-**Les Tests Electromagnétiques**
+**Les Tests Electromagnétiques (EMC)**
 - [ETSI (European Telecommunications Standards Institute)](RADIO_ETSI_CEM)
 
 **Les Tests Radio Fréquence**
