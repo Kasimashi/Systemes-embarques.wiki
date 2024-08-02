@@ -201,7 +201,7 @@ Les systèmes asservis dans les systèmes embarqués :
 - [Received Signal Streigth Indicator (RSSI)](RSSI)
 
 **Les Tests Radio Fréquence**
-- [Emissions parasites (Spurious)](RADIO_SPURIOUS)
+- [Emissions parasites (Radiated-Spurious-Emissions)](RADIO_SPURIOUS)
 
 **Modulation**
 
