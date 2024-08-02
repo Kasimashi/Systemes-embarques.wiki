@@ -1,0 +1,3 @@
+# Effective Radiated Power (ERP)
+
+La puissance apparente rayonnée (E.R.P) est la puissance rayonnée dans la direction de la puissance maximale rayonnée dans des conditions de mesures spécifiées pour toute condition de modulation. Pour les équipements dotés d'une connexion d'antenne permanente ou temporaire, elle peut être considérée comme la puissance délivrée par ce connecteur en tenant compte du gain de l'antenne.
