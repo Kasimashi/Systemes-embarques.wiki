@@ -55,3 +55,15 @@ EXTI	External Interrupt
 SVC		Software interrupt
 ISR Interrupt Service Routine
 ```
+
+Radio
+```
+EIRP Effective Isotropic Radiated Power
+EMI Electromagnetic Interference
+RFI Radio Frequency Interference
+RSE Radiated Spurious Emissions
+OCW Operating Channel Width
+FC Frequency Carrier
+RBW Résolution Band Width (In Hz)
+ERP Effective radiated power
+```
