@@ -201,7 +201,7 @@ Les systèmes asservis dans les systèmes embarqués :
 - [Received Signal Streigth Indicator (RSSI)](RSSI)
 
 **Les Tests Radio Fréquence**
-- [Norme ETSI EN 300 220-1](https://www.etsi.org/deliver/etsi_en/300200_300299/30022001/03.01.01_60/en_30022001v030101p.pdf)
+- [ETSI (European Telecommunications Standards Institute)](RADIO_ETSI)
 - [Emissions : Emissions parasites (Radiated-Spurious-Emissions)](RADIO_SPURIOUS)
 - [Emissions : Effective radiated power / Puissance apparente rayonnée (ERP/PAR)](RADIO_ERP)
 - [Emissions : Occupied Bandwidth (OBW)](RADIO_OBW)
