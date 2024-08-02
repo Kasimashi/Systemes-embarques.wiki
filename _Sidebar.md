@@ -202,7 +202,7 @@ Les systèmes asservis dans les systèmes embarqués :
 
 **Les Tests Radio Fréquence**
 - [Emissions parasites (Radiated-Spurious-Emissions)](RADIO_SPURIOUS)
-- [Effective radiated power (ERP)](RADIO_ERP)
+- [Effective radiated power / Puissance apparente rayonnée (ERP/PAR)](RADIO_ERP)
 
 **Modulation**
 
