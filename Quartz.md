@@ -20,3 +20,12 @@ Il est possible alors d'utiliser ce compteur comme une horloge ou pour cadencer 
 ## Oscillateur TCXO
 
 Dans certaines circonstances, généralement des conceptions de petit format avec une dissipation thermique réduite ou des environnements avec des variations de température extrêmes, il peut être nécessaire d'utiliser un TCXO (Temperature Compensated Crystal Oscillator) pour obtenir une meilleure précision.
+
+## Oscillateur XO
+
+## Oscillateur VCXO
+
+Les oscillateurs VCXO (oscillateurs à quartz contrôlés en tension) sont utilisés dans les conceptions qui doivent contrôler la fréquence de sortie via un PLL numérique externe. La fréquence VCXO est tirée par la tension de commande (Vc) appliquée. Ceci peut servir à maintenir une fréquence de sortie fixe souhaitée au fil du temps pour contrebalancer le vieillissement du quartz qui causerait autrement une dérive. Le concepteur/ingénieur a besoin de connaître la gamme de traction pour le VCXO sélectionné.
+
+La plage de traction totale est le décalage de fréquence égal de la tension de commande minimum à la tension de commande maximum ; il s'agit typiquement de 50 à 200 ppm max.
+
