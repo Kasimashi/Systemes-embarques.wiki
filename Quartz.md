@@ -17,4 +17,6 @@ Il est possible alors d'utiliser ce compteur comme une horloge ou pour cadencer 
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/9224d992-1113-47d5-a9a8-448eda46e8cb)
 
+## Oscillateur TCXO
 
+Dans certaines circonstances, généralement des conceptions de petit format avec une dissipation thermique réduite ou des environnements avec des variations de température extrêmes, il peut être nécessaire d'utiliser un TCXO (Temperature Compensated Crystal Oscillator) pour obtenir une meilleure précision.
