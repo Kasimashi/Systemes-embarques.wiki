@@ -82,10 +82,19 @@ Lors du stockage de données telles que des tableaux dans la mémoire Flash, nou
 NVM3 ne prend pas en charge la lecture et l'écriture de parties d'un objet. Si l'application souhaite accéder aux index individuellement, chaque index doit être accessible à l'aide d'une clé unique.
 
 
+## Durée de vie de la Flash
 
+Toutes les implémentations de stockage de données Flash de Silicon Labs utilisent une certaine forme de nivellement de l'usure pour prolonger la durée de vie du flash. L'efficacité du nivellement de l'usure dépend de l'implémentation, du type de données stockées et de la fréquence de mise à jour. Les principaux facteurs qui affectent le nivellement de l'usure et donc la durée de vie du flash sont les suivants :
 
+• Taille de la mémoire flash utilisée pour le stockage des données : une plus grande surface de mémoire flash augmente la durée de vie de la mémoire flash. Pour NVM3, le nombre de pages flash utilisées pour le stockage des données peut être configuré, tandis que les autres implémentations utilisent des tailles de stockage fixes.
 
+• Surcharge stockée par objet : lors de l'écriture de données dans le stockage d'objets, certains octets de surcharge sont ajoutés pour identifier les données. Une implémentation avec moins de surcharge signifie que les objets de données occupent moins d'espace dans la mémoire flash et offre une durée de vie de la mémoire flash plus longue.
 
+• Alignement sur la taille minimale de l'objet : les objets sont stockés en multiples de la plus petite taille d'objet. Si la taille des données ne correspond pas à cette taille, des octets de remplissage sont ajoutés, ce qui augmente les données stockées et réduit la durée de vie de la mémoire flash. Par exemple, lors du stockage d'objets 16 bits, NVM3 et PS Store ajoutent deux octets de remplissage supplémentaires en plus des octets de surcharge. SimEEv1/v2 sont capables de stocker des objets de données 16 bits sans remplissage.
+
+• Stockage restant après le stockage de base : pour les implémentations utilisant des pages virtuelles, lors du passage à une nouvelle page virtuelle, une instance de chaque objet est écrite sur la page. Le reste de la page virtuelle peut ensuite être utilisé pour stocker de nouvelles écritures des objets. Si beaucoup d'espace est utilisé pour stocker une instance de chaque objet, il reste peu d'espace dans la page virtuelle pour l'utiliser pour niveler l'usure des écritures d'objet suivantes. La durée de vie de la mémoire flash sera donc réduite lorsque la quantité totale de données d'objet est importante par rapport à la taille de la page virtuelle. Même pour NVM3, où les pages virtuelles ne sont pas utilisées, la durée de vie de la mémoire flash est limitée par l'espace disponible du stockage NVM3 total.
+
+Pour aider à surveiller l'usure réelle du flash, NVM3 et SimEEv1/v2 incluent des appels de fonction pour signaler le nombre d'effacements de pages des pages flash de stockage de données. Ces compteurs d'effacement peuvent être lus lors des tests accélérés de durée de vie d'un produit pour vérifier si le flash s'use à un rythme acceptable.
 
 ## References
 
