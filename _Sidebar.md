@@ -128,6 +128,7 @@
 * [La chaine de compilation, compilation, linker](TOOLCHAIN)
 * [Les horloges](CLOCKS)
 * [Les GPIOs](GPIOS)
+* [Multiplexage des GPIOs](GPIOS_MULTIPLEX)
 * [Les Timers](TIMERS)
 * [Le SysTick](SYSTICK)
 * [Direct Memory Access (DMA)](DMA)
