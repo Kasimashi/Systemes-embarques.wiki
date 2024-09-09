@@ -12,6 +12,15 @@ Toutes les résistances ont 3 caractéristiques très importantes :
 - Une Tension Nominale (350V)
 - Une Puissance Nominale 0.5 Watts : se calcul avec la formule : $P=Ri^{2}$ avec $i=U/R$, **si on dépasse cette valeur la résistance sera détruite**.
 
+Exemple de puissance nominale suivant le type de résistance : 
+
+Type | Power Rating | Stability
+-- | -- | --
+Metal Film | Very low at less than 3 Watts | High 1%
+Carbon | Low at less than 5 Watts | Low 20%
+Wirewound | High up to 500 Watts | High 1%
+
+
 Plus la résistance est grande : Plus la chaleur sera dissipe sur la surface et pourra donc supporter de grosse température : donc la puissance nominale sera élevé 
 
 ## Comment ça marche ?
