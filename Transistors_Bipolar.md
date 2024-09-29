@@ -43,6 +43,6 @@ Dans ce cas : ⚠️ $iC = \beta \times iB$⚠️
 
 $iC \neq \beta \times iB$
 
-![image](https://github.com/user-attachments/assets/3272c067-debf-4088-aeb2-7e6adc1b0662)
+![image](https://github.com/user-attachments/assets/062c3f9c-216e-491a-a10b-e06d983408b7)
 
 
