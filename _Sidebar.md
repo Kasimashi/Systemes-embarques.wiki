@@ -32,6 +32,7 @@
 
 * [Un peu de vocabulaire](Hardware_vocab)
 * [La masse / la terre](MasseTerre)
+* [Les fusibles](Fusibles)
 * [Le Quartz](Quartz)
 * [La diode](Diode)
 * [La LED](LED)
