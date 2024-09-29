@@ -17,7 +17,7 @@ Moyen mémo : N**P**N P**N**P :
 - P pour tension positive (passant)
 - N pour négatif (bloquant)
 
-⚠️  Le courant rentre par le collecteur et sort par l'émetteur, la base pilote.
+⚠️  **Le courant rentre par le collecteur et sort par l'émetteur, la base pilote.**
 
 ![image](https://github.com/user-attachments/assets/c59b17c0-32c0-43ce-9e0f-c4972c71d4c3)
 
