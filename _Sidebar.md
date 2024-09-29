@@ -31,6 +31,8 @@
 **L'électronique**
 
 * [Un peu de vocabulaire](Hardware_vocab)
+* [La masse](Masse)
+* [La terre](Terre)
 * [Le Quartz](Quartz)
 * [La diode](Diode)
 * [La LED](LED)
