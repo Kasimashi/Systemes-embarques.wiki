@@ -33,20 +33,16 @@ $iC = \beta \times iB$
 Analogie : le courant qui passe dans IB permet un "ajustement automatique de la valeur de la résistance du transistor" 
 ![image](https://github.com/user-attachments/assets/74d362d9-6a59-494d-9a39-c0551d0b61cf)
 
-## Transistor bloqué / en régime linéaire : 
+## Transistor bloqué / en régime linéaire / statique : 
+
+Dans ce cas : ⚠️ $iC = \beta \times iB$⚠️
 
 ![image](https://github.com/user-attachments/assets/89ff75fb-246d-4f51-82c7-9535b8a9b8d5)
 
 ## Transistor saturé : 
 
+$iC \neq \beta \times iB$
+
 ![image](https://github.com/user-attachments/assets/3272c067-debf-4088-aeb2-7e6adc1b0662)
 
 
-## Régime statique
-
-
-## Régime saturé
-
-
-
-$iC \neq \beta \times iB$
