@@ -109,7 +109,7 @@
   * [Disjoncteur](Disjoncteur)
   * [Différentiel](Différentiel)
   * [Coupe-Circuit](CoupeCircuit)
-  * [Contacteur](Contacteur)
+  * [Contacteur / Relais](Contacteur)
 
 **Les capteurs et sensors**
 
