@@ -1,17 +1,17 @@
 # La diode
 
+## Introduction
+
 ![image](https://github.com/user-attachments/assets/7342dbf6-9c96-4a09-be32-8aeb203cdc96)
 
-Caractéristique d'une diode : 
-- Tension de seuil
+## Caractéristique d'une diode
 
-![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/aa9932d9-1ba3-4fc9-9326-bb6b429ee235)
+- Tension de seuil
+- Tension de Breakdown (inverse) ou de claquage.
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/aedf1f55-9fe0-45dd-88bf-a16d758dffec)
 
-
 ## La diode Zener
-
 
 On reconnait la diode zener d'une autre diode par son symbole particulier : 
 
@@ -44,6 +44,11 @@ Les diodes Schottky peuvent être utilisées pour protéger les circuits des ré
 Les diodes Schottky peuvent également être utilisées dans des conceptions RF où leur commutation rapide, leurs faibles chutes de tension directe et leur faible capacité font d'elles des éléments utiles pour les détecteurs et les commutateurs échantillonneurs.
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/bc5b33ae-5737-4bef-a453-6da35001465e)
+
+## Diode CMS/SMD
+
+![image](https://github.com/user-attachments/assets/cc145c00-abce-4601-8099-4090036e3e55)
+
 
 ## Diode de protection ESD
 
