@@ -1,5 +1,7 @@
 # La diode
 
+![image](https://github.com/user-attachments/assets/7342dbf6-9c96-4a09-be32-8aeb203cdc96)
+
 Caractéristique d'une diode : 
 - Tension de seuil
 
