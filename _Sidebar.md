@@ -37,6 +37,8 @@
 * [Les caractéristiques électrique d'un processeur](ElectricalCharacteristic)
 * [Température d'un système](Temperature_System)
 * [Les Transistors](Transistors)
+  * [Les Transistors Bipolaires](Transistors_Bipolar)
+  * [Les Transistors à effet de champs](Transistors_EffetChamp)
 * [Les Résistances](Resistors)
 * [Les Relais](Relais)
 * [Push Pull et Drain Ouvert](PushPullOpenDrain)
