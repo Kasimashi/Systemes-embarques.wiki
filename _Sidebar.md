@@ -102,13 +102,14 @@
 
 * [Transport de l'électricité](Elec_transport)
 * [Electricité Domestique](Elec_domestique)
+* [Danger Electrique](Elec_Danger)
+* [Facteur de puissance λ](Power_Factor)
+* [Electricité Industrielle](ElectIndusSchemas)
+  * [Interrupteur et commutateur](Elect_Interrupt_Com)
   * [Disjoncteur](Disjoncteur)
   * [Différentiel](Différentiel)
   * [Coupe-Circuit](CoupeCircuit)
   * [Contacteur](Contacteur)
-* [Danger Electrique](Elec_Danger)
-* [Facteur de puissance λ](Power_Factor)
-* [Electricité Industrielle](ElectIndusSchemas)
 
 **Les capteurs et sensors**
 
