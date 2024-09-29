@@ -108,6 +108,7 @@
   * [Contacteur](Contacteur)
 * [Danger Electrique](Elec_Danger)
 * [Facteur de puissance λ](Power_Factor)
+* [Electricité Industrielle](ElectIndusSchemas)
 
 **Les capteurs et sensors**
 
