@@ -1,7 +1,10 @@
 # La masse et la terre
 
 Correspond à la **référence de tension d'un circuit** !
-Si c'est une masse elle peut être différente de 0V.
+
+Il peut y avoir plusieurs masses sur un circuit.
+
+Si c'est une masse elle peut être différente de la tension de 0V.
 
 ## Symboles
 
