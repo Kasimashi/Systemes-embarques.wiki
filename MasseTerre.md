@@ -12,7 +12,7 @@ Si c'est une masse elle peut être différente de la tension de 0V.
 
 ## La masse
 
-Correspond à une tension de référence **qui peut être différent de 0V**
+Correspond à une tension de référence qui est au potentiel de la terre (Peut être différent de 0V)
 
 ## La Terre
 
