@@ -9,7 +9,7 @@ La mémoire cache est un type de mémoire vive (RAM) à laquelle le microprocess
 
 Elle peut être de différents niveau L1,L2 ou L3.
 
-![image](https://github.com/user-attachments/assets/f1fe1d58-6b28-4952-8562-18c4fca0067f)
+![image](https://github.com/user-attachments/assets/97ce1b53-cae9-43a2-bcb2-8f2cd4aa5a5a)
 
 C'est une mémoire qui est très rapide mais très chère à produire et de faible capacité.
 En réalité cette mémoire est constitué de block de la mémoire RAM.
