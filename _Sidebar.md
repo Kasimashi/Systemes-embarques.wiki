@@ -62,6 +62,10 @@
 
 **Les circuits hardware à connaitre**
 
+* Les circuits équivalents
+  * [Association de condensateur](Condensateur_Eq)
+  * [Association de bobines](Bobine_Eq)
+  * [Association de résistances](Resistors_Eq)
 * [Pont Diviseur de Tension](Pont_Diviseur)
 * [Diode de roue libre](Free_Wheel_Diode)
 * [Redresseur ou pont de diode](Redresseur_pont_diode)
