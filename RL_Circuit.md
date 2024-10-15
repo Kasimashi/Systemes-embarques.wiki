@@ -20,3 +20,6 @@ $i(t) = \frac{E}{R} (1 - \exp(\frac{-t}{L/R}))$
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/8084e7fc-e555-43a0-aa2e-d2c12dfca8c9)
 
+![image](https://github.com/user-attachments/assets/36f392f4-fca9-42ad-b57f-fecd9d365913)
+
+
