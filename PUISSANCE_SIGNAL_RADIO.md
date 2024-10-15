@@ -108,6 +108,8 @@ Augmentation | Coefficient | Réduction | Coefficient
 30 dB | 1.000 x | -30 dB | 0,001 x
 40 dB | 10.000 x | -40 dB | 0,0001 x
 
+![image](https://github.com/user-attachments/assets/c4880665-f672-46be-91ea-503abbdf6bf2)
+
 ## Astuce de calcul
 
 Il est possible de manipuler les mathématiques RF sans utiliser les logarithmes, afin de trouver des valeurs approchées. Nous connaissons déjà la règle des 6 dB, qui indique que pour doubler la distance utile, la puissance du signal doit être augmentée de 6 dB, ce qui revient à multiplier la puissance absolue émise par 4 (2 x 3 dB).
