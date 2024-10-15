@@ -63,6 +63,7 @@
 **Les circuits hardware à connaitre**
 
 * [Pont Diviseur de Tension](Pont_Diviseur)
+* [Diode de roue libre](Free_Wheel_Diode)
 * [Redresseur ou pont de diode](Redresseur_pont_diode)
 * [Onduleur](Onduleur)
 * [Alimentation Linéaire/Continue](Alim_continue)
