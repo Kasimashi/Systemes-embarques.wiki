@@ -10,3 +10,14 @@ Comme le formule l'indique elle s'oppose à la variation de courant.  **Donc une
 | :--------------- |:---------------:|
 | $U= L \times \dfrac{di}{dt}$  |   $Z= \frac{U}{i} = jL\omega$       |
 
+La bobine a également une résistance interne, notée r, en ohms (r minuscule pour ne pas confondre avec les autres résistances).
+Souvent la résistance interne r sera négligée par rapport aux autres résistances du circuit.
+Quand le r est négligé, on parle de bobine idéale.
+On a alors deux notations, l’une faisant apparaître la résistance interne, l’autre non :
+
+![image](https://github.com/user-attachments/assets/7c322663-0a84-4795-8700-fb37cdffa35f)
+
+ou
+
+![image](https://github.com/user-attachments/assets/0b2e5c21-ae5f-45b4-9d7c-69c934b8add2)
+
