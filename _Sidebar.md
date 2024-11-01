@@ -198,6 +198,7 @@
 * [ARP](ARP)
 * [HTTP](HTTP)
 * [MODBUS](MODBUS)
+* [OPC-UA](OPCUA)
 * [MQTT](MQTT)
 * [DALI](DALI)
 * [NMEA](NMEA)
