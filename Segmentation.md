@@ -67,3 +67,7 @@ int main(void)
 }
 ```
 Dans le premier cas pour la variables `myvarOutMain` cette dernière est conservée dans le "heap", et pour la variables `myvarInMain` cette dernière est conservée dans la pile.
+
+## More
+
+https://mcuoneclipse.com/2013/04/14/text-data-and-bss-code-and-data-size-explained/
