@@ -134,6 +134,7 @@
 * [Les registres](REGISTERS)
 * [L'assembleur ARM](ASSEMBLER_ARM)
 * [Les opérations atomiques](ATOMICS)
+* [Segmentation d'un programme](Segmentation)
 * [Bootloader : U-Boot](U-BOOT)
 * [SecureBoot](SecureBoot)
 * [Le langage C](C_LANGAGE)
