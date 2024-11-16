@@ -241,6 +241,7 @@ Les systèmes asservis dans les systèmes embarqués :
 
 **WPAN**
 - [Le bluetooth](BLUETOOH)
+  - [Le bluetooth Low Energy (BLE)](BLUETOOTH_BLE)
 - [ZigBee](ZIGBEE)
 - [Infrarouge](INFRAROUGE)
 - [RFID](RFID)
