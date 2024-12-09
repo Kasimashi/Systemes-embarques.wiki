@@ -36,6 +36,13 @@ Une trame de transmission commence par un mot de start de 8 bits (00000001) et d
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/ebae9a24-930a-42de-9c35-d90308fabbf9)
 
+Les principaux signaux d'USB sont :
+
+D+ et D− : Lignes de données pour la communication série.
+Vbus : Ligne d'alimentation (5 V).
+GND : Ligne de masse.
+ID : Signal d'identification (dans USB OTG).
+Signaux supplémentaires pour des vitesses plus rapides (USB 3.x).
 
 ## Vitesse de transmission
 
