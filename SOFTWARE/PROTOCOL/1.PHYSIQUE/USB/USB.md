@@ -38,11 +38,11 @@ Une trame de transmission commence par un mot de start de 8 bits (00000001) et d
 
 Les principaux signaux d'USB sont :
 
-D+ et D− : Lignes de données pour la communication série.
-Vbus : Ligne d'alimentation (5 V).
-GND : Ligne de masse.
-ID : Signal d'identification (dans USB OTG).
-Signaux supplémentaires pour des vitesses plus rapides (USB 3.x).
+- D+ et D− : Lignes de données pour la communication série.
+- Vbus : Ligne d'alimentation (5 V).
+- GND : Ligne de masse.
+- ID : Signal d'identification (dans USB OTG).
+- Signaux supplémentaires pour des vitesses plus rapides (USB 3.x).
 
 ## Vitesse de transmission
 
