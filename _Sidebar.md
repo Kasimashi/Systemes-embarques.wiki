@@ -173,6 +173,7 @@
 * [Le noyau Linux](Linux_Kernel)
 * [Les types de fichiers](Linux_Filetype)
 * [Les modules](Linux_Module)
+* [Le Device Tree](Linux_DeviceTree)
 * [Le système de fichier Linux](Linux_Filesystem)
   * [/boot](Linux_boot)
   * [/etc](Linux_etc)
