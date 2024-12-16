@@ -56,7 +56,7 @@ int main() {
 
 Sous Windows, DeviceIoControl() est utilisé à la place de ioctl(). Voici un exemple basique :
 
-```
+```C
 #include <windows.h>
 #include <stdio.h>
 
