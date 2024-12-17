@@ -2,6 +2,8 @@
 
 Les **modules Linux** sont des composants logiciels qui étendent les fonctionnalités du noyau sans avoir à recompiler ou redémarrer le système. Ils permettent d'ajouter des fonctionnalités ou de prendre en charge du matériel spécifique à un système Linux. Un module peut être chargé ou déchargé dynamiquement pendant l'exécution du système.
 
+![image](https://github.com/user-attachments/assets/85080d9b-0190-49bc-8d4e-69048fd96fd4)
+
 ## Principaux aspects des modules Linux
 
 ### 1. Définition
