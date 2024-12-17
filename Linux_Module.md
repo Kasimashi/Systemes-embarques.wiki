@@ -60,6 +60,8 @@ sudo rmmod <module_name>
 modinfo <module_name>
 ```
 
+![image](https://github.com/user-attachments/assets/31de8fe3-4d48-49fa-9879-dfe38a812e09)
+
 ## Exemple le module `dummy` (Simple Exemple)
 
 Le module dummy peut être utilisé pour créer une interface réseau virtuelle.
