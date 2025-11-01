@@ -6,6 +6,123 @@
 
 ![img](https://github.com/user-attachments/assets/e0401bec-e5d8-49aa-b30f-2142fd81e1c3)
 
+# ⚙️ Les Fonctions de Coupure et de Protection Électrique
+
+---
+
+## 🔹 1. Fonction **Disjoncteur**
+
+### 🔸 Définition
+Le **disjoncteur** est un appareil qui **interrompt automatiquement** le courant en cas de :
+- **Surcharge** (courant trop élevé trop longtemps),
+- **Court-circuit** (courant très fort instantané),
+- Et parfois de **défaut d’isolement** (avec déclencheur différentiel intégré).
+
+Il peut aussi être **actionné manuellement** pour couper le circuit.
+
+### 🔸 Fonctions assurées
+| Fonction | Présente ? | Description |
+|-----------|-------------|-------------|
+| Coupure manuelle | ✅ | Permet d’ouvrir ou fermer un circuit manuellement |
+| Sectionnement | ✅ | Assure une isolation visible et sûre du circuit |
+| Protection contre les surintensités | ✅ | Contre surcharge et court-circuit |
+| Déclenchement automatique | ✅ | Interrompt seul le courant en cas de défaut |
+
+### 🔸 Exemple
+- Disjoncteur de branchement EDF (500 mA)  
+- Disjoncteurs divisionnaires 10 A, 16 A, 20 A dans le tableau électrique  
+
+---
+
+## 🔹 2. Fonction **Sectionneur**
+
+### 🔸 Définition
+Le **sectionneur** est un **appareil de coupure manuelle à vide**.  
+Il ne protège pas le circuit et **ne doit pas être manœuvré sous charge**.  
+Sa fonction principale est d’assurer un **isolement visible** pour intervenir en sécurité.
+
+### 🔸 Fonctions assurées
+| Fonction | Présente ? | Description |
+|-----------|-------------|-------------|
+| Coupure manuelle | ✅ (à vide uniquement) | Sert à isoler le circuit avant intervention |
+| Sectionnement | ✅ | Assure une séparation physique du circuit |
+| Protection contre surintensité | ❌ | Ne protège pas |
+| Déclenchement automatique | ❌ | Ne déclenche jamais seul |
+
+### 🔸 Exemple
+- Sectionneur à couteaux en tête de tableau industriel  
+- Interrupteur rotatif général sans déclencheur  
+
+---
+
+## 🔹 3. Fonction **Interrupteur-sectionneur**
+
+### 🔸 Définition
+L’**interrupteur-sectionneur** combine deux fonctions :
+- **Interrupteur** → peut couper en charge normale,  
+- **Sectionneur** → assure une isolation sûre du circuit.
+
+Il **ne protège pas** contre les surintensités, mais il permet une **coupure locale** sécurisée.
+
+### 🔸 Fonctions assurées
+| Fonction | Présente ? | Description |
+|-----------|-------------|-------------|
+| Coupure manuelle | ✅ | Peut couper un circuit en charge normale |
+| Sectionnement | ✅ | Assure une séparation physique sûre |
+| Protection contre surintensité | ❌ | Aucune protection intégrée |
+| Déclenchement automatique | ❌ | Ne réagit pas seul aux défauts |
+
+### 🔸 Exemple
+- Interrupteur-sectionneur de commande d’un tableau secondaire  
+- Commande de moteur ou d’un poste de travail  
+
+---
+
+## 🔹 4. Fonction **Déclenchement automatique**
+
+### 🔸 Définition
+Le **déclenchement automatique** est la capacité d’un appareil à **interrompre seul le courant** en cas de défaut.
+
+C’est une fonction présente dans :
+- Les **disjoncteurs** (thermique + magnétique),
+- Les **dispositifs différentiels** (détection de fuite à la terre).
+
+### 🔸 Types de déclenchement
+| Type de déclenchement | Appareil concerné | Principe |
+|------------------------|-------------------|-----------|
+| **Thermique** | Disjoncteur | Bilame se déforme sous la chaleur (surcharge) |
+| **Magnétique** | Disjoncteur | Électro-aimant déclenche instantanément (court-circuit) |
+| **Différentiel** | DDR / Disjoncteur différentiel | Détecte un déséquilibre phase/neutre (fuite à la terre) |
+
+---
+
+## 🧠 5. Tableau comparatif des fonctions
+
+| Appareil / Fonction | Coupure manuelle | Sectionnement | Protection surintensité | Déclenchement automatique | Usage typique |
+|----------------------|------------------|----------------|--------------------------|-----------------------------|----------------|
+| **Sectionneur** | ✅ (à vide) | ✅ | ❌ | ❌ | Isolement, consignation |
+| **Interrupteur-sectionneur** | ✅ | ✅ | ❌ | ❌ | Commande moteur / tableau |
+| **Disjoncteur** | ✅ | ✅ | ✅ | ✅ | Protection de circuit |
+| **Disjoncteur différentiel** | ✅ | ✅ | ✅ | ✅ (fuite à la terre) | Protection complète |
+
+---
+
+## ⚡ 6. Schéma logique d’utilisation
+
+```text
+[Alimentation]
+     │
+     ▼
+ [Sectionneur général]   ← Coupe l’installation pour maintenance
+     │
+     ▼
+ [Disjoncteur principal] ← Protège contre surcharge et court-circuit
+     │
+     ▼
+ [Interrupteur-sectionneur] ← Commande locale ou sous-tableau
+     │
+     ▼
+ [Disjoncteurs divisionnaires] ← Protègent les circuits terminaux
 
 # Exemples
 
