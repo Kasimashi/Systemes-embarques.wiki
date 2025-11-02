@@ -123,6 +123,7 @@ C’est une fonction présente dans :
      │
      ▼
  [Disjoncteurs divisionnaires] ← Protègent les circuits terminaux
+```
 
 # Exemples
 
