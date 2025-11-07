@@ -41,6 +41,7 @@ Il peut ensuite être réarmé d’une simple pression sur sa manette, à condit
 
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/8d08ee0e-7fb8-4eca-a92a-837587e633ff" />
 
+
 ## Courbes de déclenchements
 
 ### Explications
@@ -79,3 +80,19 @@ La courbe permet donc de laisser passer les surintensités temporaires (comme le
 - D : circuits industriels avec gros moteurs ou machines à fort courant d’appel
 
 💡 Astuce : si le disjoncteur saute trop souvent, c’est peut-être qu’il n’a pas la bonne courbe.
+
+### Pouvoir de coupure d’un disjoncteur
+
+Le **pouvoir de coupure** (Icu) est le **courant maximal de court-circuit** qu’un disjoncteur peut interrompre **en toute sécurité**.  
+- Exprimé en **kA**.  
+- Indispensable pour éviter **incendies ou dommages** en cas de court-circuit.
+
+#### Choix du disjoncteur
+- Estimer le courant de court-circuit maximal du réseau.  
+- Choisir un disjoncteur avec **Icu ≥ courant de court-circuit**.  
+
+| Paramètre          | Explication                         |
+|-------------------|-----------------------------------|
+| Pouvoir de coupure | Courant max qu’il peut interrompre |
+| Unité              | kA                                 |
+| Usage              | Sécurité contre les courts-circuits |
