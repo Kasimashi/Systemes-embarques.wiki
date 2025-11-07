@@ -1,4 +1,4 @@
-# Embout de cable
+# Embouts de câbles
 
 Un embout de câble (aussi appelé manchon ou cosse sertie) est une petite pièce, généralement métallique, que l’on fixe à l’extrémité d’un fil ou d’un câble électrique.
 
