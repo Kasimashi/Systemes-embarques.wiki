@@ -96,3 +96,31 @@ Le **pouvoir de coupure** (Icu) est le **courant maximal de court-circuit** qu�
 | Pouvoir de coupure | Courant max qu’il peut interrompre |
 | Unité              | kA                                 |
 | Usage              | Sécurité contre les courts-circuits |
+
+## Classe de limitation d’un disjoncteur
+
+La **classe de limitation** (ou **classe de rupture**) indique **la capacité d’un disjoncteur à limiter le courant de court-circuit** dans un réseau lorsqu’il se déclenche.
+
+---
+
+### 1️⃣ Définition
+- Lors d’un court-circuit, le courant peut atteindre une valeur très élevée avant d’être coupé.  
+- Un disjoncteur **limitateur** réduit le courant maximal qui circule, protégeant ainsi :
+  - Les conducteurs
+  - Les équipements en aval
+  - Le réseau électrique
+
+---
+
+### 2️⃣ Classes de limitation courantes
+
+| Classe | Courant de pointe maximum par rapport au Icu |
+|--------|--------------------------------------------|
+| **gG / 1** | 1,8 × Icu |
+| **2**      | 2 × Icu   |
+| **3**      | 2,5 × Icu |
+| **4**      | 3 × Icu   |
+
+> Plus la classe est basse, plus le disjoncteur limite efficacement le courant de court-circuit.
+
+---
