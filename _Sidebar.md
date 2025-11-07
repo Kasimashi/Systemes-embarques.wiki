@@ -112,7 +112,7 @@
 * [Danger Electrique](Elec_Danger)
 * [Facteur de puissance λ](Power_Factor)
 * [Electricité Industrielle](ElectIndusSchemas)
-  * [Les domaines de tensions)(Tensions_Domain)
+  * [Les domaines de tensions](Tensions_Domain)
   * [Interrupteur et commutateur](Elect_Interrupt_Com)
   * [Disjoncteur](Disjoncteur)
   * [Sectionneurs](Sectionneurs)
