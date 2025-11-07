@@ -9,6 +9,34 @@ Chaque disjoncteur divisionnaire est installé au départ d’un circuit. Dès q
 - Surchauffe : lorsque l’intensité des appareils branchés est trop importante et que **les câbles se mettent à chauffer**
 Il peut ensuite être réarmé d’une simple pression sur sa manette, à condition d’avoir d’abord éliminé le défaut - par exemple débrancher un appareil -
 
+## 1️⃣ Les deux parties du mécanisme
+
+<img width="600" height="401" alt="image" src="https://github.com/user-attachments/assets/e544584c-9693-4496-9f6b-da263d449be5" />
+
+### **A) Protection thermique**
+- Protège contre les **surcharges prolongées**.
+- Composant principal : **bilame métallique**.
+- **Fonctionnement** :
+  1. Le courant traverse la bilame.
+  2. La bilame chauffe proportionnellement au courant.
+  3. Si le courant dépasse la valeur nominale pendant un certain temps, la bilame se **déforme**.
+  4. Cette déformation actionne le mécanisme et ouvre les contacts.
+
+> ⚡ Plus le courant est élevé, plus la bilame chauffe vite → déclenchement plus rapide.
+
+---
+
+### **B) Protection magnétique**
+- Protège contre les **courants de court-circuit** (très élevés et instantanés).
+- Composant principal : **solénoïde ou bobine**.
+- **Fonctionnement** :
+  1. Le courant traverse la bobine.
+  2. Si le courant dépasse un seuil (selon la courbe B, C ou D), le champ magnétique attire un **cliquet ou axe métallique**.
+  3. Ce mouvement déclenche instantanément l’ouverture des contacts.
+
+> ⚡ Protection quasi **instantanée**, contrairement à la bilame.
+
+
 ## Apprendre à lire un disjoncteur
 
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/8d08ee0e-7fb8-4eca-a92a-837587e633ff" />
