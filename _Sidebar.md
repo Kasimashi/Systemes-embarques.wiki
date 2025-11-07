@@ -109,6 +109,7 @@
 
 * [Les bases](Les_Bases_Elec)
 * [Transport de l'électricité](Elec_transport)
+* [Sécurité Electrique](Elec_Securite)
 * [Electricité Domestique](Elec_domestique)
 * [Danger Electrique](Elec_Danger)
 * [Facteur de puissance λ](Power_Factor)
