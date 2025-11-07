@@ -19,6 +19,10 @@ Pour cela on peut imaginer un réservoir qui se charge ou se décharge en foncti
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/132ec528-082b-4592-a57e-dd78c0ea352d)
 
+## Marquage
+
+<img width="417" height="257" alt="image" src="https://github.com/user-attachments/assets/26831674-1e37-4009-bb2e-e66741634e00" />
+
 
 ## Le condensateur céramique
 
