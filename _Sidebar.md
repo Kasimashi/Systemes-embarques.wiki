@@ -107,6 +107,7 @@
 
 **Electricité**
 
+* [Les bases](Les_Bases_Elec)
 * [Transport de l'électricité](Elec_transport)
 * [Electricité Domestique](Elec_domestique)
 * [Danger Electrique](Elec_Danger)
