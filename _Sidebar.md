@@ -64,6 +64,8 @@
 * Mécaniques des cartes
   * [Embouts de câbles](Emboutcables)
   * [Les entretoises](Entretoises)
+  * [Les tailles des composants CMS](CMSSize)
+
 
 **Les circuits hardware à connaitre**
 
