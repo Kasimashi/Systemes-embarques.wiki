@@ -62,6 +62,7 @@
 * [Connecteur PCI](PCI_CONNECTOR)
 * [Connecteur SATA](SATA_CONNECTOR)
 * Mécaniques des cartes
+  * [Ebouts de câbles](Emboutcables)
   * [Les entretoises](Entretoises)
 
 **Les circuits hardware à connaitre**
