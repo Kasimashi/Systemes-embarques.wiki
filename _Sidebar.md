@@ -115,6 +115,8 @@
   * [Interrupteur et commutateur](Elect_Interrupt_Com)
   * [Disjoncteur](Disjoncteur)
   * [Sectionneurs](Sectionneurs)
+  * [Interrupteur](Interrupteur)
+  * [Interrupteur-Sectionneur](InterrupteurSectionneur)
   * [Différentiel](Différentiel)
   * [Coupe-Circuit](CoupeCircuit)
   * [Contacteur / Relais](Contacteur)
