@@ -14,6 +14,51 @@ Ils sont assurés par plusieurs acteurs tel que RTE qui se charge du transport d
 
 <img width="1024" height="542" alt="image" src="https://github.com/user-attachments/assets/a16f2909-ef46-4678-94c3-0b967f7e144b" />
 
+### Pourquoi transporte-t-on le courant en triphasé dans les lignes haute tension ?
+
+#### 🌐 1. Qu’est-ce que le triphasé ?
+Le **triphasé** est un système utilisant **trois courants alternatifs sinusoïdaux** :
+- de **même fréquence** (50 Hz en Europe),
+- de **même amplitude**,
+- mais **décalés de 120°** les uns par rapport aux autres.
+
+Ce système est noté souvent **3 × 230/400 V** en basse tension ou **HTA / HTB** pour les réseaux à haute tension.
+
+---
+
+#### ⚡ 2. Les avantages du triphasé
+
+##### ➤ a) Meilleure efficacité énergétique
+- En monophasé, la puissance instantanée **varie dans le temps** (elle "pulse").  
+- En triphasé, la somme des trois puissances est **constante** → le transport est plus **régulier** et **stable**.  
+- Résultat : moins de pertes, meilleure efficacité.
+
+---
+
+##### ➤ b) Réduction de la section des conducteurs
+- Pour **transporter la même puissance**, le triphasé nécessite **moins de cuivre (ou d’aluminium)** que le monophasé.  
+- Exemple : pour une même puissance P, les fils peuvent être **plus fins** ou **transporter plus loin** sans perte excessive.  
+- Donc : **économie de matériaux et d’énergie**.
+
+---
+
+#### ➤ c) Production et utilisation plus simples
+- Les **alternateurs** dans les centrales produisent naturellement du **triphasé** (3 bobines décalées de 120°).  
+- Les **moteurs électriques triphasés** sont :
+  - plus **puissants**,  
+  - plus **compacts**,  
+  - et démarrent **sans condensateur**.  
+
+C’est donc pratique **du générateur jusqu’à l’utilisateur industriel**.
+
+---
+
+##### ➤ d) Moins de pertes et meilleure stabilité
+- Le triphasé permet une **meilleure répartition du courant**.  
+- Les lignes peuvent être **équilibrées** (courants qui se compensent partiellement dans le neutre ou entre phases).  
+- Moins d’échauffement → **meilleure sécurité** et **plus longue durée de vie** du réseau.
+
+
 ### Les conducteurs
 
 1. Le fil électrique 20000V
