@@ -61,7 +61,8 @@
 * [Les mémoires non volatile](NON_VOLATILE_MEMORY)
 * [Connecteur PCI](PCI_CONNECTOR)
 * [Connecteur SATA](SATA_CONNECTOR)
-
+* Mécaniques des cartes
+  * [Les entretoises](Entretoises)
 **Les circuits hardware à connaitre**
 
 * Les circuits équivalents
