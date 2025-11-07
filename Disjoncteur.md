@@ -11,7 +11,7 @@ Il peut ensuite être réarmé d’une simple pression sur sa manette, à condit
 
 ## 1️⃣ Les deux parties du mécanisme
 
-<img width="600" height="401" alt="image" src="https://github.com/user-attachments/assets/e544584c-9693-4496-9f6b-da263d449be5" />
+<img width="711" height="542" alt="image" src="https://github.com/user-attachments/assets/859fbb41-470b-4416-b23c-56bc49f07be6" />
 
 ### **A) Protection thermique**
 - Protège contre les **surcharges prolongées**.
@@ -53,7 +53,7 @@ Axe horizontal : temps avant déclenchement
 
 Il existe plusieurs types de courbes : B, C, D, K, Z… selon le type de charge à protéger.
 
-<img width="450" height="450" alt="image" src="https://github.com/user-attachments/assets/b4ed8c39-d2b9-46a2-b3ca-b350fa1f3df9" />
+<img width="424" height="677" alt="image" src="https://github.com/user-attachments/assets/5e2ba347-e9c3-46a4-b7c1-9a127cc677c5" />
 
 ### Les courbes les plus courantes
 
