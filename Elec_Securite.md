@@ -1,6 +1,5 @@
 # ⚡ La Sécurité Électrique : Fondamentaux et Procédure de Consignation
 
-<img width="752" height="636" alt="image" src="https://github.com/user-attachments/assets/84b6c26c-11d7-43b3-82c9-717e8cba8aa4" />
 
 ## 🧭 Introduction à la sécurité électrique
 
@@ -9,6 +8,8 @@ Une installation électrique, même de faible tension, peut présenter des **dan
 
 Avant toute intervention sur un circuit, il est donc **obligatoire** de mettre en œuvre une **procédure de consignation** pour garantir l’absence de tension et empêcher tout réenclenchement accidentel.  
 Cette procédure repose sur **cinq étapes clés** : **Séparation**, **Condamnation**, **Identification**, **Vérification d’Absence de Tension (VAT)**, et **Mise à la Terre / Court-Circuit (MALT/CC)**.
+
+<img width="752" height="636" alt="image" src="https://github.com/user-attachments/assets/84b6c26c-11d7-43b3-82c9-717e8cba8aa4" />
 
 ---
 
