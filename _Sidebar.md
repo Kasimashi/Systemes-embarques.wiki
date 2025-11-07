@@ -114,6 +114,7 @@
 * [Electricité Industrielle](ElectIndusSchemas)
   * [Interrupteur et commutateur](Elect_Interrupt_Com)
   * [Disjoncteur](Disjoncteur)
+  * [Sectionneurs](Sectionneurs)
   * [Différentiel](Différentiel)
   * [Coupe-Circuit](CoupeCircuit)
   * [Contacteur / Relais](Contacteur)
