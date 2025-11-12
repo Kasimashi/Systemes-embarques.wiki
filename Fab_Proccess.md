@@ -1,4 +1,68 @@
-# Processus de fabrication des cartes électroniques (PCB assemblés)
+# Création du PCB
+
+# Fabrication d’un PCB (carte vierge)
+
+Voici les principales étapes pour fabriquer un PCB avant l’assemblage des composants.
+
+---
+
+## 1. Conception et préparation du design
+- Le circuit est conçu dans un logiciel de CAO électronique (Eagle, KiCad, Altium, etc.).
+- Exportation du design en **fichiers Gerber** pour la gravure des pistes et le perçage des trous.
+
+---
+
+## 2. Choix du matériau de base
+- Support : **résine époxy renforcée de fibre de verre (FR4)**.
+- Couche de cuivre laminée sur une ou deux faces (simple face, double face, ou multicouche).
+
+---
+
+## 3. Transfert du motif de circuit
+- Application d’un **film photo-résist** sur le cuivre.
+- **Photolithographie** : exposition aux UV à travers un film transparent avec le motif du circuit.
+- Le résiste durcit là où la lumière frappe, les zones non exposées restent solubles.
+
+---
+
+## 4. Gravure du cuivre
+- Immersion dans un bain chimique (acide ou peroxyde de fer) pour enlever le cuivre non protégé.
+- Seules les **pistes de cuivre** correspondant au circuit restent.
+
+---
+
+## 5. Perçage
+- Trous pour composants et vias percés avec des machines CNC.
+- Pour les PCB multicouches, les **vias sont métallisés** pour relier les différentes couches.
+
+---
+
+## 6. Déposition de couches supplémentaires (pour PCB multicouches)
+- Superposition de couches de cuivre et isolant.
+- Laminage à chaud pour former un bloc solide.
+- Gravure et connexion des couches internes via les vias.
+
+---
+
+## 7. Application du masque de soudure (solder mask)
+- Masque protecteur sur les pistes pour éviter les courts-circuits.
+- Appliqué en photo-résist, exposé aux UV et durci par cuisson.
+
+---
+
+## 8. Sérigraphie (silkscreen)
+- Impression des repères, logos, et valeurs de composants.
+- Facilite l’assemblage des composants sur la carte.
+
+---
+
+## 9. Finition
+- Revêtement protecteur sur les pads (HASL, ENIG, OSP) pour faciliter la soudure.
+- Découpe de la carte à sa forme finale (routing ou laser).
+
+---
+
+# Assemblage
 
 ## 1. Préparation du PCB
 - Fabrication des pistes, vias et pastilles selon le schéma du circuit.
