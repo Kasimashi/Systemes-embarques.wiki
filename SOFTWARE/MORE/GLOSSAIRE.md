@@ -70,7 +70,7 @@ Radio
 | ERP | Effective Radiated Power | Puissance rayonnée effective |
 | OBW | The Occupied Bandwidth | La largeur de bande occupée |
 
-# 📘 Glossaire des termes utilisés dans KiCad et les PCB
+# 📘 Glossaire des termes utilisés dans CAO et les PCB
 
 | Terme / Acronyme | Signification | Description |
 |------------------|---------------|-------------|
@@ -110,4 +110,10 @@ Radio
 | **Clearance** | Espacement minimal | Distance minimale entre deux éléments conducteurs. |
 | **Via drill** | Diamètre du trou | Taille du trou central d’un via. |
 | **Pad diameter** | Diamètre du pad | Taille totale d’un pad (trou + anneau de cuivre). |
+
+| Terme / Acronyme | Signification | Description |
+|------------------|---------------|-------------|
+| **BGA** | Ball Grid Array | Type de boîtier pour circuits intégrés avec des billes de soudure disposées en grille sous le composant, offrant une haute densité de connexions et une bonne dissipation thermique. |
+| **LGA** | Land Grid Array | Type de boîtier pour circuits intégrés avec des plots métalliques plats sous le composant, utilisé pour les CPU et autres circuits nécessitant un montage fiable et compact. |
+| **Power Pad** | Thermal Pad / Power Pad | Surface métallique centrale sous un composant électronique permettant la dissipation thermique et parfois la connexion électrique au ground ou à une tension spécifique. |
 
