@@ -61,6 +61,8 @@
 * [Les mémoires non volatile](NON_VOLATILE_MEMORY)
 * [Connecteur PCI](PCI_CONNECTOR)
 * [Connecteur SATA](SATA_CONNECTOR)
+* Le PCB (Printed Circuit Board)
+  * [PCB](PCB)
 * Mécaniques des cartes
   * [Embouts de câbles](Emboutcables)
   * [Les entretoises](Entretoises)
