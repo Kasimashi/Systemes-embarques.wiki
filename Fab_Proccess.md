@@ -84,10 +84,39 @@ Voici les principales étapes pour fabriquer un PCB avant l’assemblage des com
   - Les composants restent en place grâce à la tension superficielle.  
   - Refroidissement pour solidifier les soudures.
 
+Le processus de soudure par refusion pour la technologie CMS comporte **quatre étapes principales** :
+
+### 1. Préchauffage (Preheat)
+- **Objectif :** Chauffer progressivement le PCB et les composants pour éviter les chocs thermiques.  
+- **Température typique :** 150 à 180 °C  
+- **Durée :** 60 à 120 secondes  
+- **Activité :** Augmenter la température uniformément et activer le flux pour éliminer les oxydes.
+
+### 2. Stabilisation / Soak
+- **Objectif :** Stabiliser la température sur toute la surface de la carte et préparer les surfaces métalliques.  
+- **Température :** 180 à 200 °C  
+- **Durée :** 60 à 120 secondes  
+- **Activité :** Uniformiser la température des composants et de la carte, éviter les gradients thermiques trop importants.
+
+### 3. Refusion (Peak)
+- **Objectif :** Faire fondre la soudure pour créer les connexions électriques.  
+- **Température :** 220 à 250 °C (selon l’alliage)  
+- **Durée au pic :** 30 à 90 secondes  
+- **Activité :** La soudure atteint sa température de fusion et se liquéfie pour former les joints.
+
+### 4. Refroidissement (Cooling)
+- **Objectif :** Solidifier rapidement la soudure et stabiliser la carte.  
+- **Température :** Descente contrôlée jusqu’à température ambiante  
+- **Activité :** Refroidissement contrôlé pour éviter fissures thermiques et contraintes mécaniques.
+
+
 ## 5. Contrôle qualité
 - **Rayon X (X-ray inspection)** :  
   - Inspection des soudures invisibles (BGA, LGA).  
   - Détecte soudures manquantes, ponts, billes mal alignées ou défauts internes.
+
+<img width="800" height="650" alt="image" src="https://github.com/user-attachments/assets/c6150381-a115-431b-8f82-a93f94094884" />
+
 
 ## 6. Soudure des composants traversants
 - **Machine à vague selective (Selective Wave Soldering)** :  
