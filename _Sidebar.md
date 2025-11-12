@@ -54,7 +54,6 @@
 * [Les Transformateurs](Transformers)
 * [Les régulateurs](Regulators)
 * [Apprendre à souder/dessouder](Solder_desolder)
-* [Fabriquer son PCB](MAKE_PCB)
 * [Batterie et Alimentation](BATTERY)
 * [Les mémoires](MEMORY)
 * [Les mémoires NOR/NAND](NOR-NAND-Memory)
@@ -67,6 +66,9 @@
   * [Embouts de câbles](Emboutcables)
   * [Les entretoises](Entretoises)
   * [Les tailles des composants CMS](CMSSize)
+* Logiciel de CAO
+  * [Altium](MAKE_PCB)
+  * [KICAD](KICAD)
 
 
 **Les circuits hardware à connaitre**
