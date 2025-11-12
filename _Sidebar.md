@@ -69,6 +69,9 @@
 * Logiciel de CAO
   * [Altium](MAKE_PCB)
   * [KICAD](KICAD)
+* La fabrication
+  * [Les EMS](EMS)
+  * [Processus de fabrication](Fab_Proccess)
 
 
 **Les circuits hardware à connaitre**
