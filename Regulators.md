@@ -51,4 +51,78 @@ On peut aussi utiliser des condensateurs plus gros mais éviter de prendre des c
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/5a88ea13-d2a2-4d50-b1d3-005b67939b69)
 
 
+# Régulateur discret à transistors.
+
+# Régulateur discret à transistors
+
+Un **régulateur discret à transistors** est un circuit électronique conçu pour fournir une **tension de sortie stable** malgré les variations de la tension d'entrée ou de la charge. Contrairement aux régulateurs intégrés (comme le 7805), il est construit à partir de composants discrets : **transistors, résistances, diodes**, etc.
+
+---
+
+## 1. Principe de fonctionnement
+
+Le régulateur discret repose sur la **régulation en série** ou **en parallèle** :
+
+### a) Régulation en série
+- Le transistor est placé **en série avec la charge**.
+- Il agit comme un **interrupteur variable**, ajustant la tension de sortie pour maintenir la constance.
+- Une **référence de tension** (diode Zener, pont diviseur, etc.) pilote le transistor pour corriger les variations.
+
+### b) Régulation en parallèle (shunt)
+- Le transistor est placé **en parallèle avec la charge**.
+- Il **absorbe le courant excédentaire** pour maintenir une tension constante aux bornes de la charge.
+- Moins efficace pour de fortes charges, mais simple à réaliser.
+
+---
+
+## 2. Composants principaux
+
+| Composant           | Rôle                                                      |
+|--------------------|-----------------------------------------------------------|
+| Transistor (BJT ou MOSFET) | Élément régulateur qui contrôle la tension/courant.   |
+| Diode Zener         | Fournit une **référence de tension stable**.            |
+| Résistances         | Déterminent le courant de polarisation et l’amplification.|
+| Condensateurs       | Filtrent les variations de tension et le bruit.          |
+
+---
+
+## 3. Schéma typique (régulation série avec BJT)
+
+```text
+Vin ----+----> Collecteur (Q1)
+|
+R1
+|
+Zener ----> Base (Q1)
+|
+GND
+Vout ----> Émetteur (Q1) ----> Charge
+```
+
+### Fonctionnement :
+1. La **Zener** fixe une tension de référence à la base du transistor.
+2. Le transistor ajuste automatiquement son émetteur pour que la **tension de sortie reste proche de Vz - Vbe**.
+3. Si la charge augmente ou si Vin varie, le transistor ajuste son courant pour **stabiliser Vout**.
+
+---
+
+## 4. Avantages et inconvénients
+
+### Avantages
+- Conception **personnalisable** (tension et courant selon besoin).
+- Peut être utilisé pour des **courants élevés** avec le bon transistor.
+- Moins cher que certains régulateurs intégrés pour certaines applications.
+
+### Inconvénients
+- Moins précis que les régulateurs intégrés modernes.
+- Nécessite des composants supplémentaires pour la protection et le filtrage.
+- Dissipation thermique importante pour de fortes charges.
+
+---
+
+## 5. Applications
+- Alimentation stabilisée pour circuits analogiques ou numériques.
+- Bancs de test et prototypes où l’on veut ajuster la tension manuellement.
+- Circuits où l’on veut éviter l’usage d’un régulateur intégré pour des raisons de **tension ou courant spécifique**.
+
 
