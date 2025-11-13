@@ -14,3 +14,27 @@ Exemple : un transformateur dont le primaire comporte 460 spires alimenté par u
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/14769076-8224-485a-a928-22e47d00e957)
 
+## Transformateur Flyback
+
+Un **transformateur flyback** est un type de transformateur utilisé principalement dans les **alimentation à découpage** (SMPS) et les **convertisseurs DC-DC isolés**.  
+Il stocke l’énergie dans son noyau magnétique pendant la phase de conduction du transistor de commutation, puis la restitue à la sortie lorsque le transistor se bloque.
+
+### Caractéristiques clés
+- **Isolation galvanique** entre entrée et sortie.  
+- **Stockage d’énergie** dans le noyau magnétique.  
+- **Fonctionnement en mode discontinu ou continu**.  
+- **Utilisation courante :**
+  - Chargeurs de téléphone
+  - Alims de TV et moniteurs
+  - Petits adaptateurs secteur
+
+### Avantages
+- Simple et économique.  
+- Bon rendement à faible puissance.  
+- Tension de sortie multiple possible.
+
+### Inconvénients
+- Bruit électromagnétique (EMI) élevé.  
+- Moins efficace à haute puissance.
+
+
