@@ -14,3 +14,7 @@ Les connecteurs PCI sont généralement présents sur les cartes mères au nombr
 - Le connecteur 16X possède 164 broches,mesure 89 mm de long et a vocation à servir de port graphique en remplacement de l’AGP
 
 ![image](https://user-images.githubusercontent.com/62567511/223659712-9727fe84-48ef-440a-b0d1-633bc8efc0dd.png)
+
+# Connecteur Mini PCIE
+
+![Mini PCIE](https://github.com/user-attachments/assets/984091c1-fd37-41c3-9248-0fb392b3f35b)
