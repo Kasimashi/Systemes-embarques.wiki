@@ -27,6 +27,8 @@ $iE = iC + iB$
 
 ## Le gain d'un transitor
 
+Dans un transistor en régime linéaire on a :  $iC = \beta \times iB$
+
 Nommé $\beta$ : On le retrouve dans les datasheet sous le nom de hFE « Hybrid parameter forward current gain, common emitter » (gain de courant direct à paramètre hybride, émetteur commun) et qui est une mesure du gain CC d'un transistor à jonction. Ainsi, sur un multimètre, cela indique un mode dans lequel le multimètre peut mesurer (probablement de manière approximative) le HFE d'un transistor.
 
 ![image](https://github.com/user-attachments/assets/6bf80bae-4c75-4c30-ac22-85f9db9e721b)
