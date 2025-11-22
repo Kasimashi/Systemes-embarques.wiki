@@ -60,6 +60,7 @@
 * [Les mémoires non volatile](NON_VOLATILE_MEMORY)
 * [Connecteur PCI](PCI_CONNECTOR)
 * [Connecteur SATA](SATA_CONNECTOR)
+* [Les Packages et Boitiers des composants](PACKAGE_ELEC)
 * Le PCB (Printed Circuit Board)
   * [PCB](PCB)
 * Mécaniques des cartes
