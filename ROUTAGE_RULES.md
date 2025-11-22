@@ -156,15 +156,13 @@ Les normes IPC sont des standards industriels définis par **IPC (Association Co
 - Normes courantes : **IPC-2221** (Règles générales de conception de PCB)
 - Formule IPC pour une piste sur une couche externe :  
 
-\[
-I = k \cdot (\Delta T)^{0.44} \cdot W^{0.725}
-\]
+$I = k \cdot (\Delta T)^{0.44} \cdot W^{0.725}$
 
 où :  
-- \(I\) = courant (A)  
-- \(ΔT\) = élévation de température (°C)  
-- \(W\) = largeur de piste (mils)  
-- \(k\) = coefficient dépendant de la couche (externes ou internes)
+- $I$ = courant (A)  
+- $\Delta T$ = élévation de température (°C)  
+- $W$ = largeur de piste (mils)  
+- $k$ = coefficient dépendant de la couche (externes ou internes)
 
 **Exemple pratique :**  
 - Piste 1 oz/ft², 1 mm de large → ~1,5 A sans surchauffe
