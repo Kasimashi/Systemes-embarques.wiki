@@ -60,11 +60,11 @@
 * [Les mémoires non volatile](NON_VOLATILE_MEMORY)
 * [Connecteur PCI](PCI_CONNECTOR)
 * [Connecteur SATA](SATA_CONNECTOR)
-* [Les Packages et Boitiers des composants](PACKAGE_ELEC)
-* [Espacements entre les broches](BROCHES_ESPACEMENT)
-* [Règles de routage](ROUTAGE_RULES)
 * Le PCB (Printed Circuit Board)
   * [PCB](PCB)
+  * [Les Packages et Boitiers des composants](PACKAGE_ELEC)
+  * [Espacements entre les broches](BROCHES_ESPACEMENT)
+  * [Règles de routage](ROUTAGE_RULES)
 * Mécaniques des cartes
   * [Embouts de câbles](Emboutcables)
   * [Les entretoises](Entretoises)
@@ -120,7 +120,7 @@
 ***Les filtres actifs (à base d'AOP)***
   * [Passe bas et passe haut](AOP_PasseBasPasseHaut_Circuit)
 
-**Electricité**
+**Electricité - Electrotechnique**
 
 * [Les bases](Les_Bases_Elec)
 * [Transport de l'électricité](Elec_transport)
