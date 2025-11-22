@@ -1,4 +1,4 @@
-# Lit à clou (Bed of Nails) en électronique
+# Lit à clou (Bed of Nails / Needle bed) en électronique
 
 Un **lit à clou** (ou **bed of nails**) est une **plateforme de test utilisée pour les circuits imprimés**. Il permet de **tester électriquement chaque point de test d’un PCB** sans avoir besoin de souder des fils individuels.
 
