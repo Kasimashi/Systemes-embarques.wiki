@@ -96,6 +96,10 @@
 * [Convertisseur DC-DC](DC-DC)
 * [Low Dropout Linear Regulators (LDOs)](LDOs)
 
+** Les tests électroniques **
+  * [Les lits à clous](Lit_clou)
+  * [Les PXI](PXI)
+
 **Transmission des données**
   * [Codage Manchester](Codage_Manchester)
   * [Signaux différentielles](Differentiel_signal)
