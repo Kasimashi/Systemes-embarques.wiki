@@ -61,6 +61,7 @@
 * [Connecteur PCI](PCI_CONNECTOR)
 * [Connecteur SATA](SATA_CONNECTOR)
 * [Les Packages et Boitiers des composants](PACKAGE_ELEC)
+* [Espacements entre les broches](BROCHES_ESPACEMENT)
 * Le PCB (Printed Circuit Board)
   * [PCB](PCB)
 * Mécaniques des cartes
