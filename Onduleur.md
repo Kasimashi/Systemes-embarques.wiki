@@ -2,6 +2,9 @@
 
 Un **onduleur** est un dispositif électronique qui permet de **convertir une tension continue (DC) en une tension alternative (AC)**. Il est utilisé dans de nombreuses applications, comme l’alimentation de moteurs, les systèmes solaires, ou les alimentations sans coupure (UPS).
 
+<img height="280" alt="image" src="https://github.com/user-attachments/assets/31610079-b8ad-4157-982c-bffcf4ceb37e" />
+
+
 ## 1. Principe de fonctionnement
 
 - L’onduleur prend une **source DC**, par exemple une batterie ou un panneau solaire.
