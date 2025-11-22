@@ -35,6 +35,7 @@
 * [La masse / la terre](MasseTerre)
 * [Les fusibles](Fusibles)
 * [Le Quartz](Quartz)
+* [L'impédance](Impedance)
 * [La diode](Diode)
 * [La LED](LED)
 * [Les caractéristiques électrique d'un processeur](ElectricalCharacteristic)
