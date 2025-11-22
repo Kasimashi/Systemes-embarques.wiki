@@ -90,7 +90,7 @@ Ci-dessous, la signification des sigles et une courte description de chaque type
 - Très faible résistance thermique, faible inductance.  
 - Conçu pour haute performance en commutation.
 
-<img src="https://www.powerelectronicsnews.com/wp-content/uploads/sites/3/2019/06/nexperia_fig1.jpg?resize=965%2C280" height="150">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSatTUKuIVqybYuX0K2vVaNsNHO0vlQ7zZ69Q&s" height="150">
 
 ---
 
