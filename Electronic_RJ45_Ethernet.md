@@ -2,11 +2,11 @@
 
 Pour faire fonctionner Ethernet sur un système embarqué, tu as besoin de deux blocs principaux :
 
-- MAC (Media Access Control) : Gère la création et la réception des trames Ethernet. Intégré dans certains processeurs (comme l’AM335x) ou sous forme de module externe.
+- (E)MAC (Media Access Control) : Gère la création et la réception des trames Ethernet. Intégré dans certains processeurs (comme l’AM335x) ou sous forme de module externe.
 
 - PHY (Physical Layer) :
 
-Convertit les trames numériques du MAC en signaux électriques différentielles pour le câble Ethernet. Fournit isolation galvanique et parfois pilotage des LEDs.
+Convertit les trames numériques du MAC en signaux **électriques différentielles** pour le câble Ethernet. Fournit isolation galvanique et parfois pilotage des LEDs.
 
 Pour que le MAC et le PHY communiquent, il faut une interface standardisée. Pour connecter un MAC à un PHY Ethernet, plusieurs interfaces sont possibles selon le débit et le nombre de pins disponibles.
 
@@ -20,7 +20,7 @@ Pour que le MAC et le PHY communiquent, il faut une interface standardisée. Pou
 | **RGMII** (Reduced GMII) | 12 lignes | 1000 Mbps | Variante compacte pour Gigabit |
 | **SMII / SPI PHY** | 1-4 lignes | 10 Mbps | Pour microcontrôleurs très limités |
 
-## Tableau 2 : Choix selon le matériel
+## Exemple de carte de développements
 
 | Carte / Microcontrôleur | MAC intégré ? | Interface utilisée | Débit max | Commentaire |
 |-------------------------|---------------|-----------------|-----------|------------|
@@ -53,7 +53,7 @@ Le BeagleBone Black utilise un **connecteur RJ45 standard 8P8C**, compatible **1
 | 7      | NC / PoE             |
 | 8      | NC / PoE             |
 
-- Les broches 1-2 transmettent les données (TX), les 3-6 reçoivent (RX).  
+- Les broches 1-2 transmettent les données (TX en différentiel), les 3-6 reçoivent (RX en différentiel).  
 - Les broches 4,5,7,8 peuvent servir à PoE mais ne sont pas utilisées sur le BeagleBone.
 
 ## 2. Transformateur / Magnetics
