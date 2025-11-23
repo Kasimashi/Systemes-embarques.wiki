@@ -1,8 +1,14 @@
 # Ethernet et l'électronique
 
-Pour connecter un MAC à un PHY Ethernet, plusieurs interfaces sont possibles selon le débit et le nombre de pins disponibles.
+Pour faire fonctionner Ethernet sur un système embarqué, tu as besoin de deux blocs principaux :
 
----
+- MAC (Media Access Control) : Gère la création et la réception des trames Ethernet. Intégré dans certains processeurs (comme l’AM335x) ou sous forme de module externe.
+
+- PHY (Physical Layer) :
+
+Convertit les trames numériques du MAC en signaux électriques différentielles pour le câble Ethernet. Fournit isolation galvanique et parfois pilotage des LEDs.
+
+Pour que le MAC et le PHY communiquent, il faut une interface standardisée. Pour connecter un MAC à un PHY Ethernet, plusieurs interfaces sont possibles selon le débit et le nombre de pins disponibles.
 
 ## Tableau 1 : Types d'interfaces
 
@@ -13,8 +19,6 @@ Pour connecter un MAC à un PHY Ethernet, plusieurs interfaces sont possibles se
 | **GMII** (Gigabit MII) | 24 lignes | 1000 Mbps | Pour Gigabit Ethernet |
 | **RGMII** (Reduced GMII) | 12 lignes | 1000 Mbps | Variante compacte pour Gigabit |
 | **SMII / SPI PHY** | 1-4 lignes | 10 Mbps | Pour microcontrôleurs très limités |
-
----
 
 ## Tableau 2 : Choix selon le matériel
 
