@@ -4,6 +4,8 @@
 PCI Express (PCIe) est une interface d’extension interne moderne utilisée pour connecter des composants tels que cartes graphiques, SSD NVMe, cartes réseau et autres périphériques haute performance.  
 Elle remplace PCI et AGP en offrant plus de bande passante et une architecture point-à-point.
 
+Pour PCIe réaliste, surtout Gen2/Gen3 et au-delà, il faut FPGA ou contrôleur PCIe dédié, pas un microcontrôleur standard. Le microcontrôleur peut seulement gérer la logique applicative derrière le PCIe, pas l’interface elle-même.
+
 ## Qu’est-ce qu’une *lane* en PCI Express ?
 
 Une **lane** (voie) en PCIe est l’unité fondamentale de transmission de données.  
