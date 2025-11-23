@@ -112,6 +112,7 @@
   * [Les PXI](PXI)
 
 **Transmission des données**
+  * [Les différents types de câbles](Cable_types)
   * [Codage Manchester](Codage_Manchester)
   * [Signaux différentielles](Differentiel_signal)
 
