@@ -198,6 +198,7 @@
 - [Le SPI](SPI)
 - [L'I2C](I2C)
 - [L'USB](USB)
+- [PCIe](PCIe)
 - [TTL](TTL)
 - [RS232/RS485](RS232_RS485)
 - [Les PRS](PRS)
