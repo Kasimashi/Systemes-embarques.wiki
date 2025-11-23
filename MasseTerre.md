@@ -17,7 +17,8 @@ Correspond à une tension de référence
 ## La Terre
 
 Correspond qui est au potentiel de la terre (Peut être différent de 0V)
-Correspond à un pieu dans la terre. 
+
+<img height="1562" alt="image" src="https://github.com/user-attachments/assets/fe51d4de-54bf-4a66-b847-07f1bb7fc0d0" />
 
 ![image](https://github.com/user-attachments/assets/df447637-2b99-40e1-b847-636bc6425753)
 
