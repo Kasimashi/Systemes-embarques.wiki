@@ -34,7 +34,49 @@ La mémoire DDR est un type de mémoire vive (RAM) utilisée dans les ordinateur
 - DDR4 et DDR5 ne sont pas rétrocompatibles.
 - Pour les jeux et applications exigeantes, privilégier la fréquence et la capacité plutôt que la latence seule.
 
-## Références
+# Relier une mémoire DDR à un microcontrôleur
 
-- [Wikipedia - DDR SDRAM](https://fr.wikipedia.org/wiki/DDR_SDRAM)
-- [Crucial Memory Guide](https://www.crucial.fr/memory/ddr)
+Relier une mémoire DDR à un microcontrôleur classique n’est **pas trivial**, car la DDR fonctionne à des vitesses très élevées et nécessite un contrôleur mémoire spécialisé.
+
+## 1. Problèmes principaux
+
+- **Double Data Rate** : transfert de données sur les fronts montant et descendant de l’horloge.
+- **Timing critique** : setup/hold times, latence CAS, refresh, etc.
+- **Bus large** : 16, 32 ou plus de bits de données + adresse + contrôle.
+- **Microcontrôleurs classiques** (Arduino, STM32 classiques, ESP32) **n’ont pas de contrôleur DDR** intégré.
+
+> ⚠️ Impossible de connecter une DDR “brute” directement à un MCU classique.
+
+## 2. Solutions possibles
+
+### a) Microcontrôleur / SoC avec contrôleur DDR intégré
+- Exemples : STM32H7, ESP32-S3, Raspberry Pi, FPGA avec IP DDR.
+- Signaux principaux :
+  - `DQ[0..N]` : bus de données
+  - `ADDR[0..M]` : bus d’adresse
+  - `BA[0..2]` : banques
+  - `CK`, `CK#` : horloge différentielle
+  - `CS#`, `RAS#`, `CAS#`, `WE#` : contrôle
+  - `DQS` : strobe de données
+- Recommandation : respecter **scrupuleusement le datasheet** pour le routage et la longueur des traces.
+
+### b) Module DDR avec interface mémoire prête à l’emploi
+- DDR3 sur module breakout pour FPGA ou MCU avec contrôleur externe.
+- Accessible via QSPI, FMC ou AXI.
+
+### c) Alternatives plus simples pour MCU classiques
+| Type de mémoire | Facilité | Débit | Remarques |
+|-----------------|----------|-------|-----------|
+| SDRAM / PSRAM   | Facile   | Moyen | Compatible avec MCU via contrôleur externe |
+| SRAM parallèle  | Très facile | Faible à moyen | Simple, pas besoin de timing complexe |
+| QSPI / SPI Flash | Très facile | Faible | Bon pour stockage, pas pour traitement rapide |
+
+
+## 3. Conclusion
+
+- Les microcontrôleurs classiques **ne peuvent pas gérer la DDR directement**.
+- Pour la DDR, il faut un **contrôleur DDR intégré** (MCU haut de gamme ou FPGA).
+- Pour un MCU classique, privilégier **SDRAM, PSRAM ou SRAM** pour une intégration simple et fiable.
+
+💡 Astuce : Pour un projet pratique, commencer par **SDRAM sur STM32 avec FMC** est beaucoup plus simple et pédagogique que de tenter une DDR brute.
+
