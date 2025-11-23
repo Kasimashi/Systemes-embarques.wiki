@@ -107,7 +107,7 @@
 * [Low Dropout Linear Regulators (LDOs)](LDOs)
 * [Ethernet](Electronic_RJ45_Ethernet)
 
-** Les tests électroniques **
+**Les tests électroniques**
   * [Les lits à clous](Lit_clou)
   * [Les PXI](PXI)
 
