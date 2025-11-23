@@ -66,9 +66,3 @@ Cette architecture supprime le bus partagé et élimine la contention.
 - Cartes réseau 1/10/40/100 GbE  
 - Accélérateurs IA (GPU, FPGA, ASIC)  
 - Extensions Thunderbolt/USB4  
-
-## Ce que je peux fournir en plus
-- Schémas explicatifs de la pile PCIe  
-- Débits exacts en fonction du nombre de lanes  
-- Détails sur la structure des TLP  
-- Comparaison PCI vs PCI-X vs PCIe  
