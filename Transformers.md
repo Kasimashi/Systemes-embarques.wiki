@@ -16,10 +16,13 @@ Exemple : un transformateur dont le primaire comporte 460 spires alimenté par u
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/14769076-8224-485a-a928-22e47d00e957)
 
-# Transformateur d’isolation : à quoi ça sert ?
+# Transformateur d’isolement : à quoi ça sert ?
 
 Un **transformateur d’isolation** est un transformateur conçu pour assurer une **isolation galvanique** entre deux circuits électriques**,** tout en permettant le transfert d’énergie.  
 Cette isolation apporte plusieurs avantages en termes de sécurité, de protection et de qualité électrique.
+
+<img height="200" alt="image" src="https://github.com/user-attachments/assets/5bb99389-9e61-4b7a-ad0e-493c490e0037" />
+
 
 ## 🎯 Fonctions principales
 
