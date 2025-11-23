@@ -118,6 +118,9 @@
 
 **Les Connecteurs**
   * [DB9](DB9)
+  * [DB25](DB25)
+  * [DE-15 / HD15](DE15_HD15)
+  * [DA15 / DC37](DA15_DC37)
   * [Bornier / TerminalBlocks](Bornier_Terminal_Block)
 
 **Les filtres**
