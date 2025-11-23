@@ -1,6 +1,7 @@
 # Le connecteur DB9
 
 Le **DB9** (aussi appelé **DE-9**) est un connecteur électrique de la famille D-Subminiature (*D-Sub*).  
+Le DB9 est surtout utilisé pour la communication **série RS-232**.
 Il possède **9 broches** (pins) disposées sur **2 rangées** dans un boîtier en forme de “D”, ce qui garantit l’orientation correcte lors du branchement.
 
 <img height="200" alt="image" src="https://github.com/user-attachments/assets/ff99d828-219f-4b2d-b11f-2c738c0082e0" />
