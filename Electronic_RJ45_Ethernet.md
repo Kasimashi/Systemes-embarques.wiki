@@ -1,6 +1,31 @@
 # Ethernet et l'électronique
 
-# Connecteur Ethernet et électronique sur le BeagleBone Black
+Pour connecter un MAC à un PHY Ethernet, plusieurs interfaces sont possibles selon le débit et le nombre de pins disponibles.
+
+---
+
+## Tableau 1 : Types d'interfaces
+
+| Interface | Nombre de signaux | Débit | Commentaire |
+|-----------|-----------------|-------|------------|
+| **MII** (Media Independent Interface) | 16 lignes + contrôle | 10/100 Mbps | Classique mais occupe beaucoup de broches |
+| **RMII** (Reduced MII) | 6-7 lignes | 10/100 Mbps | Variante compacte, utilisée sur BeagleBone |
+| **GMII** (Gigabit MII) | 24 lignes | 1000 Mbps | Pour Gigabit Ethernet |
+| **RGMII** (Reduced GMII) | 12 lignes | 1000 Mbps | Variante compacte pour Gigabit |
+| **SMII / SPI PHY** | 1-4 lignes | 10 Mbps | Pour microcontrôleurs très limités |
+
+---
+
+## Tableau 2 : Choix selon le matériel
+
+| Carte / Microcontrôleur | MAC intégré ? | Interface utilisée | Débit max | Commentaire |
+|-------------------------|---------------|-----------------|-----------|------------|
+| BeagleBone Black (AM335x) | Oui | RMII | 100 Mbps | Moins de pins, suffisant pour Fast Ethernet |
+| Carte Gigabit standard | Oui | GMII ou RGMII | 1000 Mbps | Nécessite plus de pins et routage plus complexe |
+| Microcontrôleur simple | Non ou simple MAC | SMII / SPI PHY | 10 Mbps | Pour designs très simples ou IoT |
+| Design classique embarqué | MAC externe | MII | 100 Mbps | Plus de pins à router mais standard industriel |
+
+# Exemple de Connecteur Ethernet et électronique sur le BeagleBone Black
 
 Cet exemple explique le **connecteur Ethernet (RJ45) et l’électronique associée** sur un BeagleBone Black.
 
