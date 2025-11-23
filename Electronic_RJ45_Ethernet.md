@@ -10,6 +10,7 @@ Cf : Page 8 --> https://old.beagleboard.org/static/beaglebone/BEAGLEBONE_SCHEM_A
 
 ## 1. Connecteur Ethernet RJ45
 
+**Pas réprésenté ici : (Inclus dans le Würth 7499010211A)
 Le BeagleBone Black utilise un **connecteur RJ45 standard 8P8C**, compatible **10/100 Mbps**.
 
 | Broche | Signal (Fast Ethernet) |
@@ -25,8 +26,6 @@ Le BeagleBone Black utilise un **connecteur RJ45 standard 8P8C**, compatible **1
 
 - Les broches 1-2 transmettent les données (TX), les 3-6 reçoivent (RX).  
 - Les broches 4,5,7,8 peuvent servir à PoE mais ne sont pas utilisées sur le BeagleBone.
-
----
 
 ## 2. Transformateur / Magnetics
 
@@ -50,8 +49,6 @@ Le BeagleBone Black utilise un **LAN8720** pour le PHY :
 
 Sur le BeagleBone Black, le **PHY LAN8720** se connecte au **processeur AM335x** via l'interface **RMII (Reduced Media Independent Interface)**. Voici les détails.
 
----
-
 # Qu’est-ce que le RMII ?
 
 RMII est une interface standard entre un **MAC** (Media Access Control) et un **PHY**.  
@@ -72,8 +69,6 @@ RMII est une interface standard entre un **MAC** (Media Access Control) et un **
 
 > Sur le BeagleBone Black, le MAC intégré fournit généralement l'horloge de référence.
 
----
-
 # Connexion du PHY LAN8720 au processeur AM335x
 
 ## Connexions principales :
@@ -88,4 +83,4 @@ RMII est une interface standard entre un **MAC** (Media Access Control) et un **
 | MDIO       | Bidirectionnel MAC ↔ PHY |
 | MDC        | Horloge pour MDIO |
 
-- Les LEDs RJ45 sont pilotées directement par le PHY.
+Les LEDs RJ45 sont pilotées directement par le PHY.
