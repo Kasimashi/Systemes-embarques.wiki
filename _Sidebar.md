@@ -46,6 +46,7 @@
   * [Les Transistors Bipolaires](Transistors_Bipolar)
   * [Les Transistors à effet de champs](Transistors_EffetChamp)
 * [Les Résistances](Resistors)
+  * [Les Résistances de shunt)(RESISTORS_SHUNT)
 * [Les Relais](Relais)
 * [Push Pull et Drain Ouvert](PushPullOpenDrain)
 * [Résistances pull-up pull-down](Resistors_pull)
