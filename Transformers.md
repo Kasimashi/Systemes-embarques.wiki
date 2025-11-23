@@ -18,7 +18,8 @@ Exemple : un transformateur dont le primaire comporte 460 spires alimenté par u
 
 # Transformateur d’isolation : à quoi ça sert ?
 
-Un **transformateur d’isolation** est un transformateur conçu pour assurer une **isolation galvanique** entre deux circuits électriques, tout en permettant le transfert d’énergie.
+Un **transformateur d’isolation** est un transformateur conçu pour assurer une **isolation galvanique** entre deux circuits électriques**,** tout en permettant le transfert d’énergie.  
+Cette isolation apporte plusieurs avantages en termes de sécurité, de protection et de qualité électrique.
 
 ## 🎯 Fonctions principales
 
@@ -28,18 +29,28 @@ Un **transformateur d’isolation** est un transformateur conçu pour assurer un
 - Limite les courts-circuits dangereux.
 - Diminue les risques d’incendie en cas de défaut.
 
+#### 👉 Pourquoi c’est plus sûr ?
+- Le secondaire **n’est relié ni à la terre, ni au neutre** : on dit qu’il “flotte”.
+- Si une personne touche **un seul fil**, le courant ne peut pas circuler dans le corps car **il n’existe aucun chemin de retour vers la terre**.
+- Cela réduit fortement les chocs électriques potentiels.
+- Les courts-circuits à la terre deviennent beaucoup moins probables, car il n’y a **pas de référence de tension** par rapport au sol.
+
+> ⚠️ Note importante : toucher **les deux fils du secondaire en même temps** reste dangereux.
+
 ### ⚡ 2. Réduction des parasites et bruits électriques
-- Filtre les perturbations du réseau.
-- Protège les équipements sensibles (audio, vidéo, informatique, médical).
+- L’isolation galvanique bloque une grande partie des parasites provenant du réseau.
+- Utile pour les équipements sensibles : audio, vidéo, informatique, médical.
+- Limite les bruits de masse et les interférences qui peuvent perturber les appareils.
 
 ### 🛡️ 3. Protection des équipements
-- Protège contre les surtensions.
-- Supprime les boucles de masse (*ground loops*).
-- Réduit les risques liés aux défauts de terre.
+- Protège contre les surtensions provenant du réseau.
+- Supprime les boucles de masse (*ground loops*), responsables de ronflements dans les systèmes audio.
+- Réduit les risques liés aux défauts de terre ou aux différences de potentiel entre appareils.
 
 ### 🧰 4. Sécurité lors de travaux et tests
 - Utilisé sur les postes de travail des techniciens.
-- Permet de manipuler des appareils alimentés au secteur avec moins de risques.
+- Le châssis des appareils alimentés devient “flottant”, ce qui diminue les risques en cas de contact accidentel avec une partie active.
+- Permet de manipuler des appareils connectés au secteur avec **nettement moins de risques**.
 
 # Transformateur Flyback
 
