@@ -4,6 +4,7 @@ On distingue les résistances classique en céramique des résistances "de shunt
 
 On l’appelle aussi *résistance shunt*, *sense resistor* ou *résistance de mesure de courant*.
 
+<img height="627" alt="image" src="https://github.com/user-attachments/assets/f15e79e6-d58a-4c6c-9f3b-4c9ff74d2556" />
 
 
 ## 🎯 À quoi ça sert ?
