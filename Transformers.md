@@ -4,6 +4,8 @@ Les transformateurs permettent d'abaisser ou d'augmenter la tension alternative 
 On trouve des transformateurs abaisseur et élévateur. On les trouves dans nos chargeurs de téléphone ou d'ordinateur portable.
 Il s'agit de deux bobines de cuivre enroulé autour d'un noyau . Appelé "Spire"
 
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/80ce4a53-3bfc-47ec-93ff-39449a5ebdd0" />
+
 Dans le cas où toutes les pertes et les fuites de flux sont négligées, le rapport du nombre de spires secondaires $N_{2}$ sur le nombre de spires primaires $N_{1}$ détermine totalement le rapport de transformation du transformateur, noté $m$.
 
 $m = U_2/U_1 = N_{2}/N_{1}$
