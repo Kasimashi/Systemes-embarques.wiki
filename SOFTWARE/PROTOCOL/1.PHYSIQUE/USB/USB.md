@@ -57,3 +57,35 @@ Débit | 1,5 Mbit/s(0,19 Mo/s) | 12 Mbit/s(1,5 Mo/s) | 480 Mbit/s (60 Mo/s) | 48
 
 ![image](https://github.com/Kasimashi/Systemes-embarques/assets/62567511/d51eb444-4bca-4f57-91c7-b240b45fc3d4)
 
+### Pourquoi USB 3 a plusieurs signaux différentiels TX/RX ?
+
+USB 2.0 utilisait une seule paire différentielle :
+- **D+ / D-** → communication bidirectionnelle à basse vitesse (480 Mbps max)
+
+USB 3.x ajoute les signaux **SuperSpeed (SS)** :
+- **TX+ / TX-** : transmission host → device
+- **RX+ / RX-** : réception host ← device
+
+Pour USB-C, il y a souvent **deux ensembles de paires TX/RX** :
+- **TX1+/TX1-, TX2+/TX2-** et **RX1+/RX1-, RX2+/RX2-**
+- Ces paires permettent la **réversibilité du connecteur USB-C** :
+  - Si le câble est branché dans un sens, TX1/RX1 est utilisé
+  - Si le câble est branché à l’envers, TX2/RX2 est utilisé
+- Elles ne sont pas utilisées simultanément pour doubler la vitesse, mais pour **adapter l’orientation et maintenir la communication SuperSpeed**.
+
+---
+
+### Que signifie CC1 ?
+
+- **CC = Configuration Channel**  
+- Dans USB-C, il y a deux lignes : **CC1 et CC2**  
+- Elles servent à :  
+  1. Détecter l’orientation du câble  
+  2. Négocier la puissance (USB Power Delivery)  
+  3. Identifier le type de périphérique (Downstream / Upstream)  
+
+**Exemple :**
+- Câble branché normalement → CC1 connecté
+- Câble branché à l’envers → CC2 connecté
+- Le contrôleur choisit la paire TX/RX correspondante à l’orientation détectée.
+
