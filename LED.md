@@ -58,3 +58,35 @@ $P=726×0,032=0,65 watt$.
 Il faudra utiliser une résistance de 750 ohms en 1 watt de dissipation.
 
 Les résistances d'un quart de watt (0,25 W) sont couramment utilisées dans les circuits classiques d'électronique (avec une tendance croissante vers 1⁄8 de watt soit 0,125 W). Il faudra donc bien spécifier la puissance requise si nous n'utilisons pas cette valeur courante.
+
+# Alimenter une LED avec un transistor bipolaire (BJT)
+
+## Principe
+
+Un transistor bipolaire peut servir d’interrupteur électronique :
+
+- **NPN** : le courant circule du **collecteur** vers l’**émetteur** lorsque la **base** est alimentée.
+- **PNP** : le courant circule de l’émetteur vers le collecteur lorsque la base est **plus négative que l’émetteur**.
+
+On utilise généralement un NPN pour piloter une LED depuis une carte comme Arduino.
+
+---
+
+## Schema
+
+<img height="693" alt="image" src="https://github.com/user-attachments/assets/7b7e2d5d-46ff-4954-9a3b-5dfc72166a32" />
+
+## Pourquoi faire comme ça ?
+
+1. **Protéger la LED**  
+   - La LED ne supporte pas une tension directe : la résistance `R_LED` limite le courant.  
+   - Formule : `R_LED = (V_alim - V_F) / I_LED`
+
+2. **Contrôler le transistor**  
+   - Le transistor doit saturer pour faire passer le courant complet de la LED.  
+   - Le courant de base doit être suffisant : `I_B = I_C / h_FE_saturation`  
+   - `R_B = (V_signal - V_BE) / I_B`
+
+3. **Séparer puissance et commande**  
+   - La LED peut consommer plus de courant que ce que la carte peut fournir directement.  
+   - Le transistor agit comme un interrupteur piloté par un petit courant de commande.
