@@ -13,7 +13,10 @@ C’est **un petit canal de communication bidirectionnel**, composé de **deux p
 - **1 paire pour recevoir les données** (RX+ / RX−)
 
 Chaque lane peut **envoyer et recevoir en même temps** : c’est du *full-duplex*.
-Une lane PCIe est donc toujours constituée de 4 fils*
+Une lane PCIe est donc **toujours constituée de 4 fils**
+
+<img height="512" alt="image" src="https://github.com/user-attachments/assets/f667b088-8bf3-4a72-a6e8-e3bb691b1d6f" />
+
 
 ## Architecture en lanes
 Un lien PCIe est composé de voies appelées *lanes* : x1, x2, x4, x8, x16, x32.  
