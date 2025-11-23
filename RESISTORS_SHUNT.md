@@ -4,7 +4,9 @@ On distingue les résistances classique en céramique des résistances "de shunt
 
 On l’appelle aussi *résistance shunt*, *sense resistor* ou *résistance de mesure de courant*.
 
-<img height="627" alt="image" src="https://github.com/user-attachments/assets/f15e79e6-d58a-4c6c-9f3b-4c9ff74d2556" />
+<img height="100" alt="image" src="https://github.com/user-attachments/assets/f15e79e6-d58a-4c6c-9f3b-4c9ff74d2556" />
+
+<img height="100" alt="image" src="https://github.com/user-attachments/assets/a4aa6e30-f0d7-4c50-be3b-663ecfb28f0e" />
 
 
 ## 🎯 À quoi ça sert ?
@@ -14,7 +16,6 @@ $U = R \times I$
 
 On mesure donc la petite tension générée aux bornes du shunt pour connaître le courant.
 
----
 
 ## 📐 Caractéristiques d’un shunt
 
@@ -26,8 +27,6 @@ Typiquement :
 Selon le courant à mesurer.
 
 Plus la résistance est faible, moins elle perturbe le circuit.
-
----
 
 ### 2. **Tolérance faible**
 Pour une mesure précise :
