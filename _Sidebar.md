@@ -117,6 +117,7 @@
   * [Signaux différentielles](Differentiel_signal)
 
 **Les Connecteurs**
+  * [Les connecteurs Sub-D](SUB-D_CONNECTOR)
   * [DB9](DB9)
   * [DB25](DB25)
   * [DE-15 / HD15](DE15_HD15)
