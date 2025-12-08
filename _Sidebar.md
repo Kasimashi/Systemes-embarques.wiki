@@ -123,6 +123,9 @@
   * [DE-15 / HD15](DE15_HD15)
   * [DA15 / DC37](DA15_DC37)
 
+**Les fils**
+  * [Norme AWG](AWG)
+
   **Terminaison Style**
     * [Bornier / TerminalBlocks](Bornier_Terminal_Block)
     * [IDC](IDC)
