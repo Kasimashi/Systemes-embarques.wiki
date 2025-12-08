@@ -122,15 +122,16 @@
   * [DB25](DB25)
   * [DE-15 / HD15](DE15_HD15)
   * [DA15 / DC37](DA15_DC37)
+
   **Terminaison Style**
     * [Bornier / TerminalBlocks](Bornier_Terminal_Block)
     * [IDC](IDC)
     * [Clamp](Clamp)
     * [Crimp](Crimp)
-    * [Solder Cup](Solder Cup)
-    * [Solder Pin](Solder Pin)
-    * [Solder Tail](Solder Tail)
-    * [Press Fit](Press Fit)
+    * [Solder Cup](Solder_Cup)
+    * [Solder Pin](Solder_Pin)
+    * [Solder Tail](Solder_Tail)
+    * [Press Fit](Press_Fit)
 
 **Les filtres**
 
