@@ -130,3 +130,57 @@ Attention cependant à ce que la tension appliquée sur la commande soit supéri
 
 
 Ensuite nous l’avons vu, la grille étant capacitive, un courant important instantané va se créer lors du passage d’un 0 logique à un 1 : si l’organe de pilotage ne possède pas la sortance en courant adéquate, il peut se créer une chute de tension au niveau de la grille et donc un retard de pilotage du relais voire une destruction de l’organe de pilotage. Si le doute persiste il faudra placer une petite résistance de limitation de courant à cet effet.
+
+
+# Types de relais : BBM et MBB
+
+Voici une explication complète et simple des deux modes de commutation des relais.
+
+---
+
+## ✅ 1. Break-Before-Make (BBM) — « ouverture avant fermeture »
+
+### Principe
+Le relais :
+1. **ouvre** d’abord le contact en cours (Break),
+2. **ferme** ensuite le nouveau contact (Make).
+
+### Conséquences
+- Les deux circuits **ne peuvent jamais être alimentés en même temps**.
+- On évite les courts-circuits et les connexions indésirables.
+- Il peut y avoir un très court instant sans aucun contact.
+
+### Applications
+- Commutation de signaux,
+- Multiplexage,
+- Audio,
+- Toute situation où un chevauchement serait dangereux.
+
+---
+
+## ✅ 2. Make-Before-Break (MBB) — « fermeture avant ouverture »
+
+### Principe
+Le relais :
+1. **ferme** d’abord le nouveau contact (Make),
+2. **ouvre** ensuite l’ancien (Break).
+
+### Conséquences
+- Il y a un **chevauchement**, c’est-à-dire que les deux circuits peuvent être connectés simultanément pendant un bref instant.
+- Le signal ou l’alimentation **ne coupe jamais**.
+
+### Applications
+- Commutation de lignes téléphoniques,
+- Commutation d’alimentations sans coupure,
+- Audio haute qualité (éviter les clics),
+- Toute application où un instant sans contact est interdit.
+
+---
+
+## 🧭 Résumé
+
+| Type de relais | Ordre des actions | Effet principal |
+|-------------|----------------|----------------|
+| **BBM (Break-Before-Make)** | Ouvre → Ferme | Pas de chevauchement |
+| **MBB (Make-Before-Break)** | Ferme → Ouvre | Pas de coupure |
+
