@@ -80,9 +80,11 @@
   * [Embouts de câbles](Emboutcables)
   * [Les entretoises](Entretoises)
   * [Les tailles des composants CMS](CMSSize)
-* Logiciel de CAO
+* Logiciel de CAO Electronique
   * [Altium](MAKE_PCB)
   * [KICAD](KICAD)
+* Logiciel de CAO Mecanique
+  * [FreeCAD](FREECAD)
 * La fabrication
   * [Les EMS](EMS)
   * [Processus de fabrication](Fab_Proccess)
