@@ -12,6 +12,58 @@ Il existe 3 types de convertisseur DC-DC
 
 Permet de convertir la tension d'entrée à un niveau inférieur. (Passage de 3,8V à 3,3V)
 
+## Comment fonctionne un convertisseur buck ?
+
+Un **convertisseur buck** est un **convertisseur DC-DC abaisseur de tension**.  
+Il fonctionne en **découpant** la tension d’entrée et en **stockant temporairement l’énergie**.
+
+---
+
+## 🔧 Composants principaux
+- **Transistor (MOSFET)** : agit comme un interrupteur rapide
+- **Diode** (ou MOSFET synchrone)
+- **Inductance** : stocke l’énergie
+- **Condensateur** : lisse la tension de sortie
+- **Commande PWM** : contrôle la durée ON / OFF
+
+---
+
+## ⚙️ Principe de fonctionnement
+
+### 1️⃣ Phase ON
+- Le transistor est **fermé**
+- La tension d’entrée est appliquée à l’inductance
+- L’inductance **emmagasine de l’énergie**
+- Le courant augmente
+
+### 2️⃣ Phase OFF
+- Le transistor est **ouvert**
+- L’inductance restitue l’énergie stockée
+- Le courant circule via la diode
+- Le condensateur alimente la charge
+
+---
+
+## 🎛️ Rapport cyclique
+La tension de sortie dépend du **rapport cyclique (D)** :
+
+\[
+V_{sortie} = D \times V_{entrée}
+\]
+
+Exemple :
+- \( V_{entrée} = 12\,V \)
+- \( D = 0{,}5 \)
+- \( V_{sortie} \approx 6\,V \)
+
+---
+
+## 🔋 Avantages
+- **Très bon rendement** (> 90 %)
+- **Faible échauffement**
+- Adapté aux fortes puissances
+
+
 ## Boost (Convertisseur élévateur)
 
 Permet de convertir la tension d'entrée à un niveau supérieur. (Passage de 3,8V à 5V)
