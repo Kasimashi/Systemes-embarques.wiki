@@ -79,3 +79,28 @@ Il stocke l’énergie dans son noyau magnétique pendant la phase de conduction
 - Moins efficace à haute puissance.
 
 
+# Transformateur de puissance
+
+Un **transformateur de puissance** est un appareil électrique utilisé pour **modifier le niveau de tension** du courant alternatif, sans changer sa fréquence.
+
+<img width="1050" alt="image" src="https://github.com/user-attachments/assets/abb1d647-dd24-4fb8-9d82-b07fabbf817c" />
+
+## 🎯 Rôles principaux
+- **Élever la tension** : pour le transport de l’électricité sur de longues distances  
+  → réduit les pertes d’énergie.
+- **Abaisser la tension** : pour rendre l’électricité utilisable par les consommateurs  
+  → maisons, industries, appareils électriques.
+
+## ⚙️ Où le trouve-t-on ?
+- Centrales électriques
+- Postes de transformation
+- Réseaux de transport et de distribution d’électricité
+
+## 🔌 Pourquoi est-il indispensable ?
+- Il **améliore le rendement énergétique**
+- Il **sécurise les installations électriques**
+- Il permet l’**adaptation de l’électricité aux besoins réels**
+
+## 📌 En résumé
+> Le transformateur de puissance permet de transporter l’électricité efficacement et de l’adapter à son usage final.
+
