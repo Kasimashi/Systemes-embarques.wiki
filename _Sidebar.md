@@ -28,6 +28,7 @@
 * Les mémoires RAM
   * [DDR](DDR_Memory)
   * [SRAM](SRAM_Memory)
+* [Brown-Out Reset (BOR)](BOR)
 
 **L'électronique**
 
