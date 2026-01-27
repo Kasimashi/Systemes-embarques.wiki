@@ -14,36 +14,36 @@ On note :
 - R323 = 6,8 kΩ (entrée – → masse)
 
 Hypothèse AOP idéal :  
-V\_+ = V\_-
+$V\_+ = V\_-$
 
 
 ## 1️⃣ Tension à l’entrée –
 
 Entrée – reliée à la masse par R323, et l’entrée d’AOP ne consomme (quasi) pas de courant :
 
-V\_- ≈ 0
+$V\_- ≈ 0$
 
 Donc :  
-V\_+ = 0
+$V\_+ = 0$
 
 
 ## 2️⃣ Équation du nœud d’entrée +
 
 Courants sortants du nœud = 0 :
 
-(V\_PWM − V\_+)/R322 + (V\_out − V\_+)/R324 = 0
+$(V\_{PWM} − V\_+)/R322 + (V\_{out} − V\_+)/R324 = 0$
 
 Comme V\_+ = 0 :
 
-V\_PWM / R322 + V\_out / R324 = 0
+$V\_{PWM} / R322 + V\_{out} / R324 = 0$
 
 Donc :
 
-V\_out = − V\_PWM × (R324 / R322)
+$V\_{out} = − V\_{PWM} × (R324 / R322)$
 
 Avec R322 = R324 = 15 kΩ :
 
-V\_out = − V\_PWM
+$V\_{out} = − V\_{PWM}$
 
 👉 Ça, c’est la partie “gain” (sans offset).
 
@@ -57,34 +57,34 @@ Parce qu’en vrai :
 
 Le point de repos est imposé par le rapport :
 
-R323 / (R323 + R324)
+$R323 / (R323 + R324)$
 
 Pont équivalent :
 
-V\_offset = V\_out × (R323 / (R323 + R324))
+$V\_{offset} = V\_{out} × (R323 / (R323 + R324))$
 
 Numériquement :
 
-6.8 / (6.8 + 15) ≈ 0.312
+$6.8 / (6.8 + 15) ≈ 0.312$
 
 Donc quand le système est à l’équilibre (PWM = 0) :
 
-0.312 × V\_out ≈ V\_-
+$0.312 × V\_{out} ≈ V\_-$
 
 Ce qui donne :
 
-V\_out ≈ V\_- / 0.312
+$V\_{out} ≈ V\_- / 0.312$
 
 Or l’AOP interne force un point de repos autour de ~0.3 V interne → ce qui donne :
 
-V\_out ≈ 1 V
+$V\_out ≈ 1 V$
 
 
 ## 4️⃣ Loi finale voulue par le concepteur
 
 Le constructeur a choisi les valeurs pour approximer :
 
-V\_out = 1 V + K · V\_PWM
+$V\_{out} = 1 V + K · V\_{PWM}$
 
 Or on veut :
 - PWM = 0 → 1 V  
@@ -92,11 +92,11 @@ Or on veut :
 
 Donc :
 
-K = (10 − 1) / 3.3 = 9 / 3.3 ≈ 2.73
+$K = (10 − 1) / 3.3 = 9 / 3.3 ≈ 2.73$
 
 Donc la loi fonctionnelle est :
 
-**V\_out ≈ 1 + 2.73 · V\_PWM**
+$**V\_{out} ≈ 1 + 2.73 · V\_{PWM}**$
 
 Vérification :
 - PWM = 0 → 1 V  
