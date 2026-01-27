@@ -105,6 +105,7 @@
 * [Alimentation à découpage](Alim_découpage)
 * [Le Trigger de Schmitt](Schmitt_Trigger)
 * [Les AOP](AOP)
+  * [Montage Non inverseur avec Offset](AOP_Non_Inv_Avec_Offset)
 * [Les générateurs](Generateurs)
 * [Convertisseur DC-DC](DC-DC)
 * [Low Dropout Linear Regulators (LDOs)](LDOs)
