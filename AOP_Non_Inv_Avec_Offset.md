@@ -96,7 +96,7 @@ $K = (10 − 1) / 3.3 = 9 / 3.3 ≈ 2.73$
 
 Donc la loi fonctionnelle est :
 
-$**V\_{out} ≈ 1 + 2.73 · V\_{PWM}**$
+$V\_{out} ≈ 1 + 2.73 · V\_{PWM}$
 
 Vérification :
 - PWM = 0 → 1 V  
