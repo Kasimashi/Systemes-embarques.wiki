@@ -60,6 +60,7 @@
 * [Les condensateurs](Capacitors)
   * [Les condensateurs de couplage](Capacitors_couplage)
   * [Les condensateurs à découplage](Capacitors_decouplage)
+  * [Les condensateurs chimique](Capacitors_chemical)
 * [Les inducteurs et bobines](Inductors)
 * [Les Relais](Relais)
 * [Les optocoupleurs](Optocoupleurs)
