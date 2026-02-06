@@ -270,11 +270,12 @@
 
 **Programmation UI**
 
-* [MVC](MVC)
-* [MVVM](MVVM)
-* [MVP](MVP)
-* [MVI](MVI)
-* [VIPER](VIPER)
+* [Les patterns pour le développement UI](Pattern_UI)
+  * [MVC](MVC)
+  * [MVVM](MVVM)
+  * [MVP](MVP)
+  * [MVI](MVI)
+  * [VIPER](VIPER)
 
 **Les protocoles**
 
