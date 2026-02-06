@@ -287,6 +287,8 @@
 * [OPC-UA](OPCUA)
 * [MQTT](MQTT)
 * [DALI](DALI)
+ * Control Gears
+   * [Les drivers de LED](DALI_LEDs)
 * [NMEA](NMEA)
 * [IrDA](IrDA)
 
