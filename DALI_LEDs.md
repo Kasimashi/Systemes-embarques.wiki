@@ -41,9 +41,3 @@
   - graduer la lumière sans endommager la LED  
   - contrôler plusieurs LEDs individuellement sur le même bus  
   - protéger la LED contre les surtensions et surintensités
-
-# Exemple Driver LED
-
-OSRAM HOMELIGHTING OPTOTRONIC DALI LT2 Driver de LED à courant constant 18 W 2.5 - 54 V dimmable 1 pc(s)
-
-<img alt="image" src="https://github.com/user-attachments/assets/da9cce2e-3e96-4d02-a763-974adb150fad" />
