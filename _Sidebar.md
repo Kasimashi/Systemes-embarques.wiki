@@ -265,6 +265,16 @@
 * [Les descripteurs de fichiers](FILE_DESCRIPTOR)
 * [HTTP Headers](HTTP_HEADER)
 * [Qualité de service (QoS)](Quality_of_service)
+* [HTTP Headers](HTTP_HEADER)
+* [Qualité de service (QoS)](Quality_of_service)
+
+**Programmation UI**
+
+* [MVC](MVC)
+* [MVVM](MVVM)
+* [MVP](MVP)
+* [MVI](MVI)
+* [VIPER](VIPER)
 
 **Les protocoles**
 
