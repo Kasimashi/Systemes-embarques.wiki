@@ -44,7 +44,7 @@
 
 # Exemple OSRAM Optotronic DALI LED
 
-<img width="1440" height="1440" alt="image" src="https://github.com/user-attachments/assets/6ae271b1-5296-4aaf-af48-d42130a84df3" />
+<img alt="image" src="https://github.com/user-attachments/assets/6ae271b1-5296-4aaf-af48-d42130a84df3" />
 
 ## 1. Identification
 - **Modèle :** OPTOTRONIC® INTELLIGENT OT 15/220-240/1 LT2  
