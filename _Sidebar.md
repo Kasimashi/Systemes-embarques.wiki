@@ -184,6 +184,7 @@
   * [Différentiel](Différentiel)
   * [Coupe-Circuit](CoupeCircuit)
   * [Contacteur / Relais](Contacteur)
+  * [Les Bobines](Bobines)
   * [Les symboles à connaitre](Elec_Symbols)
 
 **Les capteurs et sensors**
