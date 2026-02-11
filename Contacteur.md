@@ -1,6 +1,6 @@
 # Un contacteur
 
-Un contacteur de puissance est un relais électromagnétique, Il est indispensable lorsque la charge à commander est plus puissance que la puissance que peux commander l’élément qui commande : une résistance, un moteur ou d’autres récepteurs de fortes puissances. Les contacteurs fonctionnement donc comme les interrupteurs : ils permettent d’établir ou d’interrompre la réception d’un signal électrique. La plus importante différence entre un contacteur et un relais est que les contacteurs supportent beaucoup plus de courant que les relais (jusqu’à 10-12 ampères).
+Souvent noté **KM1** dans les schémas : Un contacteur de puissance est un relais électromagnétique, Il est indispensable lorsque la charge à commander est plus puissance que la puissance que peux commander l’élément qui commande : une résistance, un moteur ou d’autres récepteurs de fortes puissances. Les contacteurs fonctionnement donc comme les interrupteurs : ils permettent d’établir ou d’interrompre la réception d’un signal électrique. La plus importante différence entre un contacteur et un relais est que les contacteurs supportent beaucoup plus de courant que les relais (jusqu’à 10-12 ampères).
 
 ## Monophasé
 
