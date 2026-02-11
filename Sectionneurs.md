@@ -1,7 +1,13 @@
 # Rôle d’un sectionneur
 
 ![Sectionneur Porte fusible](https://github.com/user-attachments/assets/c9c6badc-d8c2-4d46-bede-c0d4f19d2ca4)
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/684c1628-3b6c-4d9b-bad4-d8c6e54932be" />
 
+- Porte fusible
+- Sectionneur rotatif
+- Sectionneur à couteau
+- Sectionneur modulaire (rail DIN)
+- Sectionneur de puissance (industriel)
 
 ---
 
