@@ -34,7 +34,7 @@ Selon la position des interrupteurs, le courant passe ou non vers la lampe.
 - **Neutre (bleu)** : va directement à la lampe  
 - **Terre (vert/jaune)** : va à la lampe si nécessaire
 
-<img width="1865" height="545" alt="image" src="https://github.com/user-attachments/assets/bad65d72-4819-453b-9dd5-d3293dba12c2" />
+<img width="1865" alt="image" src="https://github.com/user-attachments/assets/bad65d72-4819-453b-9dd5-d3293dba12c2" />
 
 
-<img width="419" height="218" alt="image" src="https://github.com/user-attachments/assets/b44f8a3c-785c-47b9-b90e-e58269edae07" />
+<img width="419" alt="image" src="https://github.com/user-attachments/assets/b44f8a3c-785c-47b9-b90e-e58269edae07" />
