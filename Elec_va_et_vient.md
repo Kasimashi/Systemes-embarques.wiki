@@ -1,5 +1,10 @@
 # Le système de va-et-vient
 
+
+<img width="1865" alt="image" src="https://github.com/user-attachments/assets/bad65d72-4819-453b-9dd5-d3293dba12c2" />
+
+<img width="635" alt="image" src="https://github.com/user-attachments/assets/052b583b-9b65-4b0b-b659-409034099ad7" />
+
 ## Définition
 
 Un **va-et-vient** est un montage électrique qui permet de commander un même point lumineux depuis **deux endroits différents**.  
@@ -33,8 +38,3 @@ Selon la position des interrupteurs, le courant passe ou non vers la lampe.
 - **Retour lampe (souvent violet ou orange)** : part du deuxième interrupteur vers la lampe  
 - **Neutre (bleu)** : va directement à la lampe  
 - **Terre (vert/jaune)** : va à la lampe si nécessaire
-
-<img width="1865" alt="image" src="https://github.com/user-attachments/assets/bad65d72-4819-453b-9dd5-d3293dba12c2" />
-
-
-<img width="419" alt="image" src="https://github.com/user-attachments/assets/b44f8a3c-785c-47b9-b90e-e58269edae07" />
